@@ -8,7 +8,7 @@
 |-------|---------|
 | Topic | RAG + data ingestion pipeline |
 | Goals | Configure credentials, load KB files into Cosmos DB, start the chunking pipeline |
-| Prerequisites | Node.js, npm, Azure Functions Core Tools (`func`), your assigned group number |
+| Prerequisites | Node.js, npm, Azure Functions Core Tools (`func`), `prototype` skill, `pstack` plugin, your assigned group number |
 | Status | TBD |
 
 **You will learn:** RAG · Chunking methods · Hybrid Retrieval · System Prompt · Context Engineering · Reranking · Grounding · Hallucination Reduction
@@ -20,6 +20,43 @@ Install Azure Functions Core Tools (`func`):
 ```bash
 npm install -g azure-functions-core-tools@4 --unsafe-perm true
 ```
+
+Install the skills/plugins used in Workshop 5. Do it now so later workshops need no setup.
+
+### Prototype skill ([mattpocock/skills](https://github.com/mattpocock/skills/blob/main/skills/engineering/prototype/SKILL.md))
+
+Option A, Claude Code plugin (auto-updates):
+
+```bash
+claude plugin install mattpocock-skills@claude-plugins-official
+```
+
+Option B, copy editable skills into your project via [skills.sh](https://skills.sh/mattpocock/skills). Pick **one** option, not both (duplicates every skill):
+
+```bash
+npx skills@latest add mattpocock/skills
+```
+
+When asked which skills to take, include `prototype`.
+
+### pstack plugin ([cursor/plugins](https://github.com/cursor/plugins/tree/main/pstack))
+
+Inside Claude Code:
+
+```text
+/plugin marketplace add cursor/plugins
+/plugin install pstack@cursor-plugins
+```
+
+Then run setup once and pick your models:
+
+```text
+/pstack:setup-pstack
+```
+
+> Third-party marketplaces have auto-update off. To update by hand: `claude plugin update pstack@cursor-plugins`.
+
+> **Check:** type `/` in Claude Code. `prototype` and `pstack:*` commands (e.g. `/pstack:create-verification-skill`) are listed. Restart Claude Code if not.
 
 ## Steps
 

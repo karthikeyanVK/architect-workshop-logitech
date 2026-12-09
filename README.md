@@ -1,6 +1,14 @@
-# Become a Senior AI Engineer
+# Become a Senior AI Architect
 
 > Go from calling an LLM to owning the production AI stack.
+
+Your job is shifting from writing every line to managing AI: delegating work based on the task, moving from guided to full delegation, and setting up the right verification, the same checks you once ran by hand with your team, now applied to AI.
+
+This series teaches you to:
+
+- **Use agents to code for you**: build better and verify what they produce.
+- **Code agents to work for you**: design, build and evaluate production agents.
+- **Expose agents to other organizations**: publish them as services others can call.
 
 Check all your prerequisites, then head to **Workshop 1**.
 
@@ -12,6 +20,11 @@ Check all your prerequisites, then head to **Workshop 1**.
 |------|--------|----------|
 | **Node.js & npm** | `node -v` and `npm -v` | Version number printed - at least 20.x |
 | **Git** | `git --version` | Version number printed |
+| **Claude Code** | `claude --version` | Version number printed |
+| **`prototype` skill** | Type `/` in Claude Code | `prototype` listed |
+| **`pstack` plugin** | Type `/` in Claude Code | `pstack:*` commands listed |
+
+Install steps for the `prototype` skill and `pstack` plugin are in [Workshop 1 → Prerequisites](workshop1/README.md#prerequisites).
 
 > **Note:** "command not found" / "not recognized" means not installed. Install first.
 
@@ -55,6 +68,7 @@ Start with Workshop 1: Job Pipeline setup.
 | 2 | [Workshop 2](workshop2/readme.md) | TBD | Planned |
 | 3 | [Workshop 3](workshop3/README.md) | TBD | Planned |
 | 4 | [Workshop 4](workshop4/README.md) | TBD | Planned |
-| 5 | [Workshop 5](workshop5/README.md) | MCP: create, expose & `/sales-plan` | Planned |
+| 5 | [Workshop 5](workshop5/README.md) | Prototype & verify with pstack | Planned |
+| 6 | [Workshop 6](workshop6/README.md) | MCP: create, expose & `/sales-plan` | Planned |
 # architect-workshop-logitech
 # architect-workshop-logitech
