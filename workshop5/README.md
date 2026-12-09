@@ -1,0 +1,94 @@
+# Workshop 5 — MCP: Create, Expose & Use
+
+Wrap the Sales Intelligence Agent as an MCP server, register it in Claude Code, and call it through a `/sales-plan` command.
+
+---
+
+## Part 1 — Create the MCP server
+
+### 1. Generate the MCP server
+
+Give the agent this prompt:
+
+```text
+Create an MCP (Model Context Protocol) server for the existing Sales Intelligence Agent using the official @modelcontextprotocol/sdk (TypeScript, stdio transport).
+
+Expose these tools:
+- plan_sales_query: takes a natural-language sales question, returns the Planning stage output (ordered analytical tasks) from the existing LangGraph planner.
+- run_sql_query: runs a read-only SQL query through the existing SQL tool and guardrails, returns rows.
+- search_sales_kb: searches the existing sales KB (RAG) and returns top documents with references.
+
+Validate every tool input with a schema. Return clear errors, never stack traces. Do not log or return credentials.
+
+Reuse the existing agent, tools, SQL connections and config. Do not duplicate logic and do not modify agent behaviour. Place the server in `mcp/` inside `sales-intelligence-app` and add npm scripts `mcp:start` and `mcp:inspect`.
+```
+
+### 2. Build and inspect
+
+In the `sales-intelligence-app` folder:
+
+```bash
+npm run mcp:inspect
+```
+
+Opens MCP Inspector. Check all 3 tools are listed and return data.
+
+Output:
+
+![MCP inspector output](image.png)
+
+---
+
+## Part 2 — Expose the MCP to Claude Code
+
+### 1. Register the server
+
+From the repo root:
+
+```bash
+claude mcp add sales-intelligence --scope project -- npm --prefix workshop2/sales-intelligence-app run mcp:start
+```
+
+This writes `.mcp.json` at the repo root so everyone who clones the repo gets it.
+
+### 2. Verify
+
+```bash
+claude mcp list
+```
+
+Output should show `sales-intelligence` as connected. Inside Claude, run `/mcp` to see its tools.
+
+Output:
+
+![MCP connected](image-1.png)
+
+---
+
+## Part 3 — Add the `/sales-plan` command
+
+### 1. Create the command
+
+Paste into Claude Code:
+
+```text
+Create a project slash command `/sales-plan` at `.claude/commands/sales-plan.md`.
+
+Behaviour:
+- Takes the user's sales question as $ARGUMENTS.
+- Calls the `plan_sales_query` tool from the `sales-intelligence` MCP server.
+- Prints the returned plan as a numbered task list.
+- Waits for my confirmation before calling `run_sql_query` or `search_sales_kb` for any task.
+
+Add `allowed-tools` in the frontmatter limited to the `sales-intelligence` MCP tools. Keep the file short.
+```
+
+### 2. Use it
+
+```text
+/sales-plan We have 5 sales opportunities. Which deals are most likely to close this month and what are the next actions?
+```
+
+Output:
+
+![/sales-plan command output](image-2.png)

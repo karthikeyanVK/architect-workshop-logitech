@@ -55,5 +55,6 @@ Start with Workshop 1: Job Pipeline setup.
 | 2 | [Workshop 2](workshop2/readme.md) | TBD | Planned |
 | 3 | [Workshop 3](workshop3/README.md) | TBD | Planned |
 | 4 | [Workshop 4](workshop4/README.md) | TBD | Planned |
+| 5 | [Workshop 5](workshop5/README.md) | MCP: create, expose & `/sales-plan` | Planned |
 # architect-workshop-logitech
 # architect-workshop-logitech
