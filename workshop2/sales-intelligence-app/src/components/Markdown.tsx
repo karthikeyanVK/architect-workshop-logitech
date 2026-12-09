@@ -3,7 +3,7 @@ import { memo, useMemo } from "react";
 import ReactMarkdown, { type Components } from "react-markdown";
 import remarkGfm from "remark-gfm";
 
-const CITE_RE = /\[(S\d+(?:\s*[,;]\s*S\d+)*)\]/g;
+const CITE_RE = /\[(S\d+)\]/g;
 
 /** [S1] / [S1, S2] -> markdown links with a #cite- target, rendered as clickable chips below. */
 export const linkCitations = (t: string): string =>
