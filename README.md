@@ -21,6 +21,7 @@ Check all your prerequisites, then head to **Workshop 1**.
 | **Node.js & npm** | `node -v` and `npm -v` | Version number printed - at least 20.x |
 | **Git** | `git --version` | Version number printed |
 | **Claude Code** | `claude --version` | Version number printed |
+| **MCP Inspector** | `npx @modelcontextprotocol/inspector` | Opens inspector UI in browser (Ctrl+C to stop). Used in Workshop 5 |
 
 > **Note:** "command not found" / "not recognized" means not installed. Install first.
 

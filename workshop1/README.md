@@ -86,7 +86,9 @@ In `workshop1/sales-intelligence-jobs`:
 5. Set `COSMOS_ENDPOINT`:
 
    ```
-   https://salesintelligence-aiworkshop-<YOURNUMBERASSIGNED>.documents.azure.com:443/
+ 
+   https://salesintelligence-agentic-ws-<YOURNUMBERASSIGNED>.documents.azure.com:443/
+   
    ```
 
 > **Check:** `AUDIENCE_NAME` is set and `COSMOS_ENDPOINT` is updated.
