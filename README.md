@@ -21,10 +21,6 @@ Check all your prerequisites, then head to **Workshop 1**.
 | **Node.js & npm** | `node -v` and `npm -v` | Version number printed - at least 20.x |
 | **Git** | `git --version` | Version number printed |
 | **Claude Code** | `claude --version` | Version number printed |
-| **`prototype` skill** | Type `/` in Claude Code | `prototype` listed |
-| **`pstack` plugin** | Type `/` in Claude Code | `pstack:*` commands listed |
-
-Install steps for the `prototype` skill and `pstack` plugin are in [Workshop 1 â†’ Prerequisites](workshop1/README.md#prerequisites).
 
 > **Note:** "command not found" / "not recognized" means not installed. Install first.
 
@@ -35,13 +31,13 @@ Install steps for the `prototype` skill and `pstack` plugin are in [Workshop 1 â
 **1. Clone repo**
 
 ```bash
-git clone https://github.com/karthikeyanVK/seniorai-workshop.git
+git clone https://github.com/karthikeyanVK/architect-workshop-logitech.git
 ```
 
 **2. Enter folder**
 
 ```bash
-cd seniorai-workshop
+cd architect-workshop-logitech
 ```
 
 **3. Open in VS Code**
@@ -62,12 +58,12 @@ claude --permission-mode auto
 
 Start with Workshop 1: Job Pipeline setup.
 
-| # | Workshop | Topic | Status |
-|---|----------|-------|--------|
-| 1 | [Job Pipeline Setup and Run](workshop1/README.md) | TBD | Draft |
-| 2 | [Workshop 2](workshop2/readme.md) | TBD | Planned |
-| 3 | [Workshop 3](workshop3/README.md) | TBD | Planned |
-| 4 | [Workshop 4](workshop4/README.md) | TBD | Planned |
-| 5 | [Workshop 5](workshop5/README.md) | MCP: create, expose & `/sales-plan` | Planned |
-| 6 | [Workshop 6](workshop6/README.md) | pstack and Verification | Planned |
-| 7 | [Workshop 7](workshop7/README.md) | UI Prototyping with `/prototype` | Planned |
+| # | Workshop | Topic |
+|---|----------|-------|
+| 1 | [RAG & Data Ingestion](workshop1/README.md) | Load knowledge base, chunk data for RAG |
+| 2 | [Sales Intelligence Agent](workshop2/readme.md) | Hybrid retrieval, prompt hardening, reranking, few-shot |
+| 3 | [Agentic AI Design](workshop3/README.md) | Planning, reasoning, multi-agent orchestration, human-in-loop |
+| 4 | [Eval, Observability & Monitoring](workshop4/README.md) | Parallel worktree agents build evals and dashboards |
+| 5 | [MCP: Create, Expose & Use](workshop5/README.md) | Wrap agent as MCP server, call via `/sales-plan` |
+| 6 | [pstack and Verification](workshop6/README.md) | Agent builds verification, proves its own fixes |
+| 7 | [UI Prototyping](workshop7/README.md) | Explore throwaway UI designs with `/prototype` |

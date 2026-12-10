@@ -20,6 +20,7 @@
     "KB_BLOB_PREFIX": "",
     "AZURE_STORAGE_ACCOUNT_URL": "",
     "AZURE_CLIENT_ID": "",
+    "SQL_DB_SALESINTELLIGENCE":"",
     "INGEST_SCHEDULE": "0 0 */6 * * *",
     "INGEST_CONCURRENCY": "4",
     "MAX_RETRIES": "5",
