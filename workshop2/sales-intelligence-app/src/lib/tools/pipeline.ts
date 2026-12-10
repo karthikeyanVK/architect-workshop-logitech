@@ -32,7 +32,7 @@ export const pipelineReport: Tool = {
   name: "pipeline_report",
   kind: "sql",
   description:
-    "Pipeline and sales-performance reporting. view=open_pipeline: open deals (status Open) count, pipeline value and probability-weighted value, grouped by stage/rep/region/quarter/month (by expected close)/competitor/none. " +
+    "Aggregated pipeline and sales-performance reporting: returns totals per group, NEVER individual deals. To list, rank or pick individual deals (e.g. top 5 open deals, deals likely to close this month) use run_sql on dbo.opportunities instead. view=open_pipeline: open deals (status Open) count, pipeline value and probability-weighted value, grouped by stage/rep/region/quarter/month (by expected close)/competitor/none. " +
     "view=win_rate: closed deals won vs lost, win rate %, won/lost value, grouped by rep/region/quarter/month (by actual close)/competitor/loss_reason/none; optional from/to. " +
     "view=target_attainment: per sales rep sales_target vs won value (optional from/to), open and weighted pipeline, attainment %. " +
     "Optional filters: region (North America, Europe, India, Asia-Pacific), rep (name fragment or REP-## code).",
