@@ -1,4 +1,4 @@
-# Workshop 5 — MCP: Create, Expose & Use
+# Workshop 4 — MCP: Create, Expose & Use
 
 Wrap the Sales Intelligence Agent as an MCP server, register it in Claude Code, and call it through a `/sales-plan` command.
 
@@ -130,4 +130,4 @@ Output:
 
 ## Next
 
-Go to [Workshop 6](../workshop6/README.md).
+Go to [Workshop 5](../workshop5/README.md).

@@ -1,4 +1,4 @@
-# Workshop 4 - UI Prototyping with /prototype
+# Workshop 6 - UI Prototyping with /prototype
 
 This workshop teaches how to use Matt Pocock's `/prototype` skill to explore UI options for the Sales Intelligence Agent before committing to one design.
 
@@ -80,3 +80,7 @@ Paste into Claude Code:
 ````
 
 Answer the questions it asks (issue, branch, PR). When it finishes, open the PR link on your GitHub account and review it.
+
+## Next
+
+Go to [Workshop 7](../workshop7/README.md).

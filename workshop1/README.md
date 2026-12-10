@@ -21,7 +21,7 @@ Install Azure Functions Core Tools (`func`):
 npm install -g azure-functions-core-tools@4 --unsafe-perm true
 ```
 
-Install the skills/plugins used in Workshop 5. Do it now so later workshops need no setup.
+Install the skills/plugins used in Workshop 4. Do it now so later workshops need no setup.
 
 ### Prototype skill ([mattpocock/skills](https://github.com/mattpocock/skills/blob/main/skills/engineering/prototype/SKILL.md))
 

@@ -21,7 +21,7 @@ Check all your prerequisites, then head to **Workshop 1**.
 | **Node.js & npm** | `node -v` and `npm -v` | Version number printed - at least 20.x |
 | **Git** | `git --version` | Version number printed |
 | **Claude Code** | `claude --version` | Version number printed |
-| **MCP Inspector** | `npx @modelcontextprotocol/inspector` | Opens inspector UI in browser (Ctrl+C to stop). Used in Workshop 5 |
+| **MCP Inspector** | `npx @modelcontextprotocol/inspector` | Opens inspector UI in browser (Ctrl+C to stop). Used in Workshop 4 |
 
 > **Note:** "command not found" / "not recognized" means not installed. Install first.
 
@@ -64,7 +64,7 @@ Start with Workshop 1: Job Pipeline setup.
 | 1 | [RAG & Data Ingestion](workshop1/README.md) | Load knowledge base, chunk data for RAG |
 | 2 | [Sales Intelligence Agent](workshop2/readme.md) | Hybrid retrieval, prompt hardening, reranking, few-shot |
 | 3 | [Agentic AI Design](workshop3/README.md) | Planning, reasoning, multi-agent orchestration, human-in-loop |
-| 4 | [UI Prototyping](workshop4/README.md) | Explore throwaway UI designs with `/prototype` |
-| 5 | [MCP: Create, Expose & Use](workshop5/README.md) | Wrap agent as MCP server, call via `/sales-plan` |
-| 6 | [pstack and Verification](workshop6/README.md) | Agent builds verification, proves its own fixes |
+| 4 | [MCP: Create, Expose & Use](workshop4/README.md) | Wrap agent as MCP server, call via `/sales-plan` |
+| 5 | [pstack and Verification](workshop5/README.md) | Agent builds verification, proves its own fixes |
+| 6 | [UI Prototyping](workshop6/README.md) | Explore throwaway UI designs with `/prototype` |
 | 7 | [Eval, Observability & Monitoring](workshop7/README.md) | Parallel worktree agents build evals and dashboards |

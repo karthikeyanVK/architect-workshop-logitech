@@ -1,4 +1,4 @@
-# Workshop 6 - pstack and Verification
+# Workshop 5 - pstack and Verification
 
 This workshop teaches how to let the agent prove its own work. You give the intent, the agent builds the verification, reproduces a bug, fixes it, and shows evidence. You review the evidence, not every line of code. That is what makes agent-written code trustworthy.
 
@@ -94,3 +94,7 @@ Output:
 ---
 
 
+
+## Next
+
+Go to [Workshop 6](../workshop6/README.md).
