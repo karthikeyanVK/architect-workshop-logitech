@@ -1,17 +1,29 @@
-# Workshop 4 — Eval, Observability & Monitoring
+# Workshop 4 — Eval, Observability & Monitoring with Worktree Isolation
 
 Evaluate LLM + RAG quality, then add observability and monitoring so the agent is production-ready.
 
+## Approach: two subagents in isolated worktrees, one prompt
+
+Eval and Observability are independent. One session fans out two subagents with `isolation: "worktree"`. Each gets its own folder and branch, so they can't overwrite each other's files. Both run in the background while the main session stays free. When both finish, the main session merges, fixes conflicts and runs the tests. You validate once, on `main`.
+
+Flow:
+1. Give the single prompt below (Part 1).
+2. Agents build in parallel, then the main session merges.
+3. Run the eval (Part 2).
+4. Start the app and view the Evaluation page and Observability dashboard (Part 3).
+
 ---
 
-## Part 1 — Evaluation (LLM & RAG)
+## Part 1 — Build with worktree isolation (subagents in parallel)
 
-### 1. Generate the eval framework
+> Run `/clear` in the Claude prompt.
 
-Give the agent this prompt to build evals for the Sales Intelligence Agent:
+Then paste:
 
 ```text
-Implement an evaluation framework for the existing Sales Intelligence Agent covering LLM and RAG evaluation.
+/plan Use two subagents with worktree isolation and run them in parallel. In each worktree, copy `.env` from the main checkout and run `npm install` first. Work in parallel inside each agent wherever possible.
+
+Agent A — Evaluation (LLM & RAG) for the existing Sales Intelligence Agent:
 
 LLM Evaluation:
 - Correctness, relevance, groundedness, consistency and format adherence.
@@ -21,57 +33,11 @@ RAG Evaluation:
 - Context precision, context recall, MRR, faithfulness and answer relevance.
 - Evaluate retrieved documents against ground-truth relevance labels.
 
-Create a test dataset based on existing sales KB and SQL data. Run automated evaluations and generate a consolidated JSON/CSV report with individual scores and overall metrics.
+Create a test dataset based on existing sales KB and SQL data. Generate a consolidated JSON/CSV report with individual scores and overall metrics, written under `eval/rerank/reports/`. Give me npm scripts `build:rerank-dataset` and `test:rerank`, with detailed RAG and LLM scores.
 
-Reuse existing architecture and connections. Avoid modifying agent functionality. Give me npm scripts to run the eval and tests, and it should have better details about the RAG and LLM.
-```
+Add an Evaluation Reports page to the existing app that automatically discovers and displays report folders, metrics, test results, comparisons, timestamps and detailed results. Include summary cards, charts, filters and report details. Newly generated reports must appear automatically without manual configuration.
 
-### 2. Build the dataset
-
-In the `sales-intelligence-app` folder:
-
-```bash
-npm run build:rerank-dataset
-```
-
-Output:
-
-![Rerank dataset build output](image.png)
-
-### 3. Run RAG retrieval evaluation
-
-```bash
-npm run test:rerank
-```
-
-Output:
-
-![Rerank evaluation output](image-2.png)
-
-### 4. Create the evaluation reports page
-
-Paste into Claude Code:
-
-```text
-Create an Evaluation Reports page in the existing app using reports generated under `eval/rerank/reports/`. Automatically discover and display report folders, metrics, test results, comparisons, timestamps and detailed results. Include summary cards, charts, filters and report details. Reuse existing UI components and styling. Ensure newly generated reports appear automatically without manual configuration.
-```
-
-### 5. View details in the Evaluation page
-
-Click the evaluation link to open the report details:
-
-![Evaluation report details](image-3.png)
-
----
-
-## Part 2 — Observability
-
-### 1. Generate observability
-
-Give the agent this prompt:
-
-```text
-Enhance the existing Sales Intelligence Agent with observability, distributed tracing and monitoring.
+Agent B — Observability for the existing Sales Intelligence Agent:
 
 Implement end-to-end tracing across LangGraph nodes, LLM calls, SQL execution, RAG retrieval and agent orchestration.
 
@@ -83,17 +49,63 @@ Capture:
 - Retrieval performance and document references.
 - Agent failures, retries and total execution cost.
 
-Add an observability dashboard to the existing UI showing execution traces, latency, token consumption, error rates and agent status.
+Add an Observability dashboard to the existing UI showing execution traces, latency, token consumption, error rates and agent status. Use structured logging and OpenTelemetry-compatible tracing. Never log sensitive data or credentials.
 
-Use structured logging and OpenTelemetry-compatible tracing. Ensure sensitive data and credentials are not logged.
+Both agents: reuse existing architecture, connections and UI components. Avoid modifying agent functionality and unrelated changes.
 
-Reuse existing architecture and infrastructure. Avoid unrelated changes.
+When both finish, merge both branches into main, fix any conflicts (expect a small routes/nav conflict, since both add a page), and run the tests.
 ```
 
-### 2. View the dashboard
+Approve the plan. The agents run in the background. A worktree where nothing changed is cleaned up automatically.
+
+---
+
+## Part 2 — Run the eval (on `main`, after the merge)
+
+In the `sales-intelligence-app` folder.
+
+### 1. Build the dataset
+
+```bash
+npm run build:rerank-dataset
+```
+
+Output:
+
+![Rerank dataset build output](image.png)
+
+### 2. Run RAG retrieval evaluation
+
+```bash
+npm run test:rerank
+```
+
+Output:
+
+![Rerank evaluation output](image-2.png)
+
+---
+
+## Part 3 — Validate on `main`
+
+```bash
+npm run dev
+```
+
+Send a few agent questions first so traces show up in the dashboard.
+
+### 1. View details in the Evaluation page
+
+Click the evaluation link to open the report details:
+
+![Evaluation report details](image-3.png)
+
+### 2. View the Observability dashboard
 
 Navigate to **Observability** in the web app.
 
 Output:
 
 ![Observability dashboard](image-1.png)
+
+Both nav entries should be present after the merge. Fix any bug on `main` and commit.
