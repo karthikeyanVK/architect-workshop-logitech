@@ -258,6 +258,10 @@ Check the metrics. They should look like the output below.
 
 ![Rerank metrics output](image.png)
 
+Metrix
+
+![alt text](image-4.png)
+
 > Done? Run `/clear` in the Claude prompt.
 
 ---

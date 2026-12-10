@@ -1,6 +1,6 @@
-import { runAgent } from "@/lib/agent/run";
 import type { ChatMessage } from "@/lib/agent/types";
 import { missingConfig } from "@/lib/config";
+import { chatEvents } from "@/lib/playbook/chat";
 
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
@@ -33,7 +33,7 @@ export async function POST(req: Request) {
   const stream = new ReadableStream<Uint8Array>({
     async start(controller) {
       try {
-        for await (const ev of runAgent(messages, req.signal)) controller.enqueue(enc.encode(`${JSON.stringify(ev)}\n`));
+        for await (const ev of chatEvents(messages, req.signal)) controller.enqueue(enc.encode(`${JSON.stringify(ev)}\n`));
       } catch {
         /* client went away; nothing to send */
       } finally {

@@ -1,4 +1,5 @@
 "use client";
+import Link from "next/link";
 import type { Conversation } from "@/lib/client/chatState";
 
 interface Props {
@@ -35,6 +36,12 @@ export default function Sidebar({ conversations, activeId, busy, open, onClose, 
             + New chat
           </button>
         </div>
+        <nav aria-label="Pages" className="flex gap-1 px-3 pb-2 text-sm">
+          <Link href="/" className="rounded-lg px-2 py-1 hover:bg-zinc-100 focus-visible:outline-2 focus-visible:outline-indigo-500 dark:hover:bg-zinc-800">Chat</Link>
+          <Link href="/decision" className="rounded-lg px-2 py-1 hover:bg-zinc-100 focus-visible:outline-2 focus-visible:outline-indigo-500 dark:hover:bg-zinc-800">Decisions</Link>
+          <Link href="/evals" className="rounded-lg px-2 py-1 hover:bg-zinc-100 focus-visible:outline-2 focus-visible:outline-indigo-500 dark:hover:bg-zinc-800">Evaluation</Link>
+          <Link href="/observability" className="rounded-lg px-2 py-1 hover:bg-zinc-100 focus-visible:outline-2 focus-visible:outline-indigo-500 dark:hover:bg-zinc-800">Observability</Link>
+        </nav>
         <nav className="min-h-0 flex-1 overflow-y-auto px-2 pb-3">
           {sorted.length === 0 && <p className="px-3 py-4 text-xs text-zinc-500">No conversations yet. History is stored in this browser only.</p>}
           <ul className="space-y-0.5">

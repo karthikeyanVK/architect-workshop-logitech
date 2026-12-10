@@ -1,6 +1,7 @@
 import "server-only";
 import sql from "mssql";
 import { loadConfig } from "../config";
+import { withSpan } from "../obs/tracing";
 
 /** ADO.NET-style connection string -> mssql config. Credentials stay inside this module. */
 export function toSqlConfig(cs: string, timeoutMs: number): sql.config {
@@ -54,6 +55,15 @@ export async function runQuery<T = Record<string, unknown>>(
   params: Record<string, unknown> = {},
   maxRows = loadConfig().sql.maxRows,
 ): Promise<QueryResult<T>> {
+  // Statement only (truncated); parameter values are never recorded.
+  return withSpan("sql.query", { "db.system": "mssql", "db.statement": text.slice(0, 500), "db.param_count": Object.keys(params).length }, async (span) => {
+    const out = await query<T>(text, params, maxRows);
+    span.setAttributes({ "db.response.returned_rows": out.rows.length, "db.truncated": out.truncated });
+    return out;
+  });
+}
+
+async function query<T>(text: string, params: Record<string, unknown>, maxRows: number): Promise<QueryResult<T>> {
   const pool = await getPool();
   const tx = new sql.Transaction(pool);
   await tx.begin();

@@ -34,6 +34,26 @@ describe("applyEvent", () => {
   });
 });
 
+describe("stage events", () => {
+  const st = (stage: "planning" | "execution" | "reasoning", status: "start" | "end", iteration = 0, extra = {}): AgentEvent => ({ type: "stage", stage, status, iteration, ...extra });
+
+  it("tracks running/done per stage and marks execution skipped when the plan needs no data", () => {
+    let m = run([st("planning", "start")]);
+    expect(m.stages?.planning.status).toBe("running");
+    m = run([st("planning", "start"), st("planning", "end", 0, { detail: "2 tasks" }), st("reasoning", "start")]);
+    expect(m.stages).toMatchObject({ planning: { status: "done", detail: "2 tasks" }, execution: { status: "skipped" }, reasoning: { status: "running" } });
+  });
+
+  it("resets execution and reasoning on a replan", () => {
+    const m = run([
+      st("planning", "start"), st("planning", "end"), st("execution", "start"), st("execution", "end"), st("reasoning", "start"),
+      st("reasoning", "end", 0, { replan: true }), st("planning", "start", 1),
+    ]);
+    expect(m.replans).toBe(1);
+    expect(m.stages).toMatchObject({ planning: { status: "running" }, execution: { status: "pending" }, reasoning: { status: "pending" } });
+  });
+});
+
 describe("titleFrom", () => {
   it("collapses whitespace and truncates", () => {
     expect(titleFrom("  hello \n world ")).toBe("hello world");
