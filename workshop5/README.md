@@ -75,7 +75,18 @@ This writes `.mcp.json` at the repo root so everyone who clones the repo gets it
 
 ### 2. Verify
 
-Make sure `npm run dev` and the Inspector are closed first. Then:
+1. Close `npm run dev`, the Inspector and any running Claude session.
+2. In `workshop2/sales-intelligence-app`, start Claude again:
+
+```bash
+claude
+```
+
+3. Claude asks to approve the new project MCP server. Pick **Use this MCP server**.
+
+![MCP server approval prompt](image-1.png)
+
+4. Check it is connected:
 
 ```bash
 claude mcp list
@@ -83,9 +94,7 @@ claude mcp list
 
 Output should show `sales-intelligence` as connected. Inside Claude, run `/mcp` to see its tools.
 
-Output:
-
-![MCP connected](image-1.png)
+![MCP connected](image-2.png)
 
 ---
 
@@ -115,4 +124,10 @@ Add `allowed-tools` in the frontmatter limited to the `sales-intelligence` MCP t
 
 Output:
 
-![/sales-plan command output](image-2.png)
+![/sales-plan command output](image-5.png)
+
+---
+
+## Next
+
+Go to [Workshop 6](../workshop6/README.md).
