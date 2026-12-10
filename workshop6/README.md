@@ -14,9 +14,9 @@ This workshop teaches how to let the agent prove its own work. You give the inte
 
 # Concept 1 - Create the verification skill
 
-### 1. Invoke pstack
+### 1. Use pstack plugin
 
-`/pstack:create-verification-skill` generates a project-local skill that drives the app the way a user does and proves behavior.
+`/create-verification-skill` of pstack, generates a project-local skill that drives the app the way a user does and proves behavior.
 
 Paste into Claude Code:
 
@@ -51,11 +51,7 @@ Output:
 
 # Concept 2 - Reproduce, fix and verify a bug with poteto-mode
 
-### 1. The bug
 
-**Title:** answers that cite two sources together show raw `[S1, S2]` text instead of source chips.
-
-**Steps:**
 1. Open `http://localhost:3000`.
 2. Click the suggested question "What is our discount approval policy?".
 3. Wait for the answer. Look at a sentence supported by more than one source.
@@ -63,10 +59,6 @@ Output:
 **Expected:** every citation is a clickable indigo chip (`S1`, `S2`) that opens the source below the answer.
 
 **Actual:** a single citation like `[S1]` is a chip, but a combined one shows the literal text `[S1, S2]` and cannot be clicked.
-
-**Impact:** the answer's evidence cannot be opened, so users cannot check the sources and trust drops.
-
-> The model does not always combine citations, so the agent should reproduce this deterministically: seed a conversation into `localStorage` (key `sia.conversations.v1`) whose answer contains `[S1, S2]`, with no backend call.
 
 ### 2. Hand it to the agent
 
@@ -92,10 +84,8 @@ Do not ask me to check anything manually.
 
 ### 3. What to look for
 
-- The agent shows the new test **failing** before the fix and **passing** after.
-- The existing verification still passes (no regressions).
+
 - Screenshot of the fixed answer: `workshop2/sales-intelligence-app/verification/screenshots/citations-fixed.png`. `S1` and `S2` are chips, no raw `[S1, S2]`.
-- If a Playwright test fails, its artifacts are in `workshop2/sales-intelligence-app/test-results/`.
 
 Output:
 
@@ -103,8 +93,4 @@ Output:
 
 ---
 
-# Why this matters
 
-- **Intent over steps:** you describe the bug and the expected result, not the fix.
-- **Evidence over trust:** failing-then-passing test plus a screenshot replaces a human re-checking.
-- **The test stays:** the reproduction becomes a regression test for every future change.

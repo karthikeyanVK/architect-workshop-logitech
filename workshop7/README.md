@@ -1,4 +1,4 @@
-# Workshop 4 — Eval, Observability & Monitoring with Worktree Isolation
+# Workshop 7 — Eval, Observability & Monitoring with Worktree Isolation
 
 Evaluate LLM + RAG quality, then add observability and monitoring so the agent is production-ready.
 

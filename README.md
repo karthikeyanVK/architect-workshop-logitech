@@ -64,7 +64,7 @@ Start with Workshop 1: Job Pipeline setup.
 | 1 | [RAG & Data Ingestion](workshop1/README.md) | Load knowledge base, chunk data for RAG |
 | 2 | [Sales Intelligence Agent](workshop2/readme.md) | Hybrid retrieval, prompt hardening, reranking, few-shot |
 | 3 | [Agentic AI Design](workshop3/README.md) | Planning, reasoning, multi-agent orchestration, human-in-loop |
-| 4 | [Eval, Observability & Monitoring](workshop4/README.md) | Parallel worktree agents build evals and dashboards |
+| 4 | [UI Prototyping](workshop4/README.md) | Explore throwaway UI designs with `/prototype` |
 | 5 | [MCP: Create, Expose & Use](workshop5/README.md) | Wrap agent as MCP server, call via `/sales-plan` |
 | 6 | [pstack and Verification](workshop6/README.md) | Agent builds verification, proves its own fixes |
-| 7 | [UI Prototyping](workshop7/README.md) | Explore throwaway UI designs with `/prototype` |
+| 7 | [Eval, Observability & Monitoring](workshop7/README.md) | Parallel worktree agents build evals and dashboards |

@@ -1,4 +1,4 @@
-# Workshop 7 - UI Prototyping with /prototype
+# Workshop 4 - UI Prototyping with /prototype
 
 This workshop teaches how to use Matt Pocock's `/prototype` skill to explore UI options for the Sales Intelligence Agent before committing to one design.
 
@@ -12,8 +12,6 @@ This workshop teaches how to use Matt Pocock's `/prototype` skill to explore UI 
 
 `/prototype` builds a throwaway prototype to answer a design question. It uses mock data only. Prototype code is disposable: verify the idea, then rebuild it properly.
 
-> **Assumption:** the Sales Intelligence app from workshop 2 is still running locally at `http://localhost:3000` (`npm run dev` in `workshop2/sales-intelligence-app`). If not, start it first.
-
 ### 1. Prototype with Claude Code
 
 Paste into Claude Code:
@@ -22,13 +20,9 @@ Paste into Claude Code:
 /prototype Create a standalone UI prototype with three selectable modes: Data Analyst, Playbook Agent, and Decision Workspace. Dynamically change descriptions and suggested questions. Clicking questions simulates conversations with realistic hardcoded mock responses, charts, tables, reports and recommendations. Use parallel agents to independently build each mode. No backend or database changes. Preserve existing sidebar, chat layout and dark theme.
 ````
 
-### 2. Verify
-
-The prototype is served at a separate page. Wait for the build to finish, then continue with Concept 2.
 
 ---
 
-# Concept 2 - Navigate and Verify the Modes
 
 ### 1. Open the prototype
 
