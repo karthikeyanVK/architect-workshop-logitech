@@ -1,0 +1,5676 @@
+{
+  "meta": {
+    "generatedAt": "2026-12-10T10:11:09.611Z",
+    "kbChunkCount": 234,
+    "labelMethod": "silver: source chunk=3 + gpt-4o-mini graded judge over top-30 vector candidates + linked-id chunks",
+    "seed": 42,
+    "model": "gpt-4o-mini"
+  },
+  "queries": [
+    {
+      "id": "Q001",
+      "query": "What steps should be taken to address the situation discussed in the report?",
+      "type": "paraphrase",
+      "category": "Market Intelligence",
+      "sourceKey": "DOC-MI-0016#14",
+      "expectedDocIds": [
+        "DOC-MI-0016",
+        "DOC-CI-0034",
+        "DOC-CI-0035",
+        "DOC-CI-0054",
+        "DOC-SP-0014",
+        "DOC-CI-0024"
+      ],
+      "labels": {
+        "DOC-MI-0016#14": 3,
+        "DOC-MI-0016#17": 3,
+        "DOC-CI-0054#9": 1,
+        "DOC-CI-0036#0": 1,
+        "DOC-CI-0034#0": 3,
+        "DOC-CI-0035#0": 3,
+        "DOC-SP-0014#20": 1,
+        "DOC-CI-0054#5": 2,
+        "DOC-SO-0009#0": 1,
+        "DOC-MI-0016#16": 1,
+        "DOC-CI-0054#8": 2,
+        "DOC-SO-0015#11": 1,
+        "DOC-SO-0015#5": 1,
+        "DOC-SP-0014#15": 2,
+        "DOC-CI-0024#0": 3,
+        "DOC-SO-0015#10": 1,
+        "DOC-SP-0008#0": 1,
+        "DOC-SP-0014#17": 1,
+        "DOC-MI-0016#3": 1,
+        "DOC-MI-0016#5": 1,
+        "DOC-MI-0016#2": 2,
+        "DOC-MI-0016#4": 1,
+        "DOC-MI-0016#6": 1,
+        "DOC-MI-0016#15": 2,
+        "DOC-MI-0016#9": 2,
+        "DOC-MI-0016#8": 2,
+        "DOC-MI-0016#10": 1,
+        "DOC-MI-0016#12": 2,
+        "DOC-MI-0016#11": 1,
+        "DOC-MI-0016#13": 2
+      }
+    },
+    {
+      "id": "Q002",
+      "query": "What are the common reasons for overdue renewal bills and how can I verify the billing contact?",
+      "type": "paraphrase",
+      "category": "Sales Operations",
+      "sourceKey": "DOC-SO-0015#14",
+      "expectedDocIds": [
+        "DOC-SO-0015",
+        "DOC-CI-0024",
+        "DOC-CI-0054",
+        "DOC-CI-0025",
+        "DOC-CI-0023",
+        "DOC-CI-0051"
+      ],
+      "labels": {
+        "DOC-SO-0015#14": 3,
+        "DOC-CI-0024#0": 2,
+        "DOC-CI-0054#7": 3,
+        "DOC-CI-0025#0": 2,
+        "DOC-CI-0023#0": 2,
+        "DOC-CI-0053#0": 1,
+        "DOC-CI-0052#0": 1,
+        "DOC-CI-0012#0": 1,
+        "DOC-PK-0024#12": 1,
+        "DOC-CI-0054#15": 2,
+        "DOC-SO-0011#0": 1,
+        "DOC-SO-0002#0": 1,
+        "DOC-CI-0051#0": 2,
+        "DOC-SO-0015#6": 2
+      }
+    },
+    {
+      "id": "Q003",
+      "query": "What is the maximum number of active rules allowed per tenant on the Nexora Pipeline Automation?",
+      "type": "policy",
+      "category": "Product Knowledge",
+      "sourceKey": "DOC-PK-0024#8",
+      "expectedDocIds": [
+        "DOC-PK-0024",
+        "DOC-PK-0012"
+      ],
+      "labels": {
+        "DOC-PK-0024#8": 3,
+        "DOC-PK-0012#0": 3
+      }
+    },
+    {
+      "id": "Q004",
+      "query": "How can we improve customer health and renewal rates for our clients?",
+      "type": "customer",
+      "category": "Customer Intelligence",
+      "sourceKey": "DOC-CI-0054#0",
+      "expectedDocIds": [
+        "DOC-CI-0054",
+        "DOC-SP-0014",
+        "DOC-SO-0015",
+        "DOC-SP-0010",
+        "DOC-SO-0010",
+        "DOC-PK-0024",
+        "DOC-CI-0012",
+        "DOC-PK-0015",
+        "DOC-PK-0016",
+        "DOC-CI-0021",
+        "DOC-CI-0051"
+      ],
+      "labels": {
+        "DOC-CI-0054#0": 3,
+        "DOC-CI-0054#1": 3,
+        "DOC-CI-0054#6": 3,
+        "DOC-CI-0054#15": 2,
+        "DOC-SP-0014#19": 3,
+        "DOC-SO-0015#14": 2,
+        "DOC-SO-0015#15": 2,
+        "DOC-SP-0010#0": 3,
+        "DOC-CI-0054#7": 2,
+        "DOC-CI-0054#13": 1,
+        "DOC-CI-0054#2": 3,
+        "DOC-SO-0010#0": 3,
+        "DOC-CI-0054#3": 2,
+        "DOC-PK-0024#11": 2,
+        "DOC-CI-0012#0": 2,
+        "DOC-CI-0053#0": 1,
+        "DOC-PK-0024#12": 2,
+        "DOC-SP-0014#20": 1,
+        "DOC-PK-0015#0": 3,
+        "DOC-SO-0015#16": 2,
+        "DOC-PK-0016#0": 3,
+        "DOC-CI-0021#0": 2,
+        "DOC-CI-0024#0": 1,
+        "DOC-CI-0051#0": 2,
+        "DOC-CI-0054#11": 1,
+        "DOC-CI-0052#0": 1,
+        "DOC-PK-0024#23": 3,
+        "DOC-CI-0047#0": 1,
+        "DOC-CI-0054#4": 3,
+        "DOC-CI-0054#5": 3,
+        "DOC-CI-0054#12": 1,
+        "DOC-CI-0054#8": 1,
+        "DOC-CI-0054#14": 2,
+        "DOC-CI-0054#9": 2
+      }
+    },
+    {
+      "id": "Q005",
+      "query": "What are the responses to common objections raised by competitors in the sales playbooks?",
+      "type": "paraphrase",
+      "category": "Sales Playbooks",
+      "sourceKey": "DOC-SP-0006#0",
+      "expectedDocIds": [
+        "DOC-SP-0006",
+        "DOC-SP-0014",
+        "DOC-SP-0009",
+        "DOC-MI-0016",
+        "DOC-MI-0014",
+        "DOC-CI-0054"
+      ],
+      "labels": {
+        "DOC-SP-0006#0": 3,
+        "DOC-SP-0014#13": 3,
+        "DOC-SP-0014#12": 1,
+        "DOC-SP-0009#0": 3,
+        "DOC-MI-0016#14": 2,
+        "DOC-SP-0014#11": 1,
+        "DOC-SP-0014#10": 1,
+        "DOC-SP-0002#0": 1,
+        "DOC-MI-0014#0": 2,
+        "DOC-MI-0012#0": 1,
+        "DOC-MI-0016#1": 2,
+        "DOC-MI-0016#7": 3,
+        "DOC-CI-0054#8": 2
+      }
+    },
+    {
+      "id": "Q006",
+      "query": "What is the price per user for ClearPath CRM?",
+      "type": "policy",
+      "category": "Market Intelligence",
+      "sourceKey": "DOC-MI-0004#0",
+      "expectedDocIds": [
+        "DOC-MI-0004",
+        "DOC-MI-0016",
+        "DOC-MI-0007",
+        "DOC-PK-0005",
+        "DOC-PK-0021"
+      ],
+      "labels": {
+        "DOC-MI-0004#0": 3,
+        "DOC-MI-0016#5": 3,
+        "DOC-MI-0007#0": 3,
+        "DOC-MI-0016#8": 3,
+        "DOC-PK-0005#0": 2,
+        "DOC-PK-0021#0": 2,
+        "DOC-PK-0024#4": 1,
+        "DOC-MI-0016#9": 3
+      }
+    },
+    {
+      "id": "Q007",
+      "query": "What is the Goods and Services Tax (GST) rate on invoices in India?",
+      "type": "policy",
+      "category": "Market Intelligence",
+      "sourceKey": "DOC-MI-0010#0",
+      "expectedDocIds": [
+        "DOC-MI-0010",
+        "DOC-SO-0015",
+        "DOC-SO-0002",
+        "DOC-MI-0016"
+      ],
+      "labels": {
+        "DOC-MI-0010#0": 3,
+        "DOC-SO-0015#13": 2,
+        "DOC-SO-0002#0": 2,
+        "DOC-MI-0016#11": 3
+      }
+    },
+    {
+      "id": "Q008",
+      "query": "What are the advantages and disadvantages of PipelineIQ's pipeline solution for mid-sized businesses?",
+      "type": "paraphrase",
+      "category": "Market Intelligence",
+      "sourceKey": "DOC-MI-0003#0",
+      "expectedDocIds": [
+        "DOC-MI-0003",
+        "DOC-MI-0016"
+      ],
+      "labels": {
+        "DOC-MI-0003#0": 3,
+        "DOC-MI-0016#4": 3,
+        "DOC-MI-0008#0": 1,
+        "DOC-MI-0016#1": 1,
+        "DOC-MI-0016#5": 1,
+        "DOC-SP-0006#0": 1,
+        "DOC-MI-0001#0": 1,
+        "DOC-MI-0016#0": 1,
+        "DOC-MI-0012#0": 1,
+        "DOC-MI-0016#8": 1,
+        "DOC-CI-0050#0": 1
+      }
+    },
+    {
+      "id": "Q009",
+      "query": "What discount percentage is required to match Vantara's effective pricing, and what approvals are needed for different discount levels?",
+      "type": "paraphrase",
+      "category": "Market Intelligence",
+      "sourceKey": "DOC-MI-0016#8",
+      "expectedDocIds": [
+        "DOC-MI-0016",
+        "DOC-SP-0005",
+        "DOC-SO-0015",
+        "DOC-MI-0007",
+        "DOC-CI-0013",
+        "DOC-MI-0002",
+        "DOC-SO-0008",
+        "DOC-SP-0014",
+        "DOC-CI-0019",
+        "DOC-SP-0006",
+        "DOC-CI-0054"
+      ],
+      "labels": {
+        "DOC-MI-0016#8": 3,
+        "DOC-SP-0005#0": 2,
+        "DOC-SO-0015#9": 2,
+        "DOC-MI-0007#0": 3,
+        "DOC-CI-0013#0": 3,
+        "DOC-MI-0002#0": 2,
+        "DOC-MI-0016#3": 2,
+        "DOC-SO-0008#0": 2,
+        "DOC-SP-0014#10": 2,
+        "DOC-CI-0017#0": 1,
+        "DOC-CI-0019#0": 2,
+        "DOC-SO-0015#10": 3,
+        "DOC-CI-0015#0": 1,
+        "DOC-CI-0014#0": 1,
+        "DOC-MI-0016#13": 2,
+        "DOC-SP-0006#0": 2,
+        "DOC-MI-0016#2": 1,
+        "DOC-CI-0054#7": 2,
+        "DOC-MI-0016#0": 1,
+        "DOC-MI-0016#14": 2,
+        "DOC-MI-0016#9": 1
+      }
+    },
+    {
+      "id": "Q010",
+      "query": "What is the maximum number of active rules allowed per tenant in Nexora Pipeline Automation?",
+      "type": "policy",
+      "category": "Product Knowledge",
+      "sourceKey": "DOC-PK-0012#0",
+      "expectedDocIds": [
+        "DOC-PK-0012",
+        "DOC-PK-0024"
+      ],
+      "labels": {
+        "DOC-PK-0012#0": 3,
+        "DOC-PK-0024#8": 3
+      }
+    },
+    {
+      "id": "Q011",
+      "query": "How should we verify the decision-maker's identity and authority before the proposal stage?",
+      "type": "paraphrase",
+      "category": "Sales Playbooks",
+      "sourceKey": "DOC-SP-0014#9",
+      "expectedDocIds": [
+        "DOC-SP-0014",
+        "DOC-SP-0003",
+        "DOC-SP-0001",
+        "DOC-SP-0002",
+        "DOC-SP-0007"
+      ],
+      "labels": {
+        "DOC-SP-0014#9": 3,
+        "DOC-SP-0014#7": 1,
+        "DOC-SP-0014#5": 2,
+        "DOC-SP-0003#0": 3,
+        "DOC-SP-0014#2": 2,
+        "DOC-SP-0001#0": 2,
+        "DOC-SP-0014#20": 3,
+        "DOC-SO-0015#9": 1,
+        "DOC-SP-0011#0": 1,
+        "DOC-SP-0002#0": 2,
+        "DOC-SP-0004#0": 1,
+        "DOC-SP-0014#15": 1,
+        "DOC-SO-0005#0": 1,
+        "DOC-SO-0015#6": 1,
+        "DOC-SP-0014#16": 2,
+        "DOC-SP-0007#0": 2,
+        "DOC-SP-0014#1": 2
+      }
+    },
+    {
+      "id": "Q012",
+      "query": "What is the current active user count for customer CUST-0037?",
+      "type": "id_exact",
+      "category": "Customer Intelligence",
+      "sourceKey": "DOC-CI-0038#0",
+      "expectedDocIds": [
+        "DOC-CI-0038"
+      ],
+      "labels": {
+        "DOC-CI-0038#0": 3
+      }
+    },
+    {
+      "id": "Q013",
+      "query": "What is the approval process for discounts greater than 20% according to the Discount Approval Policy?",
+      "type": "policy",
+      "category": "Sales Playbooks",
+      "sourceKey": "DOC-SP-0005#0",
+      "expectedDocIds": [
+        "DOC-SP-0005",
+        "DOC-SO-0015",
+        "DOC-SO-0008",
+        "DOC-SP-0014",
+        "DOC-SO-0007",
+        "DOC-PK-0024"
+      ],
+      "labels": {
+        "DOC-SP-0005#0": 3,
+        "DOC-SO-0015#9": 3,
+        "DOC-SO-0008#0": 3,
+        "DOC-SO-0015#10": 3,
+        "DOC-SP-0014#10": 3,
+        "DOC-CI-0013#0": 1,
+        "DOC-CI-0015#0": 1,
+        "DOC-CI-0014#0": 1,
+        "DOC-SO-0007#0": 2,
+        "DOC-CI-0017#0": 1,
+        "DOC-SP-0014#11": 1,
+        "DOC-PK-0024#8": 2
+      }
+    },
+    {
+      "id": "Q014",
+      "query": "What should we do if a lead is sitting with a rep on leave?",
+      "type": "policy",
+      "category": "Sales Playbooks",
+      "sourceKey": "DOC-SP-0014#4",
+      "expectedDocIds": [
+        "DOC-SP-0014",
+        "DOC-SO-0015",
+        "DOC-SO-0004",
+        "DOC-CI-0001",
+        "DOC-CI-0009",
+        "DOC-CI-0002"
+      ],
+      "labels": {
+        "DOC-SP-0014#4": 3,
+        "DOC-SO-0015#5": 3,
+        "DOC-SO-0004#0": 3,
+        "DOC-CI-0004#0": 1,
+        "DOC-SO-0013#0": 1,
+        "DOC-SO-0015#11": 3,
+        "DOC-SP-0014#3": 1,
+        "DOC-SP-0014#17": 1,
+        "DOC-CI-0001#0": 3,
+        "DOC-CI-0009#0": 2,
+        "DOC-CI-0002#0": 2
+      }
+    },
+    {
+      "id": "Q015",
+      "query": "What are the key steps to follow during negotiations for large enterprise agreements?",
+      "type": "paraphrase",
+      "category": "Sales Playbooks",
+      "sourceKey": "DOC-SP-0004#0",
+      "expectedDocIds": [
+        "DOC-SP-0004",
+        "DOC-SP-0014",
+        "DOC-SP-0003",
+        "DOC-PK-0025"
+      ],
+      "labels": {
+        "DOC-SP-0004#0": 3,
+        "DOC-SP-0007#0": 1,
+        "DOC-SP-0014#9": 3,
+        "DOC-SP-0014#11": 3,
+        "DOC-SP-0014#8": 1,
+        "DOC-SP-0014#5": 1,
+        "DOC-SP-0014#6": 1,
+        "DOC-SP-0014#10": 3,
+        "DOC-SP-0014#1": 2,
+        "DOC-SP-0003#0": 3,
+        "DOC-SP-0014#16": 3,
+        "DOC-SP-0014#7": 2,
+        "DOC-PK-0025#7": 3,
+        "DOC-SP-0014#0": 1,
+        "DOC-PK-0025#9": 2,
+        "DOC-CI-0016#0": 1,
+        "DOC-SP-0009#0": 1,
+        "DOC-SP-0014#2": 2
+      }
+    },
+    {
+      "id": "Q016",
+      "query": "How are annual sales targets determined for each sales representative?",
+      "type": "policy",
+      "category": "Sales Operations",
+      "sourceKey": "DOC-SO-0003#0",
+      "expectedDocIds": [
+        "DOC-SO-0003",
+        "DOC-SO-0015",
+        "DOC-SO-0001"
+      ],
+      "labels": {
+        "DOC-SO-0003#0": 3,
+        "DOC-SO-0015#1": 3,
+        "DOC-SO-0001#0": 2,
+        "DOC-SO-0012#0": 1,
+        "DOC-SO-0015#3": 2,
+        "DOC-SO-0015#0": 1,
+        "DOC-SO-0015#7": 2,
+        "DOC-SO-0015#8": 2
+      }
+    },
+    {
+      "id": "Q017",
+      "query": "What are the main factors that influence buyers to select or abandon Nexora?",
+      "type": "paraphrase",
+      "category": "Market Intelligence",
+      "sourceKey": "DOC-MI-0013#0",
+      "expectedDocIds": [
+        "DOC-MI-0013",
+        "DOC-MI-0016",
+        "DOC-PK-0025",
+        "DOC-PK-0024"
+      ],
+      "labels": {
+        "DOC-MI-0013#0": 3,
+        "DOC-MI-0016#12": 3,
+        "DOC-MI-0016#1": 1,
+        "DOC-MI-0016#2": 1,
+        "DOC-PK-0025#10": 2,
+        "DOC-PK-0005#0": 1,
+        "DOC-PK-0009#0": 1,
+        "DOC-PK-0002#0": 1,
+        "DOC-PK-0024#12": 2,
+        "DOC-PK-0024#14": 2,
+        "DOC-MI-0016#9": 1,
+        "DOC-PK-0024#17": 1,
+        "DOC-PK-0021#0": 1,
+        "DOC-PK-0025#0": 1,
+        "DOC-PK-0024#24": 2,
+        "DOC-PK-0010#0": 1,
+        "DOC-PK-0024#13": 1,
+        "DOC-PK-0024#8": 1,
+        "DOC-PK-0024#16": 1,
+        "DOC-PK-0024#0": 1,
+        "DOC-PK-0020#0": 1,
+        "DOC-PK-0024#21": 1,
+        "DOC-PK-0024#23": 3,
+        "DOC-PK-0024#18": 1,
+        "DOC-PK-0016#0": 1
+      }
+    },
+    {
+      "id": "Q018",
+      "query": "What are the current subscription details for Eskdale Works Ltd and any potential expansion opportunities?",
+      "type": "customer",
+      "category": "Customer Intelligence",
+      "sourceKey": "DOC-CI-0039#0",
+      "expectedDocIds": [
+        "DOC-CI-0039",
+        "DOC-SP-0010",
+        "DOC-CI-0054"
+      ],
+      "labels": {
+        "DOC-CI-0039#0": 3,
+        "DOC-CI-0049#0": 1,
+        "DOC-SP-0010#0": 2,
+        "DOC-CI-0026#0": 1,
+        "DOC-CI-0054#10": 1,
+        "DOC-CI-0027#0": 1,
+        "DOC-CI-0054#12": 2,
+        "DOC-CI-0011#0": 1,
+        "DOC-CI-0048#0": 1,
+        "DOC-CI-0042#0": 1,
+        "DOC-SO-0011#0": 1,
+        "DOC-PK-0024#4": 1,
+        "DOC-CI-0028#0": 1
+      }
+    },
+    {
+      "id": "Q019",
+      "query": "What guidance does the KB provide for the renewal opportunity OPP-0630 for Altura Partners Pty Ltd given their at-risk status?",
+      "type": "multi_hop",
+      "category": "Customer Intelligence",
+      "sourceKey": "DOC-CI-0009#0",
+      "expectedDocIds": [
+        "DOC-CI-0009",
+        "DOC-SP-0014",
+        "DOC-SP-0010",
+        "DOC-CI-0054",
+        "DOC-SO-0015"
+      ],
+      "labels": {
+        "DOC-CI-0009#0": 3,
+        "DOC-CI-0010#0": 1,
+        "DOC-SP-0014#19": 3,
+        "DOC-SP-0010#0": 3,
+        "DOC-CI-0054#6": 3,
+        "DOC-SO-0015#14": 1,
+        "DOC-SO-0015#15": 3,
+        "DOC-CI-0054#7": 1,
+        "DOC-SO-0015#16": 1
+      }
+    },
+    {
+      "id": "Q020",
+      "query": "What should be done if a negotiation has been ongoing for over 45 days?",
+      "type": "paraphrase",
+      "category": "Sales Playbooks",
+      "sourceKey": "DOC-SP-0014#11",
+      "expectedDocIds": [
+        "DOC-SP-0014",
+        "DOC-CI-0018",
+        "DOC-CI-0016",
+        "DOC-CI-0017",
+        "DOC-SP-0004",
+        "DOC-SO-0015",
+        "DOC-SO-0009",
+        "DOC-SO-0007"
+      ],
+      "labels": {
+        "DOC-SP-0014#11": 3,
+        "DOC-SP-0014#17": 1,
+        "DOC-SP-0012#0": 1,
+        "DOC-CI-0018#0": 3,
+        "DOC-SP-0003#0": 1,
+        "DOC-CI-0016#0": 3,
+        "DOC-CI-0017#0": 3,
+        "DOC-SP-0004#0": 3,
+        "DOC-SP-0014#16": 1,
+        "DOC-CI-0002#0": 1,
+        "DOC-SO-0015#11": 3,
+        "DOC-CI-0003#0": 1,
+        "DOC-CI-0001#0": 1,
+        "DOC-SP-0014#20": 1,
+        "DOC-SO-0009#0": 3,
+        "DOC-SP-0008#0": 1,
+        "DOC-SO-0007#0": 2,
+        "DOC-SP-0014#1": 2,
+        "DOC-SP-0014#9": 1,
+        "DOC-SP-0014#18": 1,
+        "DOC-SP-0014#15": 1,
+        "DOC-SO-0015#10": 2,
+        "DOC-SP-0002#0": 1,
+        "DOC-SP-0014#10": 2
+      }
+    },
+    {
+      "id": "Q021",
+      "query": "What strategies should Mei Lim consider for the renewal proposal with Tidewater Medical Group KK, given their at-risk status?",
+      "type": "multi_hop",
+      "category": "Customer Intelligence",
+      "sourceKey": "DOC-CI-0012#0",
+      "expectedDocIds": [
+        "DOC-CI-0012",
+        "DOC-SP-0014",
+        "DOC-SP-0010",
+        "DOC-CI-0054",
+        "DOC-SO-0015"
+      ],
+      "labels": {
+        "DOC-CI-0012#0": 3,
+        "DOC-SP-0014#19": 2,
+        "DOC-SP-0010#0": 3,
+        "DOC-CI-0052#0": 1,
+        "DOC-CI-0053#0": 1,
+        "DOC-CI-0054#13": 2,
+        "DOC-SO-0015#15": 3,
+        "DOC-SP-0004#0": 1,
+        "DOC-SP-0003#0": 1,
+        "DOC-CI-0054#6": 3,
+        "DOC-SO-0015#16": 1
+      }
+    },
+    {
+      "id": "Q022",
+      "query": "What are the advantages and disadvantages of the Vantara Revenue Cloud platform in the European market?",
+      "type": "paraphrase",
+      "category": "Market Intelligence",
+      "sourceKey": "DOC-MI-0002#0",
+      "expectedDocIds": [
+        "DOC-MI-0002",
+        "DOC-MI-0016",
+        "DOC-MI-0009",
+        "DOC-MI-0014",
+        "DOC-MI-0001",
+        "DOC-PK-0005",
+        "DOC-PK-0025"
+      ],
+      "labels": {
+        "DOC-MI-0002#0": 3,
+        "DOC-MI-0016#3": 3,
+        "DOC-PK-0025#10": 1,
+        "DOC-MI-0016#0": 1,
+        "DOC-MI-0009#0": 2,
+        "DOC-MI-0016#8": 2,
+        "DOC-MI-0016#10": 2,
+        "DOC-MI-0016#2": 1,
+        "DOC-SP-0006#0": 1,
+        "DOC-SP-0014#12": 1,
+        "DOC-MI-0016#9": 2,
+        "DOC-MI-0014#0": 2,
+        "DOC-MI-0007#0": 1,
+        "DOC-MI-0001#0": 2,
+        "DOC-CI-0019#0": 1,
+        "DOC-PK-0005#0": 2,
+        "DOC-MI-0016#13": 2,
+        "DOC-CI-0049#0": 1,
+        "DOC-PK-0025#9": 2
+      }
+    },
+    {
+      "id": "Q023",
+      "query": "How is data protected while being transferred and stored in the platform?",
+      "type": "paraphrase",
+      "category": "Product Knowledge",
+      "sourceKey": "DOC-PK-0025#5",
+      "expectedDocIds": [
+        "DOC-PK-0025",
+        "DOC-PK-0007",
+        "DOC-PK-0002",
+        "DOC-PK-0024"
+      ],
+      "labels": {
+        "DOC-PK-0025#5": 3,
+        "DOC-PK-0025#6": 1,
+        "DOC-PK-0025#1": 3,
+        "DOC-PK-0025#11": 3,
+        "DOC-PK-0025#4": 1,
+        "DOC-PK-0025#7": 1,
+        "DOC-PK-0025#0": 1,
+        "DOC-PK-0007#0": 2,
+        "DOC-PK-0002#0": 2,
+        "DOC-SP-0014#14": 1,
+        "DOC-PK-0024#27": 2,
+        "DOC-PK-0025#9": 3,
+        "DOC-PK-0025#2": 1,
+        "DOC-PK-0024#15": 3,
+        "DOC-MI-0016#2": 1
+      }
+    },
+    {
+      "id": "Q024",
+      "query": "What are the commission percentages for new sales, existing customer growth, and contract renewals?",
+      "type": "paraphrase",
+      "category": "Sales Operations",
+      "sourceKey": "DOC-SO-0015#3",
+      "expectedDocIds": [
+        "DOC-SO-0015",
+        "DOC-SO-0001",
+        "DOC-CI-0054"
+      ],
+      "labels": {
+        "DOC-SO-0015#3": 3,
+        "DOC-SO-0001#0": 3,
+        "DOC-CI-0054#13": 2
+      }
+    },
+    {
+      "id": "Q025",
+      "query": "What is the average duration for enterprise deals with over 1,000 employees?",
+      "type": "policy",
+      "category": "Sales Playbooks",
+      "sourceKey": "DOC-SP-0007#0",
+      "expectedDocIds": [
+        "DOC-SP-0007",
+        "DOC-SP-0014",
+        "DOC-PK-0024",
+        "DOC-MI-0002"
+      ],
+      "labels": {
+        "DOC-SP-0007#0": 3,
+        "DOC-SP-0004#0": 1,
+        "DOC-SP-0014#1": 3,
+        "DOC-SP-0014#11": 1,
+        "DOC-SP-0014#8": 1,
+        "DOC-PK-0024#22": 2,
+        "DOC-MI-0002#0": 2
+      }
+    },
+    {
+      "id": "Q026",
+      "query": "What is the policy for applying haircuts to deals with pushed expected close dates?",
+      "type": "policy",
+      "category": "Sales Operations",
+      "sourceKey": "DOC-SO-0015#8",
+      "expectedDocIds": [
+        "DOC-SO-0015",
+        "DOC-SO-0006",
+        "DOC-SP-0014"
+      ],
+      "labels": {
+        "DOC-SO-0015#8": 3,
+        "DOC-SP-0003#0": 1,
+        "DOC-SP-0014#16": 1,
+        "DOC-SO-0006#0": 3,
+        "DOC-SO-0015#11": 1,
+        "DOC-SO-0015#10": 1,
+        "DOC-SP-0014#11": 1,
+        "DOC-SP-0008#0": 1,
+        "DOC-SO-0015#7": 1,
+        "DOC-SP-0014#18": 3,
+        "DOC-SO-0015#6": 1,
+        "DOC-SO-0015#0": 1
+      }
+    },
+    {
+      "id": "Q027",
+      "query": "What was the reason for CUST-0019's churn at Pinecrest Education Corp.?",
+      "type": "id_exact",
+      "category": "Customer Intelligence",
+      "sourceKey": "DOC-CI-0051#0",
+      "expectedDocIds": [
+        "DOC-CI-0051",
+        "DOC-MI-0013",
+        "DOC-MI-0016"
+      ],
+      "labels": {
+        "DOC-CI-0051#0": 3,
+        "DOC-MI-0013#0": 3,
+        "DOC-CI-0022#0": 1,
+        "DOC-CI-0009#0": 1,
+        "DOC-MI-0016#12": 2,
+        "DOC-CI-0012#0": 1
+      }
+    },
+    {
+      "id": "Q028",
+      "query": "What are the main features offered by Nexora Conversation Intelligence, and what is its monthly cost per user?",
+      "type": "paraphrase",
+      "category": "Product Knowledge",
+      "sourceKey": "DOC-PK-0017#0",
+      "expectedDocIds": [
+        "DOC-PK-0017",
+        "DOC-PK-0024",
+        "DOC-MI-0016",
+        "DOC-PK-0005"
+      ],
+      "labels": {
+        "DOC-PK-0017#0": 3,
+        "DOC-PK-0024#13": 3,
+        "DOC-PK-0024#27": 1,
+        "DOC-PK-0015#0": 1,
+        "DOC-PK-0020#0": 1,
+        "DOC-PK-0024#6": 1,
+        "DOC-PK-0022#0": 1,
+        "DOC-PK-0024#18": 1,
+        "DOC-MI-0016#9": 2,
+        "DOC-MI-0016#8": 3,
+        "DOC-PK-0016#0": 1,
+        "DOC-PK-0021#0": 1,
+        "DOC-PK-0024#10": 1,
+        "DOC-PK-0013#0": 1,
+        "DOC-PK-0024#12": 1,
+        "DOC-PK-0005#0": 2
+      }
+    },
+    {
+      "id": "Q029",
+      "query": "What should I recommend to a customer with usage above 90% on the Starter plan?",
+      "type": "policy",
+      "category": "Sales Playbooks",
+      "sourceKey": "DOC-SP-0013#0",
+      "expectedDocIds": [
+        "DOC-SP-0013",
+        "DOC-CI-0054",
+        "DOC-PK-0024",
+        "DOC-CI-0026",
+        "DOC-CI-0027",
+        "DOC-CI-0028",
+        "DOC-SP-0010",
+        "DOC-SP-0014",
+        "DOC-SO-0015"
+      ],
+      "labels": {
+        "DOC-SP-0013#0": 3,
+        "DOC-CI-0054#11": 2,
+        "DOC-CI-0054#12": 3,
+        "DOC-PK-0024#20": 3,
+        "DOC-CI-0026#0": 3,
+        "DOC-PK-0001#0": 1,
+        "DOC-CI-0054#10": 1,
+        "DOC-CI-0027#0": 3,
+        "DOC-SP-0014#8": 1,
+        "DOC-CI-0039#0": 1,
+        "DOC-CI-0028#0": 3,
+        "DOC-PK-0024#27": 1,
+        "DOC-CI-0038#0": 1,
+        "DOC-CI-0040#0": 1,
+        "DOC-SP-0010#0": 2,
+        "DOC-SP-0014#20": 3,
+        "DOC-SO-0015#15": 2,
+        "DOC-PK-0024#18": 2
+      }
+    },
+    {
+      "id": "Q030",
+      "query": "What are the steps for escalating a sales issue based on inactivity or pricing conflicts?",
+      "type": "paraphrase",
+      "category": "Sales Operations",
+      "sourceKey": "DOC-SO-0007#0",
+      "expectedDocIds": [
+        "DOC-SO-0007",
+        "DOC-SO-0015",
+        "DOC-SP-0014",
+        "DOC-SP-0012",
+        "DOC-PK-0025",
+        "DOC-SP-0004",
+        "DOC-SP-0008",
+        "DOC-SP-0003",
+        "DOC-CI-0054"
+      ],
+      "labels": {
+        "DOC-SO-0007#0": 3,
+        "DOC-SO-0015#10": 3,
+        "DOC-SP-0014#17": 2,
+        "DOC-SP-0012#0": 2,
+        "DOC-SP-0014#11": 1,
+        "DOC-SP-0014#15": 1,
+        "DOC-PK-0025#13": 2,
+        "DOC-SP-0014#18": 2,
+        "DOC-SO-0015#11": 3,
+        "DOC-SP-0014#10": 1,
+        "DOC-SP-0014#1": 1,
+        "DOC-CI-0054#7": 1,
+        "DOC-SP-0004#0": 2,
+        "DOC-SP-0008#0": 3,
+        "DOC-SP-0014#3": 1,
+        "DOC-SO-0015#15": 3,
+        "DOC-SP-0003#0": 2,
+        "DOC-CI-0054#13": 2
+      }
+    },
+    {
+      "id": "Q031",
+      "query": "How are annual goals determined for each sales representative based on their territory and previous performance?",
+      "type": "paraphrase",
+      "category": "Sales Operations",
+      "sourceKey": "DOC-SO-0015#1",
+      "expectedDocIds": [
+        "DOC-SO-0015",
+        "DOC-SO-0003",
+        "DOC-SO-0012",
+        "DOC-SO-0006",
+        "DOC-SO-0014"
+      ],
+      "labels": {
+        "DOC-SO-0015#1": 3,
+        "DOC-SO-0003#0": 3,
+        "DOC-SO-0015#2": 1,
+        "DOC-SO-0001#0": 1,
+        "DOC-SO-0012#0": 2,
+        "DOC-SO-0006#0": 2,
+        "DOC-SO-0014#0": 2
+      }
+    },
+    {
+      "id": "Q032",
+      "query": "How is subscription income accounted for over a specific period, and what are the terms regarding invoices and discounts?",
+      "type": "paraphrase",
+      "category": "Sales Operations",
+      "sourceKey": "DOC-SO-0002#0",
+      "expectedDocIds": [
+        "DOC-SO-0002",
+        "DOC-SO-0015",
+        "DOC-CI-0054",
+        "DOC-SP-0005",
+        "DOC-SP-0014",
+        "DOC-PK-0024",
+        "DOC-PK-0006",
+        "DOC-SO-0008"
+      ],
+      "labels": {
+        "DOC-SO-0002#0": 3,
+        "DOC-SO-0015#12": 3,
+        "DOC-SO-0015#13": 2,
+        "DOC-SO-0011#0": 1,
+        "DOC-SO-0015#17": 2,
+        "DOC-CI-0054#7": 2,
+        "DOC-SP-0005#0": 3,
+        "DOC-PK-0010#0": 1,
+        "DOC-CI-0023#0": 1,
+        "DOC-SP-0014#10": 2,
+        "DOC-PK-0024#28": 2,
+        "DOC-MI-0016#8": 1,
+        "DOC-PK-0006#0": 2,
+        "DOC-CI-0039#0": 1,
+        "DOC-SO-0015#10": 2,
+        "DOC-SO-0008#0": 2,
+        "DOC-CI-0040#0": 1
+      }
+    },
+    {
+      "id": "Q033",
+      "query": "What are the main features of the Nexora Data Connect integration solution?",
+      "type": "paraphrase",
+      "category": "Product Knowledge",
+      "sourceKey": "DOC-PK-0018#0",
+      "expectedDocIds": [
+        "DOC-PK-0018",
+        "DOC-PK-0024",
+        "DOC-PK-0003",
+        "DOC-CI-0033"
+      ],
+      "labels": {
+        "DOC-PK-0018#0": 3,
+        "DOC-PK-0024#14": 3,
+        "DOC-PK-0002#0": 1,
+        "DOC-PK-0024#27": 1,
+        "DOC-PK-0024#22": 3,
+        "DOC-PK-0003#0": 3,
+        "DOC-CI-0033#0": 2
+      }
+    },
+    {
+      "id": "Q034",
+      "query": "What is the deal stage for OPP-0483 in the Valemont Transport LLC proposal review?",
+      "type": "id_exact",
+      "category": "Customer Intelligence",
+      "sourceKey": "DOC-CI-0003#0",
+      "expectedDocIds": [
+        "DOC-CI-0003",
+        "DOC-SO-0005",
+        "DOC-SO-0015"
+      ],
+      "labels": {
+        "DOC-CI-0003#0": 3,
+        "DOC-SO-0005#0": 2,
+        "DOC-SP-0008#0": 1,
+        "DOC-SO-0015#6": 3
+      }
+    },
+    {
+      "id": "Q035",
+      "query": "What does the Discovery stage involve in the sales process according to the Sales Operations Policy Manual?",
+      "type": "policy",
+      "category": "Sales Operations",
+      "sourceKey": "DOC-SO-0015#6",
+      "expectedDocIds": [
+        "DOC-SO-0015",
+        "DOC-SP-0002",
+        "DOC-SP-0014",
+        "DOC-SO-0005",
+        "DOC-SP-0007",
+        "DOC-MI-0016"
+      ],
+      "labels": {
+        "DOC-SO-0015#6": 3,
+        "DOC-SP-0002#0": 3,
+        "DOC-SP-0014#5": 3,
+        "DOC-SP-0014#1": 2,
+        "DOC-SO-0005#0": 2,
+        "DOC-SP-0014#7": 2,
+        "DOC-SP-0014#6": 2,
+        "DOC-SP-0007#0": 2,
+        "DOC-MI-0016#14": 2
+      }
+    },
+    {
+      "id": "Q036",
+      "query": "What is the current deal stage and value for OPP-0514?",
+      "type": "id_exact",
+      "category": "Customer Intelligence",
+      "sourceKey": "DOC-CI-0017#0",
+      "expectedDocIds": [
+        "DOC-CI-0017"
+      ],
+      "labels": {
+        "DOC-CI-0017#0": 3,
+        "DOC-SO-0014#0": 1
+      }
+    },
+    {
+      "id": "Q037",
+      "query": "What is the current status of the negotiation with Redwood Systems Group?",
+      "type": "customer",
+      "category": "Customer Intelligence",
+      "sourceKey": "DOC-CI-0018#0",
+      "expectedDocIds": [
+        "DOC-CI-0018"
+      ],
+      "labels": {
+        "DOC-CI-0018#0": 3,
+        "DOC-SP-0014#11": 1,
+        "DOC-SP-0004#0": 1
+      }
+    },
+    {
+      "id": "Q038",
+      "query": "What factors contributed to the churn of Beacon Health Ltd's subscription?",
+      "type": "customer",
+      "category": "Customer Intelligence",
+      "sourceKey": "DOC-CI-0053#0",
+      "expectedDocIds": [
+        "DOC-CI-0053",
+        "DOC-MI-0013",
+        "DOC-CI-0022",
+        "DOC-MI-0016",
+        "DOC-CI-0054",
+        "DOC-CI-0009",
+        "DOC-PK-0024"
+      ],
+      "labels": {
+        "DOC-CI-0053#0": 3,
+        "DOC-MI-0013#0": 3,
+        "DOC-CI-0012#0": 1,
+        "DOC-SO-0015#15": 1,
+        "DOC-CI-0042#0": 1,
+        "DOC-CI-0022#0": 2,
+        "DOC-SO-0015#16": 1,
+        "DOC-CI-0039#0": 1,
+        "DOC-MI-0016#12": 3,
+        "DOC-CI-0054#2": 1,
+        "DOC-CI-0054#1": 2,
+        "DOC-CI-0009#0": 2,
+        "DOC-CI-0010#0": 1,
+        "DOC-SO-0015#14": 1,
+        "DOC-CI-0054#3": 1,
+        "DOC-CI-0034#0": 1,
+        "DOC-CI-0054#11": 1,
+        "DOC-PK-0024#11": 2,
+        "DOC-CI-0026#0": 1
+      }
+    },
+    {
+      "id": "Q039",
+      "query": "What is the current status of data residency in different regions, and when will it be available in Asia-Pacific?",
+      "type": "paraphrase",
+      "category": "Product Knowledge",
+      "sourceKey": "DOC-PK-0025#8",
+      "expectedDocIds": [
+        "DOC-PK-0025",
+        "DOC-MI-0011",
+        "DOC-CI-0029",
+        "DOC-MI-0016",
+        "DOC-PK-0024",
+        "DOC-SP-0014",
+        "DOC-PK-0004",
+        "DOC-PK-0002"
+      ],
+      "labels": {
+        "DOC-PK-0025#8": 3,
+        "DOC-MI-0011#0": 2,
+        "DOC-CI-0029#0": 3,
+        "DOC-PK-0025#9": 1,
+        "DOC-MI-0016#2": 3,
+        "DOC-MI-0016#11": 2,
+        "DOC-PK-0025#10": 1,
+        "DOC-PK-0024#26": 3,
+        "DOC-SP-0014#6": 2,
+        "DOC-PK-0004#0": 3,
+        "DOC-MI-0005#0": 1,
+        "DOC-PK-0025#0": 2,
+        "DOC-MI-0016#6": 1,
+        "DOC-PK-0025#5": 2,
+        "DOC-PK-0025#11": 3,
+        "DOC-PK-0025#1": 2,
+        "DOC-SP-0014#14": 3,
+        "DOC-PK-0002#0": 3,
+        "DOC-PK-0024#27": 3
+      }
+    },
+    {
+      "id": "Q040",
+      "query": "What is the exit evidence required at the Proposal stage in the sales motion?",
+      "type": "policy",
+      "category": "Sales Playbooks",
+      "sourceKey": "DOC-SP-0014#1",
+      "expectedDocIds": [
+        "DOC-SP-0014",
+        "DOC-SP-0003",
+        "DOC-SP-0007",
+        "DOC-SP-0004"
+      ],
+      "labels": {
+        "DOC-SP-0014#1": 3,
+        "DOC-SP-0014#7": 1,
+        "DOC-SP-0014#9": 2,
+        "DOC-SP-0014#16": 1,
+        "DOC-SP-0003#0": 2,
+        "DOC-SO-0015#6": 1,
+        "DOC-SO-0005#0": 1,
+        "DOC-SP-0014#8": 3,
+        "DOC-CI-0002#0": 1,
+        "DOC-SO-0008#0": 1,
+        "DOC-SP-0007#0": 2,
+        "DOC-SP-0004#0": 3,
+        "DOC-SO-0007#0": 1,
+        "DOC-SP-0014#17": 1
+      }
+    },
+    {
+      "id": "Q041",
+      "query": "What are the key trends in the revenue intelligence market and how does Nexora compare to its main competitors?",
+      "type": "paraphrase",
+      "category": "Market Intelligence",
+      "sourceKey": "DOC-MI-0016#0",
+      "expectedDocIds": [
+        "DOC-MI-0016",
+        "DOC-MI-0012",
+        "DOC-PK-0025",
+        "DOC-MI-0001",
+        "DOC-PK-0005",
+        "DOC-MI-0007",
+        "DOC-SP-0014"
+      ],
+      "labels": {
+        "DOC-MI-0016#0": 3,
+        "DOC-MI-0016#1": 3,
+        "DOC-PK-0024#6": 1,
+        "DOC-PK-0010#0": 1,
+        "DOC-MI-0016#15": 3,
+        "DOC-MI-0012#0": 3,
+        "DOC-MI-0016#12": 2,
+        "DOC-PK-0025#10": 2,
+        "DOC-MI-0016#2": 2,
+        "DOC-MI-0016#9": 2,
+        "DOC-PK-0024#19": 1,
+        "DOC-MI-0001#0": 3,
+        "DOC-PK-0023#0": 1,
+        "DOC-PK-0005#0": 2,
+        "DOC-MI-0016#8": 2,
+        "DOC-MI-0016#7": 1,
+        "DOC-MI-0016#3": 2,
+        "DOC-PK-0024#1": 1,
+        "DOC-MI-0002#0": 1,
+        "DOC-PK-0017#0": 1,
+        "DOC-MI-0006#0": 1,
+        "DOC-PK-0024#13": 1,
+        "DOC-MI-0007#0": 2,
+        "DOC-PK-0009#0": 1,
+        "DOC-PK-0024#14": 1,
+        "DOC-SP-0006#0": 1,
+        "DOC-PK-0024#5": 1,
+        "DOC-SP-0014#12": 2,
+        "DOC-MI-0016#5": 2,
+        "DOC-MI-0016#4": 2,
+        "DOC-MI-0016#6": 2,
+        "DOC-MI-0016#13": 2,
+        "DOC-MI-0016#17": 1
+      }
+    },
+    {
+      "id": "Q042",
+      "query": "What are the initial steps to address data location, SSO, and security needs during early sales calls?",
+      "type": "paraphrase",
+      "category": "Sales Playbooks",
+      "sourceKey": "DOC-SP-0014#6",
+      "expectedDocIds": [
+        "DOC-SP-0014",
+        "DOC-SP-0002",
+        "DOC-SP-0007",
+        "DOC-PK-0025",
+        "DOC-MI-0016",
+        "DOC-PK-0002",
+        "DOC-PK-0024",
+        "DOC-CI-0054",
+        "DOC-PK-0001",
+        "DOC-PK-0007"
+      ],
+      "labels": {
+        "DOC-SP-0014#6": 3,
+        "DOC-SP-0014#5": 3,
+        "DOC-SP-0002#0": 3,
+        "DOC-SP-0014#20": 3,
+        "DOC-PK-0025#7": 1,
+        "DOC-SP-0007#0": 3,
+        "DOC-CI-0032#0": 1,
+        "DOC-PK-0025#0": 2,
+        "DOC-MI-0016#14": 2,
+        "DOC-PK-0025#4": 1,
+        "DOC-PK-0002#0": 3,
+        "DOC-PK-0024#23": 2,
+        "DOC-CI-0030#0": 1,
+        "DOC-CI-0031#0": 1,
+        "DOC-CI-0054#4": 2,
+        "DOC-PK-0025#1": 3,
+        "DOC-PK-0001#0": 2,
+        "DOC-PK-0007#0": 2,
+        "DOC-PK-0024#15": 2
+      }
+    },
+    {
+      "id": "Q043",
+      "query": "How can we revive opportunities that have not progressed for 30 days?",
+      "type": "paraphrase",
+      "category": "Sales Playbooks",
+      "sourceKey": "DOC-SP-0012#0",
+      "expectedDocIds": [
+        "DOC-SP-0012",
+        "DOC-SP-0014",
+        "DOC-SP-0008",
+        "DOC-SO-0009",
+        "DOC-SO-0015",
+        "DOC-SO-0013",
+        "DOC-CI-0009",
+        "DOC-SP-0003",
+        "DOC-CI-0011"
+      ],
+      "labels": {
+        "DOC-SP-0012#0": 3,
+        "DOC-SP-0014#17": 3,
+        "DOC-SP-0008#0": 2,
+        "DOC-SO-0009#0": 2,
+        "DOC-SO-0015#11": 2,
+        "DOC-SP-0014#18": 2,
+        "DOC-SO-0013#0": 2,
+        "DOC-CI-0009#0": 2,
+        "DOC-CI-0054#9": 1,
+        "DOC-CI-0054#13": 1,
+        "DOC-SP-0014#11": 3,
+        "DOC-CI-0052#0": 1,
+        "DOC-CI-0054#11": 1,
+        "DOC-SP-0014#20": 1,
+        "DOC-SP-0003#0": 3,
+        "DOC-CI-0011#0": 2,
+        "DOC-CI-0054#4": 1,
+        "DOC-CI-0040#0": 1
+      }
+    },
+    {
+      "id": "Q044",
+      "query": "What insights can be drawn from the evaluations of campaign outcomes regarding registration and lead quality?",
+      "type": "paraphrase",
+      "category": "Market Intelligence",
+      "sourceKey": "DOC-MI-0016#16",
+      "expectedDocIds": [
+        "DOC-MI-0016",
+        "DOC-MI-0015",
+        "DOC-SP-0001",
+        "DOC-SP-0014",
+        "DOC-CI-0054",
+        "DOC-MI-0013",
+        "DOC-CI-0020"
+      ],
+      "labels": {
+        "DOC-MI-0016#16": 3,
+        "DOC-MI-0015#0": 3,
+        "DOC-CI-0037#0": 1,
+        "DOC-SP-0001#0": 2,
+        "DOC-SP-0014#2": 2,
+        "DOC-SP-0014#4": 1,
+        "DOC-SP-0014#3": 2,
+        "DOC-SO-0004#0": 1,
+        "DOC-CI-0054#1": 1,
+        "DOC-CI-0054#3": 1,
+        "DOC-CI-0054#13": 2,
+        "DOC-MI-0013#0": 2,
+        "DOC-MI-0016#12": 2,
+        "DOC-CI-0020#0": 2,
+        "DOC-MI-0014#0": 1,
+        "DOC-MI-0016#0": 1,
+        "DOC-MI-0016#1": 1,
+        "DOC-MI-0016#7": 1,
+        "DOC-MI-0016#13": 1
+      }
+    },
+    {
+      "id": "Q045",
+      "query": "What does the Nexora Platform Complete Product Handbook cover regarding implementation and support tiers?",
+      "type": "policy",
+      "category": "Product Knowledge",
+      "sourceKey": "DOC-PK-0024#0",
+      "expectedDocIds": [
+        "DOC-PK-0024",
+        "DOC-PK-0022"
+      ],
+      "labels": {
+        "DOC-PK-0024#0": 3,
+        "DOC-PK-0024#25": 3,
+        "DOC-PK-0024#18": 3,
+        "DOC-PK-0022#0": 3,
+        "DOC-PK-0024#22": 3,
+        "DOC-PK-0024#27": 1,
+        "DOC-PK-0002#0": 1,
+        "DOC-PK-0024#23": 3
+      }
+    },
+    {
+      "id": "Q046",
+      "query": "What are the different types of forecast categories and how is the weighted forecast calculated?",
+      "type": "paraphrase",
+      "category": "Sales Operations",
+      "sourceKey": "DOC-SO-0006#0",
+      "expectedDocIds": [
+        "DOC-SO-0006",
+        "DOC-SO-0015",
+        "DOC-SO-0014",
+        "DOC-SP-0014"
+      ],
+      "labels": {
+        "DOC-SO-0006#0": 3,
+        "DOC-SO-0015#7": 3,
+        "DOC-PK-0024#28": 1,
+        "DOC-SO-0014#0": 2,
+        "DOC-MI-0016#12": 1,
+        "DOC-SP-0014#18": 2
+      }
+    },
+    {
+      "id": "Q047",
+      "query": "What are the key capabilities included in Nexora Premier Support?",
+      "type": "policy",
+      "category": "Product Knowledge",
+      "sourceKey": "DOC-PK-0022#0",
+      "expectedDocIds": [
+        "DOC-PK-0022",
+        "DOC-PK-0024",
+        "DOC-PK-0016"
+      ],
+      "labels": {
+        "DOC-PK-0022#0": 3,
+        "DOC-PK-0024#18": 3,
+        "DOC-PK-0024#25": 3,
+        "DOC-PK-0020#0": 1,
+        "DOC-PK-0016#0": 2,
+        "DOC-PK-0024#21": 1,
+        "DOC-PK-0024#3": 1
+      }
+    },
+    {
+      "id": "Q048",
+      "query": "What are the product limitations regarding data residency regions for India and APAC?",
+      "type": "policy",
+      "category": "Product Knowledge",
+      "sourceKey": "DOC-PK-0004#0",
+      "expectedDocIds": [
+        "DOC-PK-0004",
+        "DOC-PK-0025",
+        "DOC-CI-0029",
+        "DOC-MI-0011",
+        "DOC-MI-0016",
+        "DOC-PK-0024",
+        "DOC-SP-0014",
+        "DOC-MI-0010",
+        "DOC-MI-0005",
+        "DOC-PK-0002",
+        "DOC-PK-0005"
+      ],
+      "labels": {
+        "DOC-PK-0004#0": 3,
+        "DOC-PK-0025#8": 3,
+        "DOC-CI-0029#0": 3,
+        "DOC-MI-0011#0": 2,
+        "DOC-MI-0016#11": 2,
+        "DOC-PK-0025#9": 2,
+        "DOC-PK-0024#26": 3,
+        "DOC-MI-0016#2": 3,
+        "DOC-SP-0014#6": 2,
+        "DOC-PK-0025#10": 1,
+        "DOC-MI-0010#0": 2,
+        "DOC-SP-0014#14": 3,
+        "DOC-MI-0009#0": 1,
+        "DOC-MI-0016#10": 1,
+        "DOC-MI-0005#0": 2,
+        "DOC-MI-0016#6": 2,
+        "DOC-PK-0025#0": 1,
+        "DOC-PK-0025#11": 3,
+        "DOC-PK-0002#0": 3,
+        "DOC-CI-0030#0": 1,
+        "DOC-CI-0031#0": 1,
+        "DOC-PK-0025#1": 2,
+        "DOC-PK-0024#27": 3,
+        "DOC-PK-0025#12": 1,
+        "DOC-PK-0005#0": 2,
+        "DOC-MI-0016#9": 2
+      }
+    },
+    {
+      "id": "Q049",
+      "query": "What is the estimated value of the deal with Wexford Works LLC?",
+      "type": "customer",
+      "category": "Customer Intelligence",
+      "sourceKey": "DOC-CI-0004#0",
+      "expectedDocIds": [
+        "DOC-CI-0004"
+      ],
+      "labels": {
+        "DOC-CI-0004#0": 3
+      }
+    },
+    {
+      "id": "Q050",
+      "query": "What are the current usage and adoption scores for Verdant Stores BV?",
+      "type": "customer",
+      "category": "Customer Intelligence",
+      "sourceKey": "DOC-CI-0026#0",
+      "expectedDocIds": [
+        "DOC-CI-0026"
+      ],
+      "labels": {
+        "DOC-CI-0026#0": 3
+      }
+    },
+    {
+      "id": "Q051",
+      "query": "What is the renewal pricing policy for customers regarding discounts and uplifts?",
+      "type": "customer",
+      "category": "Customer Intelligence",
+      "sourceKey": "DOC-CI-0054#7",
+      "expectedDocIds": [
+        "DOC-CI-0054",
+        "DOC-SP-0014",
+        "DOC-SP-0010",
+        "DOC-SP-0005",
+        "DOC-SO-0015",
+        "DOC-CI-0025"
+      ],
+      "labels": {
+        "DOC-CI-0054#7": 3,
+        "DOC-PK-0016#0": 1,
+        "DOC-PK-0024#12": 1,
+        "DOC-SP-0014#19": 2,
+        "DOC-SP-0010#0": 2,
+        "DOC-CI-0054#6": 2,
+        "DOC-SP-0005#0": 3,
+        "DOC-SO-0015#10": 3,
+        "DOC-CI-0025#0": 2,
+        "DOC-MI-0016#8": 1
+      }
+    },
+    {
+      "id": "Q052",
+      "query": "What is the status of the overdue renewal invoice for Granite Institute Pte Ltd?",
+      "type": "customer",
+      "category": "Customer Intelligence",
+      "sourceKey": "DOC-CI-0023#0",
+      "expectedDocIds": [
+        "DOC-CI-0023",
+        "DOC-CI-0025",
+        "DOC-CI-0054"
+      ],
+      "labels": {
+        "DOC-CI-0023#0": 3,
+        "DOC-CI-0025#0": 3,
+        "DOC-SO-0015#14": 1,
+        "DOC-CI-0054#7": 2
+      }
+    },
+    {
+      "id": "Q053",
+      "query": "What is the effective price for the Strata Sales Suite in APAC deals?",
+      "type": "policy",
+      "category": "Market Intelligence",
+      "sourceKey": "DOC-MI-0016#6",
+      "expectedDocIds": [
+        "DOC-MI-0016",
+        "DOC-MI-0005",
+        "DOC-MI-0007",
+        "DOC-MI-0002"
+      ],
+      "labels": {
+        "DOC-MI-0016#6": 3,
+        "DOC-MI-0005#0": 2,
+        "DOC-MI-0011#0": 1,
+        "DOC-MI-0016#8": 3,
+        "DOC-MI-0007#0": 3,
+        "DOC-PK-0001#0": 1,
+        "DOC-MI-0016#11": 1,
+        "DOC-MI-0016#2": 1,
+        "DOC-PK-0005#0": 1,
+        "DOC-PK-0025#10": 1,
+        "DOC-SP-0014#12": 1,
+        "DOC-MI-0016#9": 2,
+        "DOC-MI-0001#0": 1,
+        "DOC-PK-0024#4": 1,
+        "DOC-MI-0002#0": 2,
+        "DOC-MI-0016#0": 2,
+        "DOC-MI-0016#3": 2,
+        "DOC-SP-0006#0": 1,
+        "DOC-MI-0016#4": 3
+      }
+    },
+    {
+      "id": "Q054",
+      "query": "What is the renewal date for Pinecrest Medical Group Technologies Pvt Ltd?",
+      "type": "customer",
+      "category": "Customer Intelligence",
+      "sourceKey": "DOC-CI-0047#0",
+      "expectedDocIds": [
+        "DOC-CI-0047"
+      ],
+      "labels": {
+        "DOC-CI-0047#0": 3
+      }
+    },
+    {
+      "id": "Q055",
+      "query": "What is the deal stage for OPP-0438?",
+      "type": "id_exact",
+      "category": "Customer Intelligence",
+      "sourceKey": "DOC-CI-0001#0",
+      "expectedDocIds": [
+        "DOC-CI-0001",
+        "DOC-CI-0014"
+      ],
+      "labels": {
+        "DOC-CI-0001#0": 3,
+        "DOC-SO-0005#0": 1,
+        "DOC-CI-0014#0": 3,
+        "DOC-SO-0015#6": 1,
+        "DOC-SP-0012#0": 1,
+        "DOC-SP-0014#17": 1
+      }
+    },
+    {
+      "id": "Q056",
+      "query": "What are the five criteria used to evaluate every incoming or outgoing lead before forming an opportunity?",
+      "type": "paraphrase",
+      "category": "Sales Playbooks",
+      "sourceKey": "DOC-SP-0001#0",
+      "expectedDocIds": [
+        "DOC-SP-0001",
+        "DOC-SP-0014"
+      ],
+      "labels": {
+        "DOC-SP-0001#0": 3,
+        "DOC-SP-0014#2": 3,
+        "DOC-MI-0016#14": 1
+      }
+    },
+    {
+      "id": "Q057",
+      "query": "What is the recommended approach for utilizing the Nexora sales guide from initial contact to contract renewal?",
+      "type": "paraphrase",
+      "category": "Sales Playbooks",
+      "sourceKey": "DOC-SP-0014#0",
+      "expectedDocIds": [
+        "DOC-SP-0014",
+        "DOC-PK-0024",
+        "DOC-PK-0016",
+        "DOC-SP-0013",
+        "DOC-SP-0002",
+        "DOC-CI-0054"
+      ],
+      "labels": {
+        "DOC-SP-0014#0": 3,
+        "DOC-SP-0007#0": 1,
+        "DOC-PK-0024#12": 3,
+        "DOC-PK-0016#0": 2,
+        "DOC-SP-0014#20": 1,
+        "DOC-PK-0024#0": 1,
+        "DOC-PK-0024#5": 1,
+        "DOC-PK-0024#1": 1,
+        "DOC-SP-0014#19": 3,
+        "DOC-PK-0024#20": 2,
+        "DOC-PK-0024#21": 2,
+        "DOC-SP-0013#0": 3,
+        "DOC-PK-0024#23": 3,
+        "DOC-MI-0016#12": 1,
+        "DOC-SP-0014#1": 2,
+        "DOC-SP-0002#0": 2,
+        "DOC-CI-0054#13": 2,
+        "DOC-SP-0014#7": 2,
+        "DOC-SP-0014#2": 1,
+        "DOC-SP-0014#6": 1,
+        "DOC-SP-0014#15": 1,
+        "DOC-SP-0014#9": 1,
+        "DOC-SP-0014#8": 1,
+        "DOC-SP-0014#11": 1,
+        "DOC-SP-0014#10": 1,
+        "DOC-SP-0014#13": 1,
+        "DOC-SP-0014#18": 1,
+        "DOC-SP-0014#16": 2,
+        "DOC-SP-0014#17": 1
+      }
+    },
+    {
+      "id": "Q058",
+      "query": "What is the process for getting discounts approved and who is responsible for each discount level?",
+      "type": "paraphrase",
+      "category": "Sales Operations",
+      "sourceKey": "DOC-SO-0015#9",
+      "expectedDocIds": [
+        "DOC-SO-0015",
+        "DOC-SP-0005",
+        "DOC-SO-0008",
+        "DOC-SP-0014",
+        "DOC-SO-0007",
+        "DOC-CI-0054",
+        "DOC-PK-0024",
+        "DOC-CI-0015",
+        "DOC-SP-0004",
+        "DOC-CI-0014",
+        "DOC-MI-0016"
+      ],
+      "labels": {
+        "DOC-SO-0015#9": 3,
+        "DOC-SP-0005#0": 3,
+        "DOC-SO-0008#0": 3,
+        "DOC-SO-0015#10": 2,
+        "DOC-SP-0014#10": 3,
+        "DOC-SO-0007#0": 2,
+        "DOC-CI-0054#7": 2,
+        "DOC-CI-0013#0": 1,
+        "DOC-PK-0024#8": 3,
+        "DOC-CI-0015#0": 2,
+        "DOC-SP-0004#0": 2,
+        "DOC-SO-0015#0": 2,
+        "DOC-CI-0014#0": 2,
+        "DOC-MI-0016#8": 3
+      }
+    },
+    {
+      "id": "Q059",
+      "query": "What is the recommended upsell strategy for Zinnia Digital Ltd given their current deal stage and customer needs?",
+      "type": "multi_hop",
+      "category": "Customer Intelligence",
+      "sourceKey": "DOC-CI-0027#0",
+      "expectedDocIds": [
+        "DOC-CI-0027",
+        "DOC-CI-0026",
+        "DOC-SP-0013",
+        "DOC-CI-0028",
+        "DOC-SP-0014",
+        "DOC-PK-0024",
+        "DOC-CI-0054",
+        "DOC-CI-0033",
+        "DOC-MI-0008",
+        "DOC-SP-0010"
+      ],
+      "labels": {
+        "DOC-CI-0027#0": 3,
+        "DOC-CI-0026#0": 2,
+        "DOC-SP-0013#0": 3,
+        "DOC-CI-0028#0": 2,
+        "DOC-SP-0014#20": 3,
+        "DOC-PK-0024#20": 3,
+        "DOC-CI-0054#10": 2,
+        "DOC-CI-0054#12": 3,
+        "DOC-CI-0038#0": 1,
+        "DOC-SP-0014#19": 1,
+        "DOC-CI-0039#0": 1,
+        "DOC-CI-0054#13": 2,
+        "DOC-CI-0033#0": 2,
+        "DOC-MI-0016#11": 1,
+        "DOC-MI-0008#0": 2,
+        "DOC-SP-0010#0": 2
+      }
+    },
+    {
+      "id": "Q060",
+      "query": "What are the key components of a close in the sales process according to the Enterprise Sales Master Playbook?",
+      "type": "policy",
+      "category": "Sales Playbooks",
+      "sourceKey": "DOC-SP-0014#16",
+      "expectedDocIds": [
+        "DOC-SP-0014",
+        "DOC-SP-0003"
+      ],
+      "labels": {
+        "DOC-SP-0014#16": 3,
+        "DOC-SP-0014#9": 2,
+        "DOC-SP-0003#0": 3,
+        "DOC-SP-0014#8": 1,
+        "DOC-SP-0014#7": 2,
+        "DOC-SP-0007#0": 1,
+        "DOC-SP-0014#13": 1,
+        "DOC-SP-0004#0": 1,
+        "DOC-SP-0014#11": 2,
+        "DOC-SP-0014#10": 3
+      }
+    },
+    {
+      "id": "Q061",
+      "query": "What feature request did CUST-0018 make regarding SSO?",
+      "type": "id_exact",
+      "category": "Customer Intelligence",
+      "sourceKey": "DOC-CI-0032#0",
+      "expectedDocIds": [
+        "DOC-CI-0032",
+        "DOC-PK-0025",
+        "DOC-PK-0007"
+      ],
+      "labels": {
+        "DOC-CI-0032#0": 3,
+        "DOC-PK-0025#2": 2,
+        "DOC-CI-0054#10": 1,
+        "DOC-PK-0007#0": 2,
+        "DOC-SP-0014#14": 1,
+        "DOC-PK-0025#11": 2,
+        "DOC-CI-0054#11": 1,
+        "DOC-SP-0014#5": 1,
+        "DOC-PK-0025#1": 3,
+        "DOC-SP-0014#8": 1
+      }
+    },
+    {
+      "id": "Q062",
+      "query": "What is the first touch time for leads with a score of 80 or more according to the speed rules?",
+      "type": "policy",
+      "category": "Sales Playbooks",
+      "sourceKey": "DOC-SP-0014#3",
+      "expectedDocIds": [
+        "DOC-SP-0014",
+        "DOC-SO-0015",
+        "DOC-SO-0004",
+        "DOC-SP-0001",
+        "DOC-CI-0005",
+        "DOC-CI-0004"
+      ],
+      "labels": {
+        "DOC-SP-0014#3": 3,
+        "DOC-SO-0015#5": 3,
+        "DOC-SO-0004#0": 3,
+        "DOC-SP-0001#0": 3,
+        "DOC-CI-0005#0": 3,
+        "DOC-CI-0004#0": 3
+      }
+    },
+    {
+      "id": "Q063",
+      "query": "What are the rules included in pipeline automation for stale-deal alerts and follow-up tasks?",
+      "type": "policy",
+      "category": "Product Knowledge",
+      "sourceKey": "DOC-PK-0008#0",
+      "expectedDocIds": [
+        "DOC-PK-0008",
+        "DOC-PK-0012",
+        "DOC-PK-0024",
+        "DOC-SO-0015",
+        "DOC-SP-0003",
+        "DOC-SP-0014"
+      ],
+      "labels": {
+        "DOC-PK-0008#0": 3,
+        "DOC-PK-0012#0": 2,
+        "DOC-PK-0024#8": 3,
+        "DOC-SO-0015#11": 1,
+        "DOC-SO-0009#0": 1,
+        "DOC-SP-0014#17": 1,
+        "DOC-SP-0012#0": 1,
+        "DOC-SP-0014#11": 1,
+        "DOC-SO-0015#10": 2,
+        "DOC-SP-0003#0": 2,
+        "DOC-SP-0014#18": 2,
+        "DOC-SP-0004#0": 1
+      }
+    },
+    {
+      "id": "Q064",
+      "query": "What are the key capabilities of Nexora Forecast Pro?",
+      "type": "policy",
+      "category": "Product Knowledge",
+      "sourceKey": "DOC-PK-0011#0",
+      "expectedDocIds": [
+        "DOC-PK-0011",
+        "DOC-PK-0024",
+        "DOC-PK-0006",
+        "DOC-MI-0016",
+        "DOC-MI-0012",
+        "DOC-PK-0016"
+      ],
+      "labels": {
+        "DOC-PK-0011#0": 3,
+        "DOC-PK-0024#7": 3,
+        "DOC-MI-0016#9": 1,
+        "DOC-PK-0005#0": 1,
+        "DOC-PK-0024#6": 1,
+        "DOC-PK-0010#0": 1,
+        "DOC-PK-0006#0": 2,
+        "DOC-PK-0009#0": 1,
+        "DOC-PK-0024#1": 1,
+        "DOC-PK-0024#5": 1,
+        "DOC-MI-0016#15": 2,
+        "DOC-MI-0012#0": 2,
+        "DOC-PK-0024#12": 2,
+        "DOC-MI-0016#12": 2,
+        "DOC-PK-0024#11": 2,
+        "DOC-PK-0016#0": 2,
+        "DOC-PK-0024#8": 3
+      }
+    },
+    {
+      "id": "Q065",
+      "query": "What are the built-in connections available for the integration, and how often does data sync occur?",
+      "type": "paraphrase",
+      "category": "Product Knowledge",
+      "sourceKey": "DOC-PK-0003#0",
+      "expectedDocIds": [
+        "DOC-PK-0003",
+        "DOC-PK-0024",
+        "DOC-PK-0018"
+      ],
+      "labels": {
+        "DOC-PK-0003#0": 3,
+        "DOC-PK-0024#14": 3,
+        "DOC-PK-0018#0": 3,
+        "DOC-PK-0024#27": 3,
+        "DOC-PK-0002#0": 1,
+        "DOC-CI-0033#0": 1,
+        "DOC-SP-0014#14": 1,
+        "DOC-PK-0024#20": 2,
+        "DOC-SP-0013#0": 1,
+        "DOC-PK-0001#0": 1,
+        "DOC-PK-0024#4": 2
+      }
+    },
+    {
+      "id": "Q066",
+      "query": "What are the primary sectors driving demand in the North American market, and what are the key areas for growth?",
+      "type": "paraphrase",
+      "category": "Market Intelligence",
+      "sourceKey": "DOC-MI-0008#0",
+      "expectedDocIds": [
+        "DOC-MI-0008",
+        "DOC-MI-0016"
+      ],
+      "labels": {
+        "DOC-MI-0008#0": 3,
+        "DOC-MI-0016#10": 3,
+        "DOC-CI-0046#0": 1,
+        "DOC-SO-0013#0": 1
+      }
+    },
+    {
+      "id": "Q067",
+      "query": "What is the renewal date for customer CUST-0060?",
+      "type": "id_exact",
+      "category": "Customer Intelligence",
+      "sourceKey": "DOC-CI-0046#0",
+      "expectedDocIds": [
+        "DOC-CI-0046"
+      ],
+      "labels": {
+        "DOC-CI-0046#0": 3
+      }
+    },
+    {
+      "id": "Q068",
+      "query": "What products has Birchwood Campus Technologies Pvt Ltd currently purchased?",
+      "type": "customer",
+      "category": "Customer Intelligence",
+      "sourceKey": "DOC-CI-0033#0",
+      "expectedDocIds": [
+        "DOC-CI-0033"
+      ],
+      "labels": {
+        "DOC-CI-0033#0": 3
+      }
+    },
+    {
+      "id": "Q069",
+      "query": "How should open sales opportunities be evaluated and prioritized on a weekly basis?",
+      "type": "paraphrase",
+      "category": "Sales Playbooks",
+      "sourceKey": "DOC-SP-0014#18",
+      "expectedDocIds": [
+        "DOC-SP-0014",
+        "DOC-SP-0008",
+        "DOC-SO-0015",
+        "DOC-SO-0009",
+        "DOC-PK-0006",
+        "DOC-SO-0006",
+        "DOC-SO-0013"
+      ],
+      "labels": {
+        "DOC-SP-0014#18": 3,
+        "DOC-SP-0008#0": 3,
+        "DOC-SO-0015#11": 2,
+        "DOC-SO-0009#0": 2,
+        "DOC-SP-0012#0": 1,
+        "DOC-SO-0015#16": 1,
+        "DOC-SP-0014#2": 1,
+        "DOC-SO-0015#8": 1,
+        "DOC-SP-0014#1": 1,
+        "DOC-SP-0002#0": 1,
+        "DOC-SP-0014#5": 1,
+        "DOC-PK-0006#0": 2,
+        "DOC-MI-0016#14": 1,
+        "DOC-SO-0015#10": 1,
+        "DOC-SO-0015#7": 3,
+        "DOC-SO-0015#6": 2,
+        "DOC-SP-0014#4": 1,
+        "DOC-SP-0014#3": 2,
+        "DOC-SO-0006#0": 3,
+        "DOC-SO-0013#0": 2,
+        "DOC-SO-0007#0": 1
+      }
+    },
+    {
+      "id": "Q070",
+      "query": "What is the current status of the complaint raised by Northfield Financial LLC regarding their dashboard performance?",
+      "type": "customer",
+      "category": "Customer Intelligence",
+      "sourceKey": "DOC-CI-0036#0",
+      "expectedDocIds": [
+        "DOC-CI-0036",
+        "DOC-CI-0054"
+      ],
+      "labels": {
+        "DOC-CI-0036#0": 3,
+        "DOC-CI-0034#0": 1,
+        "DOC-CI-0035#0": 1,
+        "DOC-CI-0054#9": 2
+      }
+    },
+    {
+      "id": "Q071",
+      "query": "What are the discount limits for renewals without regional manager consent and how are escalations handled for inactive deals?",
+      "type": "paraphrase",
+      "category": "Sales Operations",
+      "sourceKey": "DOC-SO-0015#10",
+      "expectedDocIds": [
+        "DOC-SO-0015",
+        "DOC-SO-0007",
+        "DOC-CI-0054",
+        "DOC-SP-0014",
+        "DOC-SP-0005"
+      ],
+      "labels": {
+        "DOC-SO-0015#10": 3,
+        "DOC-SO-0007#0": 2,
+        "DOC-SP-0014#19": 1,
+        "DOC-CI-0054#7": 3,
+        "DOC-SP-0014#10": 2,
+        "DOC-SP-0005#0": 3,
+        "DOC-SO-0015#9": 3,
+        "DOC-SO-0015#15": 1,
+        "DOC-SP-0010#0": 1,
+        "DOC-SO-0008#0": 1,
+        "DOC-CI-0054#6": 3,
+        "DOC-SO-0015#16": 1
+      }
+    },
+    {
+      "id": "Q072",
+      "query": "What information is retained regarding backups for Enterprise clients and how are audit logs handled in different plans?",
+      "type": "paraphrase",
+      "category": "Product Knowledge",
+      "sourceKey": "DOC-PK-0025#6",
+      "expectedDocIds": [
+        "DOC-PK-0025",
+        "DOC-PK-0024",
+        "DOC-PK-0001"
+      ],
+      "labels": {
+        "DOC-PK-0025#6": 3,
+        "DOC-PK-0024#4": 2,
+        "DOC-SP-0014#8": 1,
+        "DOC-PK-0025#11": 3,
+        "DOC-PK-0007#0": 1,
+        "DOC-PK-0025#5": 1,
+        "DOC-PK-0004#0": 1,
+        "DOC-PK-0001#0": 2,
+        "DOC-PK-0025#9": 2,
+        "DOC-PK-0025#1": 3,
+        "DOC-PK-0024#26": 2,
+        "DOC-PK-0025#0": 1
+      }
+    },
+    {
+      "id": "Q073",
+      "query": "What security features are provided in the Security and Compliance Pack for Nexora's cloud service?",
+      "type": "policy",
+      "category": "Product Knowledge",
+      "sourceKey": "DOC-PK-0025#1",
+      "expectedDocIds": [
+        "DOC-PK-0025",
+        "DOC-PK-0019",
+        "DOC-PK-0024",
+        "DOC-PK-0007"
+      ],
+      "labels": {
+        "DOC-PK-0025#1": 3,
+        "DOC-PK-0019#0": 3,
+        "DOC-PK-0024#15": 3,
+        "DOC-PK-0025#7": 2,
+        "DOC-PK-0007#0": 3,
+        "DOC-PK-0025#0": 1,
+        "DOC-PK-0025#11": 2,
+        "DOC-PK-0024#21": 2,
+        "DOC-PK-0025#6": 2,
+        "DOC-PK-0025#3": 3,
+        "DOC-PK-0025#5": 3,
+        "DOC-PK-0025#2": 2
+      }
+    },
+    {
+      "id": "Q074",
+      "query": "What are the recommended actions for Marlowe Commerce LLC's renewal opportunity OPP-0695 given its current deal stage and customer status?",
+      "type": "multi_hop",
+      "category": "Customer Intelligence",
+      "sourceKey": "DOC-CI-0011#0",
+      "expectedDocIds": [
+        "DOC-CI-0011"
+      ],
+      "labels": {
+        "DOC-CI-0011#0": 3
+      }
+    },
+    {
+      "id": "Q075",
+      "query": "What is the current churn probability for Ivybridge Cloudworks GmbH and what is their renewal date?",
+      "type": "customer",
+      "category": "Customer Intelligence",
+      "sourceKey": "DOC-CI-0006#0",
+      "expectedDocIds": [
+        "DOC-CI-0006"
+      ],
+      "labels": {
+        "DOC-CI-0006#0": 3,
+        "DOC-SO-0015#14": 1
+      }
+    },
+    {
+      "id": "Q076",
+      "query": "What is the starting price per user per month for Nexora?",
+      "type": "policy",
+      "category": "Market Intelligence",
+      "sourceKey": "DOC-MI-0016#9",
+      "expectedDocIds": [
+        "DOC-MI-0016",
+        "DOC-PK-0009",
+        "DOC-PK-0024",
+        "DOC-PK-0017",
+        "DOC-MI-0007",
+        "DOC-PK-0021"
+      ],
+      "labels": {
+        "DOC-MI-0016#9": 3,
+        "DOC-PK-0009#0": 3,
+        "DOC-PK-0024#5": 3,
+        "DOC-PK-0022#0": 1,
+        "DOC-PK-0018#0": 1,
+        "DOC-PK-0024#13": 3,
+        "DOC-PK-0017#0": 3,
+        "DOC-PK-0024#14": 1,
+        "DOC-PK-0024#18": 1,
+        "DOC-MI-0007#0": 2,
+        "DOC-PK-0016#0": 1,
+        "DOC-PK-0024#4": 1,
+        "DOC-PK-0021#0": 3,
+        "DOC-PK-0023#0": 1,
+        "DOC-PK-0024#9": 1,
+        "DOC-PK-0024#16": 1,
+        "DOC-PK-0011#0": 1,
+        "DOC-PK-0024#19": 1,
+        "DOC-PK-0024#12": 1,
+        "DOC-PK-0015#0": 1,
+        "DOC-MI-0016#8": 3,
+        "DOC-PK-0024#10": 1,
+        "DOC-PK-0024#7": 1
+      }
+    },
+    {
+      "id": "Q077",
+      "query": "What steps should be taken for a deal that has been stalled for 30 days?",
+      "type": "policy",
+      "category": "Sales Playbooks",
+      "sourceKey": "DOC-SP-0014#17",
+      "expectedDocIds": [
+        "DOC-SP-0014",
+        "DOC-SP-0012",
+        "DOC-SP-0003",
+        "DOC-SO-0015",
+        "DOC-SO-0007",
+        "DOC-SO-0009",
+        "DOC-SP-0002"
+      ],
+      "labels": {
+        "DOC-SP-0014#17": 3,
+        "DOC-SP-0012#0": 3,
+        "DOC-SP-0014#11": 1,
+        "DOC-SP-0003#0": 2,
+        "DOC-SP-0014#16": 1,
+        "DOC-CI-0018#0": 1,
+        "DOC-CI-0016#0": 1,
+        "DOC-SO-0015#11": 2,
+        "DOC-CI-0017#0": 1,
+        "DOC-CI-0003#0": 1,
+        "DOC-SO-0007#0": 3,
+        "DOC-SP-0004#0": 1,
+        "DOC-SO-0009#0": 3,
+        "DOC-SP-0014#20": 1,
+        "DOC-SP-0008#0": 1,
+        "DOC-SO-0015#10": 3,
+        "DOC-CI-0002#0": 1,
+        "DOC-SP-0014#15": 1,
+        "DOC-CI-0001#0": 1,
+        "DOC-CI-0013#0": 1,
+        "DOC-SP-0014#18": 2,
+        "DOC-SP-0014#4": 1,
+        "DOC-SP-0014#1": 1,
+        "DOC-CI-0015#0": 1,
+        "DOC-SP-0002#0": 2,
+        "DOC-CI-0025#0": 1,
+        "DOC-SP-0014#19": 2,
+        "DOC-CI-0054#9": 1,
+        "DOC-SP-0014#6": 1,
+        "DOC-SP-0014#5": 1,
+        "DOC-SP-0014#9": 2,
+        "DOC-SP-0014#8": 1,
+        "DOC-SP-0014#10": 2,
+        "DOC-SP-0014#13": 1
+      }
+    },
+    {
+      "id": "Q078",
+      "query": "What is the pricing model for the Nexora Sales Cloud and how often is it billed?",
+      "type": "policy",
+      "category": "Product Knowledge",
+      "sourceKey": "DOC-PK-0024#5",
+      "expectedDocIds": [
+        "DOC-PK-0024",
+        "DOC-PK-0009",
+        "DOC-MI-0016",
+        "DOC-PK-0013",
+        "DOC-PK-0001"
+      ],
+      "labels": {
+        "DOC-PK-0024#5": 3,
+        "DOC-PK-0009#0": 3,
+        "DOC-MI-0016#8": 3,
+        "DOC-PK-0024#10": 2,
+        "DOC-PK-0021#0": 1,
+        "DOC-PK-0022#0": 1,
+        "DOC-PK-0024#16": 2,
+        "DOC-PK-0024#11": 1,
+        "DOC-PK-0013#0": 2,
+        "DOC-PK-0024#9": 2,
+        "DOC-PK-0024#8": 2,
+        "DOC-MI-0007#0": 1,
+        "DOC-PK-0001#0": 3,
+        "DOC-PK-0024#13": 1,
+        "DOC-PK-0024#27": 1,
+        "DOC-PK-0024#4": 2,
+        "DOC-PK-0024#15": 3
+      }
+    },
+    {
+      "id": "Q079",
+      "query": "How does the Nexora platform ensure traceability between sales pipeline, contracts, and customer health signals?",
+      "type": "policy",
+      "category": "Product Knowledge",
+      "sourceKey": "DOC-PK-0024#1",
+      "expectedDocIds": [
+        "DOC-PK-0024",
+        "DOC-MI-0016",
+        "DOC-MI-0012",
+        "DOC-PK-0015",
+        "DOC-PK-0014"
+      ],
+      "labels": {
+        "DOC-PK-0024#1": 3,
+        "DOC-PK-0024#11": 2,
+        "DOC-PK-0009#0": 1,
+        "DOC-PK-0024#6": 1,
+        "DOC-MI-0016#15": 3,
+        "DOC-MI-0012#0": 3,
+        "DOC-PK-0024#2": 1,
+        "DOC-PK-0015#0": 2,
+        "DOC-PK-0010#0": 1,
+        "DOC-PK-0024#8": 1,
+        "DOC-PK-0024#10": 1,
+        "DOC-PK-0024#12": 2,
+        "DOC-PK-0012#0": 1,
+        "DOC-PK-0014#0": 2,
+        "DOC-PK-0024#19": 2,
+        "DOC-PK-0024#7": 2
+      }
+    },
+    {
+      "id": "Q080",
+      "query": "What features does the Nexora Contract Hub offer for managing contracts and tracking important dates?",
+      "type": "paraphrase",
+      "category": "Product Knowledge",
+      "sourceKey": "DOC-PK-0024#10",
+      "expectedDocIds": [
+        "DOC-PK-0024",
+        "DOC-PK-0014"
+      ],
+      "labels": {
+        "DOC-PK-0024#10": 3,
+        "DOC-PK-0014#0": 3,
+        "DOC-PK-0024#2": 2,
+        "DOC-PK-0024#3": 2
+      }
+    },
+    {
+      "id": "Q081",
+      "query": "What capabilities are included in the Professional plan of the Nexora Platform?",
+      "type": "policy",
+      "category": "Product Knowledge",
+      "sourceKey": "DOC-PK-0024#4",
+      "expectedDocIds": [
+        "DOC-PK-0024",
+        "DOC-PK-0002",
+        "DOC-PK-0009",
+        "DOC-PK-0020",
+        "DOC-PK-0025"
+      ],
+      "labels": {
+        "DOC-PK-0024#4": 3,
+        "DOC-PK-0024#27": 2,
+        "DOC-PK-0002#0": 2,
+        "DOC-PK-0009#0": 2,
+        "DOC-PK-0024#14": 2,
+        "DOC-PK-0020#0": 2,
+        "DOC-PK-0024#16": 2,
+        "DOC-PK-0010#0": 1,
+        "DOC-PK-0025#1": 2,
+        "DOC-PK-0024#15": 1,
+        "DOC-PK-0021#0": 1,
+        "DOC-PK-0011#0": 1,
+        "DOC-PK-0016#0": 1,
+        "DOC-PK-0024#9": 1,
+        "DOC-PK-0024#11": 1,
+        "DOC-PK-0024#8": 1
+      }
+    },
+    {
+      "id": "Q082",
+      "query": "What is the pricing structure for the Strata Sales Suite in the Asia-Pacific region?",
+      "type": "policy",
+      "category": "Market Intelligence",
+      "sourceKey": "DOC-MI-0005#0",
+      "expectedDocIds": [
+        "DOC-MI-0005",
+        "DOC-MI-0016",
+        "DOC-MI-0007",
+        "DOC-PK-0005",
+        "DOC-PK-0025",
+        "DOC-SP-0014"
+      ],
+      "labels": {
+        "DOC-MI-0005#0": 3,
+        "DOC-MI-0016#6": 3,
+        "DOC-MI-0011#0": 1,
+        "DOC-MI-0016#8": 3,
+        "DOC-MI-0016#11": 1,
+        "DOC-MI-0007#0": 3,
+        "DOC-MI-0016#2": 1,
+        "DOC-PK-0005#0": 2,
+        "DOC-CI-0029#0": 1,
+        "DOC-PK-0025#10": 2,
+        "DOC-SP-0014#12": 2,
+        "DOC-MI-0016#9": 2
+      }
+    },
+    {
+      "id": "Q083",
+      "query": "What is the current deal stage and value for Radnor Health Corp. in relation to their customer status being at risk?",
+      "type": "multi_hop",
+      "category": "Customer Intelligence",
+      "sourceKey": "DOC-CI-0021#0",
+      "expectedDocIds": [
+        "DOC-CI-0021",
+        "DOC-SO-0015",
+        "DOC-CI-0054",
+        "DOC-CI-0008",
+        "DOC-CI-0012",
+        "DOC-CI-0007",
+        "DOC-CI-0020"
+      ],
+      "labels": {
+        "DOC-CI-0021#0": 3,
+        "DOC-SO-0015#15": 1,
+        "DOC-PK-0015#0": 1,
+        "DOC-SO-0015#14": 2,
+        "DOC-CI-0054#2": 2,
+        "DOC-CI-0054#3": 1,
+        "DOC-CI-0008#0": 3,
+        "DOC-CI-0012#0": 3,
+        "DOC-CI-0007#0": 3,
+        "DOC-CI-0054#15": 1,
+        "DOC-CI-0020#0": 2
+      }
+    },
+    {
+      "id": "Q084",
+      "query": "What should I consider when evaluating the customer score for a specific account?",
+      "type": "customer",
+      "category": "Customer Intelligence",
+      "sourceKey": "DOC-CI-0054#3",
+      "expectedDocIds": [
+        "DOC-CI-0054",
+        "DOC-SO-0015",
+        "DOC-SO-0010",
+        "DOC-PK-0024",
+        "DOC-SP-0001",
+        "DOC-SP-0014",
+        "DOC-MI-0016"
+      ],
+      "labels": {
+        "DOC-CI-0054#3": 3,
+        "DOC-SO-0015#16": 1,
+        "DOC-SO-0015#15": 2,
+        "DOC-SO-0010#0": 3,
+        "DOC-CI-0054#2": 3,
+        "DOC-PK-0024#11": 2,
+        "DOC-CI-0054#15": 1,
+        "DOC-CI-0054#11": 2,
+        "DOC-PK-0015#0": 1,
+        "DOC-SP-0001#0": 2,
+        "DOC-CI-0037#0": 1,
+        "DOC-SP-0014#20": 1,
+        "DOC-MI-0016#14": 1,
+        "DOC-CI-0054#8": 1,
+        "DOC-CI-0054#9": 1,
+        "DOC-SP-0014#2": 2,
+        "DOC-SO-0015#14": 2,
+        "DOC-SP-0014#3": 1,
+        "DOC-MI-0016#16": 1,
+        "DOC-CI-0054#1": 3,
+        "DOC-SP-0014#5": 1,
+        "DOC-MI-0016#12": 2,
+        "DOC-CI-0040#0": 1,
+        "DOC-CI-0054#13": 2,
+        "DOC-CI-0042#0": 1,
+        "DOC-CI-0054#14": 2,
+        "DOC-CI-0054#0": 3,
+        "DOC-CI-0054#6": 3,
+        "DOC-CI-0054#4": 2
+      }
+    },
+    {
+      "id": "Q085",
+      "query": "What should be done if there is a high churn probability due to a new sponsor or data feed gap?",
+      "type": "policy",
+      "category": "Sales Operations",
+      "sourceKey": "DOC-SO-0015#16",
+      "expectedDocIds": [
+        "DOC-SO-0015",
+        "DOC-SP-0014",
+        "DOC-CI-0054",
+        "DOC-CI-0006",
+        "DOC-CI-0008",
+        "DOC-SP-0010"
+      ],
+      "labels": {
+        "DOC-SO-0015#16": 3,
+        "DOC-CI-0054#11": 1,
+        "DOC-SP-0014#19": 3,
+        "DOC-CI-0054#6": 3,
+        "DOC-CI-0054#5": 1,
+        "DOC-CI-0054#1": 1,
+        "DOC-SO-0015#15": 1,
+        "DOC-CI-0006#0": 2,
+        "DOC-CI-0008#0": 2,
+        "DOC-SP-0010#0": 3,
+        "DOC-CI-0054#2": 1,
+        "DOC-CI-0007#0": 1,
+        "DOC-SO-0010#0": 1,
+        "DOC-CI-0054#9": 2,
+        "DOC-SO-0015#14": 1,
+        "DOC-MI-0013#0": 1
+      }
+    },
+    {
+      "id": "Q086",
+      "query": "How is subscription revenue recognized according to the Sales Operations Policy Manual?",
+      "type": "policy",
+      "category": "Sales Operations",
+      "sourceKey": "DOC-SO-0015#12",
+      "expectedDocIds": [
+        "DOC-SO-0015",
+        "DOC-SO-0002"
+      ],
+      "labels": {
+        "DOC-SO-0015#12": 3,
+        "DOC-SO-0002#0": 3,
+        "DOC-SO-0015#17": 2
+      }
+    },
+    {
+      "id": "Q087",
+      "query": "What are the main components of the platform that each module interacts with?",
+      "type": "paraphrase",
+      "category": "Product Knowledge",
+      "sourceKey": "DOC-PK-0024#2",
+      "expectedDocIds": [
+        "DOC-PK-0024",
+        "DOC-PK-0025",
+        "DOC-PK-0003"
+      ],
+      "labels": {
+        "DOC-PK-0024#2": 3,
+        "DOC-PK-0024#3": 2,
+        "DOC-PK-0024#5": 3,
+        "DOC-PK-0024#16": 2,
+        "DOC-PK-0024#1": 2,
+        "DOC-PK-0024#20": 1,
+        "DOC-PK-0024#21": 1,
+        "DOC-PK-0024#10": 2,
+        "DOC-PK-0024#14": 2,
+        "DOC-PK-0024#17": 1,
+        "DOC-PK-0024#9": 1,
+        "DOC-PK-0024#13": 1,
+        "DOC-PK-0020#0": 1,
+        "DOC-PK-0024#4": 2,
+        "DOC-PK-0024#8": 1,
+        "DOC-PK-0024#15": 1,
+        "DOC-PK-0024#0": 3,
+        "DOC-MI-0016#1": 1,
+        "DOC-PK-0024#18": 2,
+        "DOC-PK-0024#12": 2,
+        "DOC-PK-0024#11": 2,
+        "DOC-PK-0025#1": 3,
+        "DOC-PK-0003#0": 3,
+        "DOC-PK-0024#27": 1,
+        "DOC-PK-0024#6": 2,
+        "DOC-PK-0024#7": 2,
+        "DOC-PK-0024#19": 2
+      }
+    },
+    {
+      "id": "Q088",
+      "query": "What are the primary industries driving demand in Europe and what are the key buyer requirements in that region?",
+      "type": "paraphrase",
+      "category": "Market Intelligence",
+      "sourceKey": "DOC-MI-0016#10",
+      "expectedDocIds": [
+        "DOC-MI-0016",
+        "DOC-MI-0009",
+        "DOC-MI-0001",
+        "DOC-CI-0030",
+        "DOC-CI-0031",
+        "DOC-PK-0025"
+      ],
+      "labels": {
+        "DOC-MI-0016#10": 3,
+        "DOC-MI-0009#0": 3,
+        "DOC-MI-0001#0": 2,
+        "DOC-PK-0025#9": 1,
+        "DOC-MI-0016#2": 3,
+        "DOC-MI-0016#0": 2,
+        "DOC-CI-0050#0": 1,
+        "DOC-MI-0002#0": 1,
+        "DOC-PK-0002#0": 1,
+        "DOC-CI-0030#0": 2,
+        "DOC-SP-0014#5": 1,
+        "DOC-CI-0031#0": 2,
+        "DOC-PK-0025#11": 2,
+        "DOC-MI-0016#14": 1,
+        "DOC-MI-0016#8": 1,
+        "DOC-MI-0016#12": 2,
+        "DOC-MI-0016#13": 2
+      }
+    },
+    {
+      "id": "Q089",
+      "query": "What was the reason for CUST-0024's churn at Tidewater Fabrication Ltd?",
+      "type": "id_exact",
+      "category": "Customer Intelligence",
+      "sourceKey": "DOC-CI-0052#0",
+      "expectedDocIds": [
+        "DOC-CI-0052"
+      ],
+      "labels": {
+        "DOC-CI-0052#0": 3,
+        "DOC-CI-0012#0": 1
+      }
+    },
+    {
+      "id": "Q090",
+      "query": "What is the main aim of the Sales Operations Policy Manual and what topics does it cover?",
+      "type": "paraphrase",
+      "category": "Sales Operations",
+      "sourceKey": "DOC-SO-0015#0",
+      "expectedDocIds": [
+        "DOC-SO-0015",
+        "DOC-SP-0005"
+      ],
+      "labels": {
+        "DOC-SO-0015#0": 3,
+        "DOC-SO-0015#2": 1,
+        "DOC-SO-0003#0": 1,
+        "DOC-SO-0015#1": 2,
+        "DOC-SO-0015#11": 1,
+        "DOC-SO-0015#6": 1,
+        "DOC-SO-0015#10": 1,
+        "DOC-SO-0015#9": 1,
+        "DOC-SO-0015#3": 1,
+        "DOC-SO-0015#17": 1,
+        "DOC-SO-0015#12": 1,
+        "DOC-SO-0015#16": 1,
+        "DOC-SO-0015#7": 1,
+        "DOC-SO-0015#4": 3,
+        "DOC-SO-0015#13": 2,
+        "DOC-SO-0015#5": 2,
+        "DOC-SP-0005#0": 2,
+        "DOC-SO-0015#8": 3,
+        "DOC-SO-0015#14": 2,
+        "DOC-SO-0015#15": 2
+      }
+    },
+    {
+      "id": "Q091",
+      "query": "What is the pricing model for the Nexora Customer Health Monitor?",
+      "type": "policy",
+      "category": "Product Knowledge",
+      "sourceKey": "DOC-PK-0024#11",
+      "expectedDocIds": [
+        "DOC-PK-0024",
+        "DOC-PK-0015"
+      ],
+      "labels": {
+        "DOC-PK-0024#11": 3,
+        "DOC-PK-0015#0": 3,
+        "DOC-PK-0009#0": 1,
+        "DOC-PK-0021#0": 1,
+        "DOC-PK-0024#14": 1,
+        "DOC-PK-0024#19": 1,
+        "DOC-PK-0024#5": 1,
+        "DOC-PK-0024#16": 1,
+        "DOC-PK-0024#7": 1,
+        "DOC-PK-0011#0": 1,
+        "DOC-MI-0016#8": 1,
+        "DOC-PK-0024#9": 1,
+        "DOC-PK-0024#15": 1,
+        "DOC-MI-0007#0": 1,
+        "DOC-PK-0024#8": 1,
+        "DOC-PK-0024#4": 3,
+        "DOC-PK-0024#0": 1,
+        "DOC-PK-0024#2": 1
+      }
+    },
+    {
+      "id": "Q092",
+      "query": "What types of concessions can be offered during onboarding services?",
+      "type": "paraphrase",
+      "category": "Sales Playbooks",
+      "sourceKey": "DOC-SP-0014#10",
+      "expectedDocIds": [
+        "DOC-SP-0014",
+        "DOC-SP-0004",
+        "DOC-CI-0054",
+        "DOC-CI-0032"
+      ],
+      "labels": {
+        "DOC-SP-0014#10": 3,
+        "DOC-CI-0054#4": 1,
+        "DOC-PK-0024#23": 1,
+        "DOC-CI-0054#5": 1,
+        "DOC-SP-0004#0": 3,
+        "DOC-CI-0054#11": 2,
+        "DOC-PK-0024#22": 1,
+        "DOC-CI-0032#0": 2,
+        "DOC-SO-0015#13": 1,
+        "DOC-SP-0014#9": 2,
+        "DOC-SP-0014#8": 2
+      }
+    },
+    {
+      "id": "Q093",
+      "query": "What are the specific products used by Eskdale Digital BV in our quarterly business review?",
+      "type": "customer",
+      "category": "Customer Intelligence",
+      "sourceKey": "DOC-CI-0049#0",
+      "expectedDocIds": [
+        "DOC-CI-0049",
+        "DOC-CI-0039"
+      ],
+      "labels": {
+        "DOC-CI-0049#0": 3,
+        "DOC-CI-0039#0": 2
+      }
+    },
+    {
+      "id": "Q094",
+      "query": "What are the key capabilities of Nexora Revenue Analytics?",
+      "type": "policy",
+      "category": "Product Knowledge",
+      "sourceKey": "DOC-PK-0010#0",
+      "expectedDocIds": [
+        "DOC-PK-0010",
+        "DOC-PK-0024",
+        "DOC-MI-0016",
+        "DOC-PK-0025",
+        "DOC-PK-0011",
+        "DOC-PK-0006",
+        "DOC-PK-0017"
+      ],
+      "labels": {
+        "DOC-PK-0010#0": 3,
+        "DOC-PK-0024#6": 3,
+        "DOC-MI-0016#0": 2,
+        "DOC-PK-0024#1": 3,
+        "DOC-PK-0024#7": 3,
+        "DOC-PK-0024#12": 3,
+        "DOC-PK-0024#11": 3,
+        "DOC-PK-0025#10": 2,
+        "DOC-MI-0016#12": 2,
+        "DOC-PK-0011#0": 3,
+        "DOC-PK-0024#21": 1,
+        "DOC-PK-0006#0": 3,
+        "DOC-PK-0024#13": 2,
+        "DOC-PK-0017#0": 2
+      }
+    },
+    {
+      "id": "Q095",
+      "query": "What is the deal stage for Redwood Systems Group's opportunity and how many open opportunities does Marcus Carter currently have?",
+      "type": "multi_hop",
+      "category": "Sales Operations",
+      "sourceKey": "DOC-SO-0013#0",
+      "expectedDocIds": [
+        "DOC-SO-0013",
+        "DOC-CI-0018",
+        "DOC-CI-0002",
+        "DOC-CI-0016"
+      ],
+      "labels": {
+        "DOC-SO-0013#0": 3,
+        "DOC-CI-0018#0": 3,
+        "DOC-CI-0002#0": 2,
+        "DOC-CI-0016#0": 2,
+        "DOC-CI-0019#0": 1,
+        "DOC-SO-0014#0": 1
+      }
+    },
+    {
+      "id": "Q096",
+      "query": "What should I do if a prospect says their budget is frozen?",
+      "type": "policy",
+      "category": "Sales Playbooks",
+      "sourceKey": "DOC-SP-0009#0",
+      "expectedDocIds": [
+        "DOC-SP-0009",
+        "DOC-SP-0014",
+        "DOC-CI-0001"
+      ],
+      "labels": {
+        "DOC-SP-0009#0": 3,
+        "DOC-SP-0014#13": 3,
+        "DOC-SP-0001#0": 1,
+        "DOC-CI-0001#0": 2
+      }
+    },
+    {
+      "id": "Q097",
+      "query": "How should we evaluate and rank current opportunities on a weekly basis based on potential value and recent activities?",
+      "type": "paraphrase",
+      "category": "Sales Playbooks",
+      "sourceKey": "DOC-SP-0008#0",
+      "expectedDocIds": [
+        "DOC-SP-0008",
+        "DOC-SP-0014",
+        "DOC-SO-0009",
+        "DOC-SO-0015",
+        "DOC-SO-0006",
+        "DOC-SP-0001",
+        "DOC-SO-0013",
+        "DOC-MI-0016",
+        "DOC-SO-0014"
+      ],
+      "labels": {
+        "DOC-SP-0008#0": 3,
+        "DOC-SP-0014#18": 3,
+        "DOC-SO-0009#0": 2,
+        "DOC-SP-0012#0": 1,
+        "DOC-SO-0015#16": 1,
+        "DOC-SO-0005#0": 1,
+        "DOC-SO-0015#11": 2,
+        "DOC-PK-0006#0": 1,
+        "DOC-SO-0006#0": 2,
+        "DOC-CI-0037#0": 1,
+        "DOC-SP-0001#0": 2,
+        "DOC-SO-0013#0": 2,
+        "DOC-SP-0014#20": 2,
+        "DOC-MI-0016#16": 2,
+        "DOC-SO-0015#7": 3,
+        "DOC-SO-0014#0": 2
+      }
+    },
+    {
+      "id": "Q098",
+      "query": "What strategies can we implement for a customer experiencing only a fraction of purchased seats active?",
+      "type": "customer",
+      "category": "Customer Intelligence",
+      "sourceKey": "DOC-CI-0054#5",
+      "expectedDocIds": [
+        "DOC-CI-0054",
+        "DOC-CI-0020",
+        "DOC-PK-0024",
+        "DOC-SP-0010",
+        "DOC-CI-0040",
+        "DOC-CI-0026"
+      ],
+      "labels": {
+        "DOC-CI-0054#5": 3,
+        "DOC-CI-0054#11": 1,
+        "DOC-CI-0020#0": 3,
+        "DOC-CI-0054#4": 3,
+        "DOC-PK-0024#24": 2,
+        "DOC-CI-0039#0": 1,
+        "DOC-CI-0054#1": 2,
+        "DOC-SP-0010#0": 2,
+        "DOC-CI-0040#0": 2,
+        "DOC-CI-0026#0": 2,
+        "DOC-CI-0054#0": 3,
+        "DOC-CI-0054#6": 3,
+        "DOC-CI-0054#2": 1,
+        "DOC-CI-0054#3": 1,
+        "DOC-CI-0054#12": 1,
+        "DOC-CI-0054#15": 1,
+        "DOC-CI-0054#14": 1
+      }
+    },
+    {
+      "id": "Q099",
+      "query": "How should I document objections and what happens if they remain unresolved after multiple calls?",
+      "type": "paraphrase",
+      "category": "Sales Playbooks",
+      "sourceKey": "DOC-SP-0014#15",
+      "expectedDocIds": [
+        "DOC-SP-0014",
+        "DOC-SO-0007",
+        "DOC-SP-0008",
+        "DOC-CI-0029"
+      ],
+      "labels": {
+        "DOC-SP-0014#15": 3,
+        "DOC-SP-0009#0": 1,
+        "DOC-SP-0014#13": 1,
+        "DOC-SO-0007#0": 3,
+        "DOC-SP-0006#0": 1,
+        "DOC-CI-0054#9": 1,
+        "DOC-SP-0014#11": 2,
+        "DOC-SP-0014#17": 3,
+        "DOC-SP-0002#0": 1,
+        "DOC-CI-0035#0": 1,
+        "DOC-CI-0036#0": 1,
+        "DOC-CI-0034#0": 1,
+        "DOC-SP-0008#0": 3,
+        "DOC-CI-0029#0": 2,
+        "DOC-SP-0014#18": 3
+      }
+    },
+    {
+      "id": "Q100",
+      "query": "What guidance does the KB provide for the overdue renewal invoice for Vantage Commerce KK, considering the dispute over the 5% price uplift?",
+      "type": "multi_hop",
+      "category": "Customer Intelligence",
+      "sourceKey": "DOC-CI-0025#0",
+      "expectedDocIds": [
+        "DOC-CI-0025",
+        "DOC-CI-0054",
+        "DOC-CI-0023",
+        "DOC-SO-0015",
+        "DOC-CI-0024",
+        "DOC-SP-0014"
+      ],
+      "labels": {
+        "DOC-CI-0025#0": 3,
+        "DOC-CI-0054#7": 3,
+        "DOC-CI-0023#0": 2,
+        "DOC-SO-0015#14": 3,
+        "DOC-CI-0024#0": 2,
+        "DOC-SP-0014#19": 2,
+        "DOC-SO-0015#10": 2
+      }
+    },
+    {
+      "id": "Q101",
+      "query": "What are the key features of Nexora's revenue intelligence platform?",
+      "type": "policy",
+      "category": "Market Intelligence",
+      "sourceKey": "DOC-MI-0012#0",
+      "expectedDocIds": [
+        "DOC-MI-0012",
+        "DOC-PK-0024",
+        "DOC-PK-0010",
+        "DOC-MI-0016",
+        "DOC-PK-0023",
+        "DOC-PK-0009",
+        "DOC-PK-0025"
+      ],
+      "labels": {
+        "DOC-MI-0012#0": 3,
+        "DOC-PK-0024#6": 3,
+        "DOC-PK-0010#0": 3,
+        "DOC-MI-0016#15": 3,
+        "DOC-MI-0016#1": 1,
+        "DOC-PK-0024#19": 3,
+        "DOC-PK-0024#1": 3,
+        "DOC-MI-0016#0": 2,
+        "DOC-PK-0023#0": 3,
+        "DOC-PK-0009#0": 3,
+        "DOC-PK-0024#14": 1,
+        "DOC-PK-0024#5": 3,
+        "DOC-MI-0016#12": 1,
+        "DOC-PK-0024#13": 1,
+        "DOC-PK-0017#0": 1,
+        "DOC-PK-0024#21": 1,
+        "DOC-PK-0024#7": 1,
+        "DOC-MI-0016#9": 2,
+        "DOC-PK-0018#0": 1,
+        "DOC-PK-0024#12": 2,
+        "DOC-PK-0025#10": 2,
+        "DOC-PK-0024#11": 2,
+        "DOC-PK-0024#0": 3,
+        "DOC-PK-0024#27": 1,
+        "DOC-MI-0016#2": 1
+      }
+    },
+    {
+      "id": "Q102",
+      "query": "What is the customer status for CUST-0263?",
+      "type": "id_exact",
+      "category": "Customer Intelligence",
+      "sourceKey": "DOC-CI-0022#0",
+      "expectedDocIds": [
+        "DOC-CI-0022"
+      ],
+      "labels": {
+        "DOC-CI-0022#0": 3
+      }
+    },
+    {
+      "id": "Q103",
+      "query": "What is the business model of Orbit Revenue and what are its strengths and weaknesses?",
+      "type": "paraphrase",
+      "category": "Market Intelligence",
+      "sourceKey": "DOC-MI-0006#0",
+      "expectedDocIds": [
+        "DOC-MI-0006",
+        "DOC-MI-0016"
+      ],
+      "labels": {
+        "DOC-MI-0006#0": 3,
+        "DOC-MI-0016#7": 3,
+        "DOC-SP-0006#0": 1,
+        "DOC-MI-0008#0": 1,
+        "DOC-SP-0014#12": 1,
+        "DOC-MI-0016#0": 1,
+        "DOC-MI-0012#0": 1,
+        "DOC-MI-0016#15": 1,
+        "DOC-MI-0016#10": 1,
+        "DOC-MI-0016#8": 1,
+        "DOC-PK-0025#10": 1,
+        "DOC-MI-0016#9": 2
+      }
+    },
+    {
+      "id": "Q104",
+      "query": "What are the adoption metrics for our current customers to prevent churn?",
+      "type": "customer",
+      "category": "Customer Intelligence",
+      "sourceKey": "DOC-CI-0054#1",
+      "expectedDocIds": [
+        "DOC-CI-0054",
+        "DOC-CI-0020",
+        "DOC-CI-0022",
+        "DOC-CI-0021",
+        "DOC-SO-0015",
+        "DOC-SO-0010",
+        "DOC-MI-0016",
+        "DOC-MI-0013",
+        "DOC-PK-0024",
+        "DOC-SP-0014",
+        "DOC-CI-0052",
+        "DOC-CI-0007"
+      ],
+      "labels": {
+        "DOC-CI-0054#1": 3,
+        "DOC-CI-0054#15": 2,
+        "DOC-CI-0054#4": 3,
+        "DOC-CI-0054#5": 2,
+        "DOC-CI-0020#0": 3,
+        "DOC-CI-0022#0": 3,
+        "DOC-CI-0021#0": 3,
+        "DOC-SO-0015#15": 2,
+        "DOC-CI-0054#2": 2,
+        "DOC-CI-0054#11": 1,
+        "DOC-CI-0054#6": 2,
+        "DOC-CI-0054#13": 1,
+        "DOC-SO-0010#0": 3,
+        "DOC-MI-0016#12": 2,
+        "DOC-CI-0040#0": 1,
+        "DOC-CI-0054#0": 1,
+        "DOC-SO-0015#16": 1,
+        "DOC-MI-0013#0": 2,
+        "DOC-CI-0054#12": 1,
+        "DOC-PK-0024#23": 3,
+        "DOC-SP-0014#19": 2,
+        "DOC-CI-0052#0": 2,
+        "DOC-CI-0039#0": 1,
+        "DOC-CI-0038#0": 1,
+        "DOC-CI-0007#0": 2,
+        "DOC-CI-0054#8": 1,
+        "DOC-CI-0053#0": 1,
+        "DOC-SO-0015#14": 3,
+        "DOC-CI-0051#0": 1,
+        "DOC-CI-0054#3": 2,
+        "DOC-CI-0054#7": 1,
+        "DOC-CI-0054#10": 1,
+        "DOC-CI-0054#14": 1,
+        "DOC-CI-0054#9": 1
+      }
+    },
+    {
+      "id": "Q105",
+      "query": "What was the reason for the loss of the Wexford Care Partners Inc. opportunity to Vantara Revenue Cloud?",
+      "type": "multi_hop",
+      "category": "Customer Intelligence",
+      "sourceKey": "DOC-CI-0019#0",
+      "expectedDocIds": [
+        "DOC-CI-0019",
+        "DOC-MI-0014",
+        "DOC-MI-0016",
+        "DOC-CI-0003"
+      ],
+      "labels": {
+        "DOC-CI-0019#0": 3,
+        "DOC-MI-0014#0": 3,
+        "DOC-MI-0016#13": 3,
+        "DOC-MI-0016#0": 1,
+        "DOC-SP-0014#12": 1,
+        "DOC-MI-0016#10": 1,
+        "DOC-MI-0009#0": 1,
+        "DOC-MI-0016#8": 2,
+        "DOC-CI-0003#0": 2
+      }
+    },
+    {
+      "id": "Q106",
+      "query": "What factors influence deal decisions in the Asia-Pacific region and who is the primary competitor?",
+      "type": "paraphrase",
+      "category": "Market Intelligence",
+      "sourceKey": "DOC-MI-0016#11",
+      "expectedDocIds": [
+        "DOC-MI-0016",
+        "DOC-MI-0011",
+        "DOC-MI-0005",
+        "DOC-MI-0001",
+        "DOC-PK-0025",
+        "DOC-SP-0014",
+        "DOC-MI-0002",
+        "DOC-SP-0003",
+        "DOC-MI-0007"
+      ],
+      "labels": {
+        "DOC-MI-0016#11": 3,
+        "DOC-MI-0011#0": 3,
+        "DOC-MI-0005#0": 2,
+        "DOC-MI-0016#6": 2,
+        "DOC-SP-0014#12": 1,
+        "DOC-SP-0006#0": 1,
+        "DOC-MI-0016#2": 1,
+        "DOC-MI-0001#0": 2,
+        "DOC-PK-0025#10": 2,
+        "DOC-MI-0016#0": 3,
+        "DOC-MI-0016#3": 3,
+        "DOC-MI-0016#1": 2,
+        "DOC-SP-0014#6": 2,
+        "DOC-MI-0002#0": 3,
+        "DOC-MI-0003#0": 1,
+        "DOC-MI-0016#9": 1,
+        "DOC-MI-0016#4": 1,
+        "DOC-SP-0003#0": 2,
+        "DOC-MI-0007#0": 2,
+        "DOC-MI-0016#5": 1,
+        "DOC-MI-0016#15": 1,
+        "DOC-MI-0016#14": 1,
+        "DOC-MI-0016#12": 1
+      }
+    },
+    {
+      "id": "Q107",
+      "query": "What are the requirements for maintaining pipeline hygiene in sales operations?",
+      "type": "policy",
+      "category": "Sales Operations",
+      "sourceKey": "DOC-SO-0015#11",
+      "expectedDocIds": [
+        "DOC-SO-0015",
+        "DOC-SO-0009",
+        "DOC-SO-0013",
+        "DOC-SP-0014",
+        "DOC-PK-0012",
+        "DOC-CI-0054"
+      ],
+      "labels": {
+        "DOC-SO-0015#11": 3,
+        "DOC-SO-0009#0": 3,
+        "DOC-SO-0015#0": 1,
+        "DOC-SO-0013#0": 2,
+        "DOC-PK-0024#8": 1,
+        "DOC-SP-0014#20": 2,
+        "DOC-SP-0014#5": 1,
+        "DOC-SO-0015#16": 3,
+        "DOC-PK-0012#0": 2,
+        "DOC-SO-0015#5": 1,
+        "DOC-SO-0007#0": 1,
+        "DOC-SO-0015#2": 1,
+        "DOC-SP-0014#4": 1,
+        "DOC-SO-0015#6": 2,
+        "DOC-SP-0014#3": 2,
+        "DOC-SO-0015#15": 1,
+        "DOC-CI-0054#6": 2,
+        "DOC-SO-0015#10": 1
+      }
+    },
+    {
+      "id": "Q108",
+      "query": "What are the key capabilities of Nexora CPQ Studio?",
+      "type": "policy",
+      "category": "Product Knowledge",
+      "sourceKey": "DOC-PK-0013#0",
+      "expectedDocIds": [
+        "DOC-PK-0013",
+        "DOC-PK-0024",
+        "DOC-PK-0005"
+      ],
+      "labels": {
+        "DOC-PK-0013#0": 3,
+        "DOC-PK-0024#9": 3,
+        "DOC-PK-0005#0": 2,
+        "DOC-PK-0024#3": 3
+      }
+    },
+    {
+      "id": "Q109",
+      "query": "What are the main features and pricing details for the Nexora Partner Portal?",
+      "type": "paraphrase",
+      "category": "Product Knowledge",
+      "sourceKey": "DOC-PK-0020#0",
+      "expectedDocIds": [
+        "DOC-PK-0020",
+        "DOC-PK-0024",
+        "DOC-PK-0002"
+      ],
+      "labels": {
+        "DOC-PK-0020#0": 3,
+        "DOC-PK-0024#16": 3,
+        "DOC-PK-0024#27": 2,
+        "DOC-PK-0024#9": 1,
+        "DOC-PK-0002#0": 2,
+        "DOC-PK-0014#0": 1,
+        "DOC-PK-0013#0": 1,
+        "DOC-PK-0022#0": 1,
+        "DOC-PK-0024#4": 3,
+        "DOC-PK-0024#15": 1,
+        "DOC-PK-0024#6": 1,
+        "DOC-PK-0019#0": 1,
+        "DOC-PK-0016#0": 1,
+        "DOC-PK-0024#1": 1,
+        "DOC-PK-0021#0": 1,
+        "DOC-PK-0024#13": 1,
+        "DOC-PK-0024#8": 1,
+        "DOC-PK-0024#17": 1,
+        "DOC-PK-0024#19": 1,
+        "DOC-PK-0010#0": 1,
+        "DOC-PK-0012#0": 1
+      }
+    },
+    {
+      "id": "Q110",
+      "query": "What is the renewal date for Ulverston Systems KK and what deal value was discussed during the meeting?",
+      "type": "multi_hop",
+      "category": "Customer Intelligence",
+      "sourceKey": "DOC-CI-0048#0",
+      "expectedDocIds": [
+        "DOC-CI-0048",
+        "DOC-CI-0044",
+        "DOC-CI-0047",
+        "DOC-CI-0045",
+        "DOC-CI-0001"
+      ],
+      "labels": {
+        "DOC-CI-0048#0": 3,
+        "DOC-CI-0044#0": 2,
+        "DOC-CI-0047#0": 2,
+        "DOC-CI-0045#0": 3,
+        "DOC-CI-0001#0": 2
+      }
+    },
+    {
+      "id": "Q111",
+      "query": "How does Forecast Pro flag slipped deals in the forecasting process?",
+      "type": "policy",
+      "category": "Product Knowledge",
+      "sourceKey": "DOC-PK-0006#0",
+      "expectedDocIds": [
+        "DOC-PK-0006",
+        "DOC-PK-0024",
+        "DOC-PK-0011",
+        "DOC-SO-0015",
+        "DOC-SO-0014",
+        "DOC-SP-0008",
+        "DOC-SP-0014",
+        "DOC-SP-0013"
+      ],
+      "labels": {
+        "DOC-PK-0006#0": 3,
+        "DOC-SO-0006#0": 1,
+        "DOC-PK-0024#7": 3,
+        "DOC-PK-0011#0": 3,
+        "DOC-SO-0015#8": 2,
+        "DOC-SO-0015#7": 1,
+        "DOC-SO-0014#0": 2,
+        "DOC-SP-0014#17": 1,
+        "DOC-SP-0008#0": 2,
+        "DOC-SP-0002#0": 1,
+        "DOC-SO-0015#16": 2,
+        "DOC-SP-0014#18": 2,
+        "DOC-PK-0024#20": 2,
+        "DOC-SP-0013#0": 2
+      }
+    },
+    {
+      "id": "Q112",
+      "query": "What guidance is available for managing the At Risk status of Altura Partners Pty Ltd in their proposal deal?",
+      "type": "multi_hop",
+      "category": "Customer Intelligence",
+      "sourceKey": "DOC-CI-0010#0",
+      "expectedDocIds": [
+        "DOC-CI-0010",
+        "DOC-CI-0009",
+        "DOC-SP-0004",
+        "DOC-SO-0015",
+        "DOC-SP-0003",
+        "DOC-SP-0012",
+        "DOC-CI-0054"
+      ],
+      "labels": {
+        "DOC-CI-0010#0": 3,
+        "DOC-CI-0009#0": 3,
+        "DOC-MI-0011#0": 1,
+        "DOC-SP-0004#0": 2,
+        "DOC-SP-0008#0": 1,
+        "DOC-SO-0015#16": 2,
+        "DOC-SP-0003#0": 2,
+        "DOC-SP-0012#0": 2,
+        "DOC-CI-0029#0": 1,
+        "DOC-MI-0016#17": 1,
+        "DOC-CI-0054#13": 2,
+        "DOC-SO-0012#0": 1
+      }
+    },
+    {
+      "id": "Q113",
+      "query": "What is the pricing model for Nexora Forecast Pro and what does it include?",
+      "type": "policy",
+      "category": "Product Knowledge",
+      "sourceKey": "DOC-PK-0024#7",
+      "expectedDocIds": [
+        "DOC-PK-0024",
+        "DOC-PK-0011"
+      ],
+      "labels": {
+        "DOC-PK-0024#7": 3,
+        "DOC-PK-0011#0": 3,
+        "DOC-PK-0024#15": 1,
+        "DOC-PK-0024#16": 1
+      }
+    },
+    {
+      "id": "Q114",
+      "query": "What is the churn probability for the customer with a renewal inside 120 days?",
+      "type": "customer",
+      "category": "Customer Intelligence",
+      "sourceKey": "DOC-CI-0054#6",
+      "expectedDocIds": [
+        "DOC-CI-0054",
+        "DOC-SP-0014",
+        "DOC-SP-0010",
+        "DOC-CI-0008",
+        "DOC-PK-0016",
+        "DOC-PK-0024",
+        "DOC-CI-0021"
+      ],
+      "labels": {
+        "DOC-CI-0054#6": 3,
+        "DOC-SO-0015#15": 1,
+        "DOC-SO-0010#0": 1,
+        "DOC-SP-0014#19": 2,
+        "DOC-CI-0054#2": 2,
+        "DOC-SO-0015#14": 1,
+        "DOC-SP-0010#0": 2,
+        "DOC-CI-0008#0": 2,
+        "DOC-CI-0054#0": 1,
+        "DOC-PK-0016#0": 2,
+        "DOC-PK-0024#12": 3,
+        "DOC-MI-0016#12": 1,
+        "DOC-MI-0013#0": 1,
+        "DOC-CI-0021#0": 2
+      }
+    },
+    {
+      "id": "Q115",
+      "query": "What are the strengths and weaknesses of ClearPath CRM?",
+      "type": "policy",
+      "category": "Market Intelligence",
+      "sourceKey": "DOC-MI-0016#5",
+      "expectedDocIds": [
+        "DOC-MI-0016",
+        "DOC-MI-0004",
+        "DOC-PK-0005"
+      ],
+      "labels": {
+        "DOC-MI-0016#5": 3,
+        "DOC-MI-0004#0": 3,
+        "DOC-SP-0006#0": 1,
+        "DOC-SP-0014#12": 1,
+        "DOC-PK-0005#0": 2,
+        "DOC-MI-0016#9": 2,
+        "DOC-MI-0016#8": 2
+      }
+    },
+    {
+      "id": "Q116",
+      "query": "What is the status of CUST-0173's renewal invoice?",
+      "type": "id_exact",
+      "category": "Customer Intelligence",
+      "sourceKey": "DOC-CI-0024#0",
+      "expectedDocIds": [
+        "DOC-CI-0024"
+      ],
+      "labels": {
+        "DOC-CI-0024#0": 3
+      }
+    },
+    {
+      "id": "Q117",
+      "query": "What is the renewal date for customer CUST-0151?",
+      "type": "id_exact",
+      "category": "Customer Intelligence",
+      "sourceKey": "DOC-CI-0045#0",
+      "expectedDocIds": [
+        "DOC-CI-0045"
+      ],
+      "labels": {
+        "DOC-CI-0045#0": 3
+      }
+    },
+    {
+      "id": "Q118",
+      "query": "What are the response times for initial contact based on service scores and how are leads managed when a sales representative is unavailable?",
+      "type": "paraphrase",
+      "category": "Sales Operations",
+      "sourceKey": "DOC-SO-0015#5",
+      "expectedDocIds": [
+        "DOC-SO-0015",
+        "DOC-SO-0004",
+        "DOC-SP-0014",
+        "DOC-SP-0001",
+        "DOC-MI-0016",
+        "DOC-MI-0015",
+        "DOC-CI-0005"
+      ],
+      "labels": {
+        "DOC-SO-0015#5": 3,
+        "DOC-SO-0004#0": 3,
+        "DOC-SP-0014#4": 2,
+        "DOC-SP-0014#3": 3,
+        "DOC-SP-0001#0": 3,
+        "DOC-SO-0015#4": 2,
+        "DOC-MI-0016#16": 2,
+        "DOC-MI-0015#0": 2,
+        "DOC-PK-0024#25": 1,
+        "DOC-CI-0005#0": 2
+      }
+    },
+    {
+      "id": "Q119",
+      "query": "What are the current shifts in the market regarding the integration of sales tools and the use of AI in sales support?",
+      "type": "paraphrase",
+      "category": "Market Intelligence",
+      "sourceKey": "DOC-MI-0016#1",
+      "expectedDocIds": [
+        "DOC-MI-0016",
+        "DOC-MI-0001",
+        "DOC-PK-0023",
+        "DOC-PK-0003",
+        "DOC-MI-0012"
+      ],
+      "labels": {
+        "DOC-MI-0016#1": 3,
+        "DOC-MI-0001#0": 3,
+        "DOC-PK-0008#0": 1,
+        "DOC-MI-0016#0": 3,
+        "DOC-PK-0024#19": 1,
+        "DOC-MI-0016#7": 1,
+        "DOC-PK-0024#13": 1,
+        "DOC-MI-0016#15": 2,
+        "DOC-PK-0023#0": 3,
+        "DOC-PK-0003#0": 2,
+        "DOC-MI-0012#0": 2,
+        "DOC-MI-0016#9": 1,
+        "DOC-SP-0014#12": 1,
+        "DOC-MI-0006#0": 1,
+        "DOC-PK-0024#27": 1,
+        "DOC-MI-0016#11": 1,
+        "DOC-MI-0016#2": 1
+      }
+    },
+    {
+      "id": "Q120",
+      "query": "What guidance does the KB provide for Oakhaven Software AB's negotiation stage with a deal value of $272,000?",
+      "type": "multi_hop",
+      "category": "Customer Intelligence",
+      "sourceKey": "DOC-CI-0002#0",
+      "expectedDocIds": [
+        "DOC-CI-0002",
+        "DOC-SP-0004",
+        "DOC-SP-0014",
+        "DOC-SP-0007",
+        "DOC-SP-0003",
+        "DOC-SP-0002",
+        "DOC-CI-0029"
+      ],
+      "labels": {
+        "DOC-CI-0002#0": 3,
+        "DOC-SP-0004#0": 3,
+        "DOC-SP-0014#9": 2,
+        "DOC-SP-0007#0": 3,
+        "DOC-SP-0014#11": 3,
+        "DOC-SP-0003#0": 3,
+        "DOC-SP-0014#8": 2,
+        "DOC-SP-0002#0": 3,
+        "DOC-CI-0029#0": 2
+      }
+    },
+    {
+      "id": "Q121",
+      "query": "What are the loss reasons for Wexford Care Partners Inc. with a deal stage of Closed Lost?",
+      "type": "multi_hop",
+      "category": "Market Intelligence",
+      "sourceKey": "DOC-MI-0014#0",
+      "expectedDocIds": [
+        "DOC-MI-0014",
+        "DOC-CI-0019",
+        "DOC-MI-0016",
+        "DOC-CI-0051",
+        "DOC-CI-0052",
+        "DOC-SP-0012",
+        "DOC-SP-0014",
+        "DOC-SO-0012"
+      ],
+      "labels": {
+        "DOC-MI-0014#0": 3,
+        "DOC-CI-0019#0": 3,
+        "DOC-MI-0016#13": 2,
+        "DOC-MI-0016#14": 1,
+        "DOC-MI-0016#12": 1,
+        "DOC-CI-0051#0": 2,
+        "DOC-CI-0052#0": 2,
+        "DOC-CI-0012#0": 1,
+        "DOC-CI-0020#0": 1,
+        "DOC-SP-0012#0": 2,
+        "DOC-SP-0014#17": 2,
+        "DOC-SO-0012#0": 3
+      }
+    },
+    {
+      "id": "Q122",
+      "query": "What is the renewal date for customer CUST-0188?",
+      "type": "id_exact",
+      "category": "Customer Intelligence",
+      "sourceKey": "DOC-CI-0042#0",
+      "expectedDocIds": [
+        "DOC-CI-0042"
+      ],
+      "labels": {
+        "DOC-CI-0042#0": 3,
+        "DOC-CI-0044#0": 1,
+        "DOC-CI-0048#0": 1,
+        "DOC-CI-0008#0": 1,
+        "DOC-CI-0041#0": 1
+      }
+    },
+    {
+      "id": "Q123",
+      "query": "What steps should be taken 120 days prior to the renewal date and what are the escalation criteria?",
+      "type": "paraphrase",
+      "category": "Sales Playbooks",
+      "sourceKey": "DOC-SP-0014#19",
+      "expectedDocIds": [
+        "DOC-SP-0014",
+        "DOC-SP-0010",
+        "DOC-CI-0054",
+        "DOC-PK-0024",
+        "DOC-PK-0016",
+        "DOC-SO-0015",
+        "DOC-SO-0010"
+      ],
+      "labels": {
+        "DOC-SP-0014#19": 3,
+        "DOC-SP-0010#0": 3,
+        "DOC-CI-0054#6": 3,
+        "DOC-SO-0015#15": 1,
+        "DOC-SP-0014#20": 1,
+        "DOC-CI-0054#13": 1,
+        "DOC-PK-0024#12": 3,
+        "DOC-PK-0016#0": 2,
+        "DOC-SO-0015#10": 3,
+        "DOC-SO-0010#0": 2
+      }
+    },
+    {
+      "id": "Q124",
+      "query": "How are leads distributed by area and company size according to the assignment guidelines?",
+      "type": "paraphrase",
+      "category": "Sales Operations",
+      "sourceKey": "DOC-SO-0004#0",
+      "expectedDocIds": [
+        "DOC-SO-0004",
+        "DOC-SO-0015",
+        "DOC-MI-0015",
+        "DOC-MI-0016"
+      ],
+      "labels": {
+        "DOC-SO-0004#0": 3,
+        "DOC-SO-0015#4": 3,
+        "DOC-MI-0015#0": 2,
+        "DOC-MI-0008#0": 1,
+        "DOC-MI-0016#10": 2,
+        "DOC-MI-0016#16": 1,
+        "DOC-SO-0012#0": 1,
+        "DOC-MI-0016#14": 1
+      }
+    },
+    {
+      "id": "Q125",
+      "query": "What plans include SAML SSO and how can it be enabled?",
+      "type": "policy",
+      "category": "Product Knowledge",
+      "sourceKey": "DOC-PK-0025#2",
+      "expectedDocIds": [
+        "DOC-PK-0025",
+        "DOC-CI-0032",
+        "DOC-PK-0007",
+        "DOC-PK-0002",
+        "DOC-SP-0014",
+        "DOC-PK-0001",
+        "DOC-CI-0054",
+        "DOC-PK-0024",
+        "DOC-CI-0026",
+        "DOC-PK-0009"
+      ],
+      "labels": {
+        "DOC-PK-0025#2": 3,
+        "DOC-CI-0032#0": 3,
+        "DOC-PK-0007#0": 2,
+        "DOC-PK-0002#0": 3,
+        "DOC-PK-0024#15": 1,
+        "DOC-SP-0014#8": 2,
+        "DOC-PK-0001#0": 3,
+        "DOC-PK-0025#11": 2,
+        "DOC-PK-0025#3": 1,
+        "DOC-CI-0054#10": 2,
+        "DOC-PK-0025#1": 3,
+        "DOC-SP-0013#0": 1,
+        "DOC-PK-0024#4": 3,
+        "DOC-PK-0024#23": 2,
+        "DOC-SP-0014#14": 3,
+        "DOC-PK-0024#27": 2,
+        "DOC-CI-0054#11": 1,
+        "DOC-SP-0014#6": 1,
+        "DOC-CI-0026#0": 2,
+        "DOC-SP-0014#20": 1,
+        "DOC-PK-0024#20": 3,
+        "DOC-SP-0014#5": 1,
+        "DOC-PK-0025#12": 1,
+        "DOC-SP-0002#0": 1,
+        "DOC-PK-0009#0": 3,
+        "DOC-SP-0007#0": 1,
+        "DOC-PK-0024#21": 1
+      }
+    },
+    {
+      "id": "Q126",
+      "query": "What is the expected close date for opportunity OPP-0646?",
+      "type": "id_exact",
+      "category": "Customer Intelligence",
+      "sourceKey": "DOC-CI-0031#0",
+      "expectedDocIds": [
+        "DOC-CI-0031",
+        "DOC-CI-0029"
+      ],
+      "labels": {
+        "DOC-CI-0031#0": 3,
+        "DOC-CI-0029#0": 2
+      }
+    },
+    {
+      "id": "Q127",
+      "query": "What guidance does the KB provide for Orchard Health Group's negotiation stage regarding in-region hosting requirements?",
+      "type": "multi_hop",
+      "category": "Customer Intelligence",
+      "sourceKey": "DOC-CI-0030#0",
+      "expectedDocIds": [
+        "DOC-CI-0030",
+        "DOC-SP-0014",
+        "DOC-CI-0029",
+        "DOC-PK-0025",
+        "DOC-MI-0016"
+      ],
+      "labels": {
+        "DOC-CI-0030#0": 3,
+        "DOC-CI-0031#0": 1,
+        "DOC-SP-0014#6": 3,
+        "DOC-PK-0025#10": 1,
+        "DOC-CI-0029#0": 3,
+        "DOC-PK-0025#7": 1,
+        "DOC-SP-0004#0": 1,
+        "DOC-PK-0025#9": 3,
+        "DOC-PK-0025#12": 1,
+        "DOC-PK-0025#0": 1,
+        "DOC-MI-0016#2": 2,
+        "DOC-PK-0025#8": 2,
+        "DOC-MI-0016#14": 3,
+        "DOC-MI-0016#11": 1,
+        "DOC-PK-0025#1": 1,
+        "DOC-PK-0025#13": 1,
+        "DOC-MI-0011#0": 1,
+        "DOC-MI-0010#0": 1,
+        "DOC-MI-0009#0": 1,
+        "DOC-SP-0014#14": 3,
+        "DOC-MI-0005#0": 1
+      }
+    },
+    {
+      "id": "Q128",
+      "query": "What is the renewal date for Granite Biosciences BV and what products are they using?",
+      "type": "multi_hop",
+      "category": "Customer Intelligence",
+      "sourceKey": "DOC-CI-0044#0",
+      "expectedDocIds": [
+        "DOC-CI-0044",
+        "DOC-CI-0042",
+        "DOC-CI-0045"
+      ],
+      "labels": {
+        "DOC-CI-0044#0": 3,
+        "DOC-CI-0008#0": 1,
+        "DOC-CI-0042#0": 2,
+        "DOC-CI-0045#0": 2
+      }
+    },
+    {
+      "id": "Q129",
+      "query": "What is the estimated value of the lead for Lowell Grid LLC?",
+      "type": "customer",
+      "category": "Customer Intelligence",
+      "sourceKey": "DOC-CI-0005#0",
+      "expectedDocIds": [
+        "DOC-CI-0005"
+      ],
+      "labels": {
+        "DOC-CI-0005#0": 3
+      }
+    },
+    {
+      "id": "Q130",
+      "query": "What are the three stages of the sales discovery process and what key topics should be discussed in each call?",
+      "type": "paraphrase",
+      "category": "Sales Playbooks",
+      "sourceKey": "DOC-SP-0002#0",
+      "expectedDocIds": [
+        "DOC-SP-0002",
+        "DOC-SP-0014",
+        "DOC-MI-0016",
+        "DOC-SP-0007"
+      ],
+      "labels": {
+        "DOC-SP-0002#0": 3,
+        "DOC-SP-0014#5": 3,
+        "DOC-SP-0014#6": 1,
+        "DOC-MI-0016#14": 2,
+        "DOC-SP-0007#0": 2,
+        "DOC-SP-0014#3": 2,
+        "DOC-SP-0014#8": 2
+      }
+    },
+    {
+      "id": "Q131",
+      "query": "What is the deal value for opportunity OPP-0593?",
+      "type": "id_exact",
+      "category": "Sales Operations",
+      "sourceKey": "DOC-SO-0014#0",
+      "expectedDocIds": [
+        "DOC-SO-0014"
+      ],
+      "labels": {
+        "DOC-SO-0014#0": 3
+      }
+    },
+    {
+      "id": "Q132",
+      "query": "What is the role of Nexora in relation to GDPR compliance?",
+      "type": "policy",
+      "category": "Product Knowledge",
+      "sourceKey": "DOC-PK-0025#7",
+      "expectedDocIds": [
+        "DOC-PK-0025",
+        "DOC-PK-0019",
+        "DOC-PK-0024",
+        "DOC-MI-0016"
+      ],
+      "labels": {
+        "DOC-PK-0025#7": 3,
+        "DOC-PK-0025#1": 2,
+        "DOC-PK-0025#0": 2,
+        "DOC-PK-0025#10": 1,
+        "DOC-PK-0002#0": 1,
+        "DOC-PK-0019#0": 3,
+        "DOC-PK-0024#15": 3,
+        "DOC-MI-0016#2": 2,
+        "DOC-PK-0024#27": 1,
+        "DOC-PK-0025#6": 1,
+        "DOC-PK-0025#2": 1,
+        "DOC-PK-0025#3": 1
+      }
+    },
+    {
+      "id": "Q133",
+      "query": "What hosting options does Nexora offer for Enterprise and Professional buyers in the EU and APAC regions?",
+      "type": "policy",
+      "category": "Market Intelligence",
+      "sourceKey": "DOC-MI-0016#2",
+      "expectedDocIds": [
+        "DOC-MI-0016",
+        "DOC-PK-0002",
+        "DOC-PK-0024",
+        "DOC-PK-0005",
+        "DOC-CI-0029",
+        "DOC-SP-0014",
+        "DOC-PK-0025",
+        "DOC-MI-0009"
+      ],
+      "labels": {
+        "DOC-MI-0016#2": 3,
+        "DOC-PK-0002#0": 3,
+        "DOC-PK-0025#10": 1,
+        "DOC-PK-0024#27": 3,
+        "DOC-PK-0024#4": 3,
+        "DOC-PK-0025#1": 1,
+        "DOC-PK-0005#0": 2,
+        "DOC-PK-0024#22": 1,
+        "DOC-CI-0029#0": 3,
+        "DOC-SP-0014#14": 3,
+        "DOC-PK-0025#9": 3,
+        "DOC-MI-0016#9": 2,
+        "DOC-MI-0009#0": 3,
+        "DOC-MI-0016#0": 2,
+        "DOC-MI-0016#3": 1,
+        "DOC-MI-0016#6": 1,
+        "DOC-MI-0016#14": 3,
+        "DOC-MI-0016#10": 2,
+        "DOC-MI-0016#13": 1,
+        "DOC-MI-0016#17": 2
+      }
+    },
+    {
+      "id": "Q134",
+      "query": "What features does the Security & Compliance Pack include?",
+      "type": "policy",
+      "category": "Product Knowledge",
+      "sourceKey": "DOC-PK-0007#0",
+      "expectedDocIds": [
+        "DOC-PK-0007",
+        "DOC-PK-0024",
+        "DOC-PK-0019",
+        "DOC-PK-0025",
+        "DOC-SP-0013",
+        "DOC-CI-0054"
+      ],
+      "labels": {
+        "DOC-PK-0007#0": 3,
+        "DOC-PK-0024#15": 3,
+        "DOC-PK-0019#0": 3,
+        "DOC-PK-0025#11": 2,
+        "DOC-PK-0025#3": 2,
+        "DOC-PK-0025#2": 1,
+        "DOC-PK-0025#7": 2,
+        "DOC-PK-0025#1": 2,
+        "DOC-PK-0025#5": 2,
+        "DOC-PK-0024#21": 2,
+        "DOC-SP-0013#0": 2,
+        "DOC-PK-0001#0": 1,
+        "DOC-CI-0054#10": 2,
+        "DOC-PK-0024#3": 2,
+        "DOC-SP-0014#20": 1,
+        "DOC-CI-0054#12": 2,
+        "DOC-PK-0024#20": 2,
+        "DOC-SP-0014#6": 1
+      }
+    },
+    {
+      "id": "Q135",
+      "query": "What are the different categories of modules available on the Nexora platform and what is the required module?",
+      "type": "paraphrase",
+      "category": "Product Knowledge",
+      "sourceKey": "DOC-PK-0024#3",
+      "expectedDocIds": [
+        "DOC-PK-0024",
+        "DOC-PK-0009"
+      ],
+      "labels": {
+        "DOC-PK-0024#3": 3,
+        "DOC-PK-0024#5": 3,
+        "DOC-PK-0024#14": 2,
+        "DOC-PK-0024#6": 2,
+        "DOC-PK-0024#20": 1,
+        "DOC-PK-0024#16": 2,
+        "DOC-PK-0024#12": 2,
+        "DOC-PK-0024#17": 2,
+        "DOC-PK-0024#18": 1,
+        "DOC-PK-0024#2": 1,
+        "DOC-PK-0024#21": 2,
+        "DOC-PK-0024#1": 1,
+        "DOC-PK-0024#15": 1,
+        "DOC-PK-0024#13": 1,
+        "DOC-PK-0024#10": 1,
+        "DOC-PK-0024#8": 1,
+        "DOC-PK-0024#9": 1,
+        "DOC-PK-0024#4": 2,
+        "DOC-PK-0024#0": 1,
+        "DOC-PK-0024#11": 2,
+        "DOC-PK-0020#0": 1,
+        "DOC-PK-0002#0": 1,
+        "DOC-PK-0024#7": 2,
+        "DOC-PK-0019#0": 1,
+        "DOC-PK-0009#0": 2,
+        "DOC-PK-0021#0": 1,
+        "DOC-PK-0024#19": 3,
+        "DOC-PK-0024#27": 1
+      }
+    },
+    {
+      "id": "Q136",
+      "query": "What are the different subscription options available and their user limits along with the included features?",
+      "type": "paraphrase",
+      "category": "Product Knowledge",
+      "sourceKey": "DOC-PK-0001#0",
+      "expectedDocIds": [
+        "DOC-PK-0001",
+        "DOC-PK-0024",
+        "DOC-PK-0009",
+        "DOC-MI-0016",
+        "DOC-PK-0005"
+      ],
+      "labels": {
+        "DOC-PK-0001#0": 3,
+        "DOC-PK-0024#4": 3,
+        "DOC-PK-0024#27": 2,
+        "DOC-PK-0002#0": 1,
+        "DOC-PK-0009#0": 2,
+        "DOC-PK-0024#13": 1,
+        "DOC-PK-0022#0": 1,
+        "DOC-PK-0015#0": 1,
+        "DOC-MI-0016#8": 2,
+        "DOC-PK-0005#0": 2,
+        "DOC-PK-0024#17": 2,
+        "DOC-MI-0004#0": 1,
+        "DOC-MI-0016#9": 2,
+        "DOC-PK-0024#12": 1,
+        "DOC-PK-0024#10": 1,
+        "DOC-PK-0024#19": 1,
+        "DOC-PK-0024#11": 1
+      }
+    },
+    {
+      "id": "Q137",
+      "query": "What can we offer a Starter customer at the 25-user cap who needs SSO or API access?",
+      "type": "customer",
+      "category": "Customer Intelligence",
+      "sourceKey": "DOC-CI-0054#11",
+      "expectedDocIds": [
+        "DOC-CI-0054",
+        "DOC-CI-0026",
+        "DOC-SP-0013",
+        "DOC-CI-0027",
+        "DOC-PK-0024",
+        "DOC-PK-0009",
+        "DOC-PK-0004",
+        "DOC-PK-0003"
+      ],
+      "labels": {
+        "DOC-CI-0054#11": 3,
+        "DOC-CI-0026#0": 3,
+        "DOC-SP-0013#0": 3,
+        "DOC-CI-0027#0": 2,
+        "DOC-PK-0002#0": 1,
+        "DOC-PK-0024#4": 3,
+        "DOC-SP-0014#8": 1,
+        "DOC-PK-0009#0": 2,
+        "DOC-PK-0024#15": 1,
+        "DOC-PK-0024#20": 3,
+        "DOC-PK-0025#11": 1,
+        "DOC-PK-0024#5": 1,
+        "DOC-CI-0028#0": 1,
+        "DOC-PK-0004#0": 3,
+        "DOC-CI-0054#12": 1,
+        "DOC-PK-0003#0": 3,
+        "DOC-MI-0016#5": 1,
+        "DOC-PK-0024#23": 2
+      }
+    },
+    {
+      "id": "Q138",
+      "query": "What is the average discount on won Professional deals according to the competitor pricing comparison?",
+      "type": "policy",
+      "category": "Market Intelligence",
+      "sourceKey": "DOC-MI-0007#0",
+      "expectedDocIds": [
+        "DOC-MI-0007",
+        "DOC-MI-0016",
+        "DOC-CI-0019",
+        "DOC-MI-0002"
+      ],
+      "labels": {
+        "DOC-MI-0007#0": 3,
+        "DOC-MI-0016#8": 3,
+        "DOC-CI-0015#0": 1,
+        "DOC-SO-0015#10": 1,
+        "DOC-CI-0017#0": 1,
+        "DOC-SO-0015#9": 1,
+        "DOC-CI-0014#0": 1,
+        "DOC-CI-0019#0": 2,
+        "DOC-MI-0002#0": 3,
+        "DOC-MI-0016#3": 3
+      }
+    },
+    {
+      "id": "Q139",
+      "query": "What factors lead customers to select Nexora over competitors, based on interviews with buyers and former customers?",
+      "type": "paraphrase",
+      "category": "Market Intelligence",
+      "sourceKey": "DOC-MI-0016#12",
+      "expectedDocIds": [
+        "DOC-MI-0016",
+        "DOC-MI-0013",
+        "DOC-PK-0025",
+        "DOC-PK-0024",
+        "DOC-PK-0005",
+        "DOC-MI-0012"
+      ],
+      "labels": {
+        "DOC-MI-0016#12": 3,
+        "DOC-MI-0013#0": 3,
+        "DOC-MI-0016#1": 2,
+        "DOC-PK-0025#10": 3,
+        "DOC-MI-0016#2": 2,
+        "DOC-PK-0024#1": 2,
+        "DOC-PK-0024#5": 1,
+        "DOC-PK-0024#6": 1,
+        "DOC-MI-0016#15": 2,
+        "DOC-MI-0016#9": 2,
+        "DOC-PK-0005#0": 2,
+        "DOC-MI-0016#0": 3,
+        "DOC-MI-0012#0": 3,
+        "DOC-PK-0024#27": 1,
+        "DOC-PK-0024#11": 1,
+        "DOC-PK-0024#19": 1,
+        "DOC-PK-0024#18": 1,
+        "DOC-PK-0024#0": 1,
+        "DOC-PK-0017#0": 1,
+        "DOC-MI-0016#7": 2,
+        "DOC-MI-0016#3": 2,
+        "DOC-MI-0016#5": 2,
+        "DOC-MI-0016#4": 2,
+        "DOC-MI-0016#6": 1,
+        "DOC-MI-0016#14": 1,
+        "DOC-MI-0016#8": 1,
+        "DOC-MI-0016#10": 1,
+        "DOC-MI-0016#11": 1,
+        "DOC-MI-0016#13": 1
+      }
+    },
+    {
+      "id": "Q140",
+      "query": "What can we do to engage the leads with IDs LEAD-0505, LEAD-0067, LEAD-0878, and LEAD-1206?",
+      "type": "customer",
+      "category": "Customer Intelligence",
+      "sourceKey": "DOC-CI-0037#0",
+      "expectedDocIds": [
+        "DOC-CI-0037",
+        "DOC-SP-0014",
+        "DOC-SP-0012"
+      ],
+      "labels": {
+        "DOC-CI-0037#0": 3,
+        "DOC-SP-0001#0": 1,
+        "DOC-SO-0004#0": 1,
+        "DOC-SP-0014#2": 2,
+        "DOC-SO-0015#4": 1,
+        "DOC-SP-0014#3": 1,
+        "DOC-SO-0015#5": 1,
+        "DOC-MI-0016#16": 1,
+        "DOC-SP-0012#0": 2,
+        "DOC-SP-0002#0": 1,
+        "DOC-CI-0054#5": 1,
+        "DOC-CI-0032#0": 1,
+        "DOC-SO-0005#0": 1
+      }
+    },
+    {
+      "id": "Q141",
+      "query": "What is the deal stage for Tamarind Networks GmbH, and what guidance is available for discussing a true-up with Marta Dubois?",
+      "type": "multi_hop",
+      "category": "Customer Intelligence",
+      "sourceKey": "DOC-CI-0040#0",
+      "expectedDocIds": [
+        "DOC-CI-0040",
+        "DOC-SP-0014"
+      ],
+      "labels": {
+        "DOC-CI-0040#0": 3,
+        "DOC-CI-0017#0": 1,
+        "DOC-SP-0014#11": 2
+      }
+    },
+    {
+      "id": "Q142",
+      "query": "What features does the Security and Compliance Pack offer for customers?",
+      "type": "customer",
+      "category": "Customer Intelligence",
+      "sourceKey": "DOC-CI-0054#10",
+      "expectedDocIds": [
+        "DOC-CI-0054",
+        "DOC-PK-0007",
+        "DOC-PK-0024",
+        "DOC-PK-0019",
+        "DOC-PK-0025",
+        "DOC-SP-0014"
+      ],
+      "labels": {
+        "DOC-CI-0054#10": 3,
+        "DOC-PK-0007#0": 3,
+        "DOC-PK-0024#15": 3,
+        "DOC-PK-0019#0": 3,
+        "DOC-PK-0025#11": 3,
+        "DOC-PK-0025#3": 3,
+        "DOC-PK-0025#2": 1,
+        "DOC-PK-0025#7": 3,
+        "DOC-PK-0025#1": 1,
+        "DOC-PK-0025#6": 2,
+        "DOC-PK-0025#5": 2,
+        "DOC-PK-0024#21": 2,
+        "DOC-SP-0013#0": 1,
+        "DOC-PK-0024#20": 2,
+        "DOC-SP-0014#20": 2,
+        "DOC-CI-0054#12": 2,
+        "DOC-PK-0024#3": 2
+      }
+    },
+    {
+      "id": "Q143",
+      "query": "What is the status of CUST-0218 regarding their complaint about dashboards timing out?",
+      "type": "id_exact",
+      "category": "Customer Intelligence",
+      "sourceKey": "DOC-CI-0035#0",
+      "expectedDocIds": [
+        "DOC-CI-0035",
+        "DOC-CI-0054"
+      ],
+      "labels": {
+        "DOC-CI-0035#0": 3,
+        "DOC-CI-0034#0": 1,
+        "DOC-CI-0036#0": 1,
+        "DOC-CI-0054#9": 2
+      }
+    },
+    {
+      "id": "Q144",
+      "query": "What are the key features and drawbacks of the Vantara Revenue Cloud platform in the European market?",
+      "type": "paraphrase",
+      "category": "Market Intelligence",
+      "sourceKey": "DOC-MI-0016#3",
+      "expectedDocIds": [
+        "DOC-MI-0016",
+        "DOC-MI-0002",
+        "DOC-MI-0009",
+        "DOC-MI-0014",
+        "DOC-CI-0019",
+        "DOC-MI-0007",
+        "DOC-PK-0005",
+        "DOC-PK-0024"
+      ],
+      "labels": {
+        "DOC-MI-0016#3": 3,
+        "DOC-MI-0002#0": 3,
+        "DOC-PK-0025#10": 1,
+        "DOC-MI-0016#0": 2,
+        "DOC-MI-0009#0": 2,
+        "DOC-MI-0016#8": 2,
+        "DOC-SP-0006#0": 1,
+        "DOC-MI-0016#2": 2,
+        "DOC-MI-0016#10": 2,
+        "DOC-SP-0014#12": 1,
+        "DOC-MI-0014#0": 2,
+        "DOC-MI-0016#9": 2,
+        "DOC-MI-0001#0": 1,
+        "DOC-CI-0019#0": 2,
+        "DOC-MI-0007#0": 2,
+        "DOC-PK-0005#0": 2,
+        "DOC-MI-0016#13": 2,
+        "DOC-CI-0049#0": 1,
+        "DOC-PK-0024#27": 2,
+        "DOC-MI-0016#15": 2,
+        "DOC-MI-0016#14": 1,
+        "DOC-MI-0016#12": 1,
+        "DOC-MI-0016#17": 2
+      }
+    },
+    {
+      "id": "Q145",
+      "query": "What guidance does the Deal Desk provide for Birchwood Power BV's negotiation stage with a deal value of $46,400?",
+      "type": "multi_hop",
+      "category": "Customer Intelligence",
+      "sourceKey": "DOC-CI-0015#0",
+      "expectedDocIds": [
+        "DOC-CI-0015",
+        "DOC-SP-0004",
+        "DOC-SP-0014",
+        "DOC-SP-0003"
+      ],
+      "labels": {
+        "DOC-CI-0015#0": 3,
+        "DOC-SP-0004#0": 2,
+        "DOC-SP-0014#11": 2,
+        "DOC-SP-0014#9": 2,
+        "DOC-SP-0003#0": 2,
+        "DOC-SO-0015#10": 1,
+        "DOC-SP-0014#10": 3
+      }
+    },
+    {
+      "id": "Q146",
+      "query": "What are the indicators for product usage and customer support that are mentioned in the manual?",
+      "type": "paraphrase",
+      "category": "Sales Operations",
+      "sourceKey": "DOC-SO-0015#15",
+      "expectedDocIds": [
+        "DOC-SO-0015",
+        "DOC-PK-0024",
+        "DOC-CI-0054",
+        "DOC-PK-0015",
+        "DOC-SO-0010",
+        "DOC-CI-0038"
+      ],
+      "labels": {
+        "DOC-SO-0015#15": 3,
+        "DOC-PK-0024#11": 3,
+        "DOC-CI-0054#12": 1,
+        "DOC-CI-0054#9": 1,
+        "DOC-SP-0014#20": 1,
+        "DOC-PK-0024#25": 1,
+        "DOC-CI-0054#5": 2,
+        "DOC-CI-0054#11": 1,
+        "DOC-PK-0015#0": 3,
+        "DOC-CI-0054#1": 2,
+        "DOC-CI-0054#4": 2,
+        "DOC-CI-0054#0": 1,
+        "DOC-PK-0024#18": 1,
+        "DOC-CI-0054#15": 2,
+        "DOC-SO-0010#0": 3,
+        "DOC-CI-0039#0": 1,
+        "DOC-CI-0054#2": 3,
+        "DOC-PK-0024#23": 1,
+        "DOC-PK-0024#2": 2,
+        "DOC-CI-0038#0": 2,
+        "DOC-SO-0015#14": 2,
+        "DOC-SO-0015#16": 2
+      }
+    },
+    {
+      "id": "Q147",
+      "query": "What are the different stages of sales in the forecasting method described in the manual?",
+      "type": "paraphrase",
+      "category": "Sales Operations",
+      "sourceKey": "DOC-SO-0015#7",
+      "expectedDocIds": [
+        "DOC-SO-0015",
+        "DOC-SP-0014",
+        "DOC-SO-0005"
+      ],
+      "labels": {
+        "DOC-SO-0015#7": 3,
+        "DOC-SO-0015#6": 3,
+        "DOC-SO-0006#0": 1,
+        "DOC-SP-0014#1": 3,
+        "DOC-SO-0015#8": 1,
+        "DOC-SP-0014#5": 1,
+        "DOC-SO-0005#0": 3,
+        "DOC-SP-0014#2": 1,
+        "DOC-SP-0014#0": 1,
+        "DOC-SP-0014#7": 1,
+        "DOC-SP-0014#9": 2,
+        "DOC-SO-0015#1": 1,
+        "DOC-SP-0014#17": 1,
+        "DOC-SO-0015#2": 1,
+        "DOC-SO-0015#16": 2
+      }
+    },
+    {
+      "id": "Q148",
+      "query": "What are the commission rates for new business, expansion, and renewals in the Sales Commission Policy FY2026?",
+      "type": "policy",
+      "category": "Sales Operations",
+      "sourceKey": "DOC-SO-0001#0",
+      "expectedDocIds": [
+        "DOC-SO-0001",
+        "DOC-SO-0015",
+        "DOC-CI-0054"
+      ],
+      "labels": {
+        "DOC-SO-0001#0": 3,
+        "DOC-SO-0015#3": 3,
+        "DOC-CI-0054#13": 2,
+        "DOC-CI-0054#7": 1
+      }
+    },
+    {
+      "id": "Q149",
+      "query": "What are the key strengths and weaknesses of PipelineIQ in the competitive market?",
+      "type": "policy",
+      "category": "Market Intelligence",
+      "sourceKey": "DOC-MI-0016#4",
+      "expectedDocIds": [
+        "DOC-MI-0016",
+        "DOC-MI-0003",
+        "DOC-PK-0008",
+        "DOC-SP-0014",
+        "DOC-MI-0007"
+      ],
+      "labels": {
+        "DOC-MI-0016#4": 3,
+        "DOC-MI-0003#0": 3,
+        "DOC-MI-0016#9": 2,
+        "DOC-PK-0008#0": 2,
+        "DOC-SP-0014#12": 2,
+        "DOC-MI-0014#0": 1,
+        "DOC-MI-0007#0": 2,
+        "DOC-MI-0008#0": 1,
+        "DOC-MI-0016#10": 1,
+        "DOC-MI-0001#0": 1,
+        "DOC-MI-0016#8": 2,
+        "DOC-MI-0016#13": 1
+      }
+    },
+    {
+      "id": "Q150",
+      "query": "What controls come with each plan for protecting customer data?",
+      "type": "policy",
+      "category": "Product Knowledge",
+      "sourceKey": "DOC-PK-0025#0",
+      "expectedDocIds": [
+        "DOC-PK-0025",
+        "DOC-PK-0007",
+        "DOC-PK-0024",
+        "DOC-PK-0019",
+        "DOC-PK-0002",
+        "DOC-SP-0014"
+      ],
+      "labels": {
+        "DOC-PK-0025#0": 3,
+        "DOC-PK-0025#5": 2,
+        "DOC-PK-0025#6": 1,
+        "DOC-PK-0025#1": 3,
+        "DOC-PK-0007#0": 2,
+        "DOC-PK-0025#11": 3,
+        "DOC-PK-0025#3": 2,
+        "DOC-PK-0001#0": 1,
+        "DOC-PK-0025#4": 2,
+        "DOC-PK-0024#4": 2,
+        "DOC-PK-0024#25": 1,
+        "DOC-PK-0024#27": 2,
+        "DOC-PK-0019#0": 2,
+        "DOC-PK-0025#7": 2,
+        "DOC-PK-0024#15": 2,
+        "DOC-PK-0025#8": 1,
+        "DOC-PK-0002#0": 2,
+        "DOC-SP-0014#8": 1,
+        "DOC-PK-0025#2": 2,
+        "DOC-PK-0005#0": 1,
+        "DOC-PK-0025#9": 2,
+        "DOC-SP-0014#14": 2,
+        "DOC-SP-0013#0": 1,
+        "DOC-PK-0025#10": 1,
+        "DOC-PK-0025#12": 1
+      }
+    },
+    {
+      "id": "Q151",
+      "query": "What products does Emberly Manufacturing Pvt Ltd currently use?",
+      "type": "customer",
+      "category": "Customer Intelligence",
+      "sourceKey": "DOC-CI-0041#0",
+      "expectedDocIds": [
+        "DOC-CI-0041",
+        "DOC-CI-0045",
+        "DOC-CI-0047",
+        "DOC-CI-0042"
+      ],
+      "labels": {
+        "DOC-CI-0041#0": 3,
+        "DOC-CI-0045#0": 2,
+        "DOC-CI-0007#0": 1,
+        "DOC-CI-0034#0": 1,
+        "DOC-CI-0047#0": 2,
+        "DOC-CI-0043#0": 1,
+        "DOC-CI-0050#0": 1,
+        "DOC-CI-0042#0": 2,
+        "DOC-CI-0038#0": 1
+      }
+    },
+    {
+      "id": "Q152",
+      "query": "What information is required for every open opportunity in the Pipeline Hygiene Standards?",
+      "type": "policy",
+      "category": "Sales Operations",
+      "sourceKey": "DOC-SO-0009#0",
+      "expectedDocIds": [
+        "DOC-SO-0009",
+        "DOC-SO-0015",
+        "DOC-SP-0014"
+      ],
+      "labels": {
+        "DOC-SO-0009#0": 3,
+        "DOC-SO-0015#11": 3,
+        "DOC-SP-0014#5": 1,
+        "DOC-SO-0015#0": 2,
+        "DOC-SP-0002#0": 1,
+        "DOC-SP-0014#2": 2,
+        "DOC-SP-0014#20": 2,
+        "DOC-SP-0014#18": 2,
+        "DOC-CI-0054#13": 1,
+        "DOC-CI-0026#0": 1
+      }
+    },
+    {
+      "id": "Q153",
+      "query": "What is the renewal date and ARR for Fairmont Fabrication Ltd in the Asia-Pacific region, and what did they value during discussions?",
+      "type": "multi_hop",
+      "category": "Customer Intelligence",
+      "sourceKey": "DOC-CI-0043#0",
+      "expectedDocIds": [
+        "DOC-CI-0043",
+        "DOC-CI-0048",
+        "DOC-CI-0035"
+      ],
+      "labels": {
+        "DOC-CI-0043#0": 3,
+        "DOC-CI-0048#0": 3,
+        "DOC-CI-0035#0": 2
+      }
+    },
+    {
+      "id": "Q154",
+      "query": "What actions should Rahul Gupta take regarding the churn risk for Emberly Campus Technologies Pvt Ltd given their current deal status?",
+      "type": "multi_hop",
+      "category": "Customer Intelligence",
+      "sourceKey": "DOC-CI-0007#0",
+      "expectedDocIds": [
+        "DOC-CI-0007",
+        "DOC-CI-0052",
+        "DOC-CI-0034",
+        "DOC-SO-0015",
+        "DOC-SP-0014",
+        "DOC-CI-0020"
+      ],
+      "labels": {
+        "DOC-CI-0007#0": 3,
+        "DOC-CI-0041#0": 1,
+        "DOC-CI-0045#0": 1,
+        "DOC-CI-0052#0": 2,
+        "DOC-CI-0034#0": 3,
+        "DOC-CI-0047#0": 1,
+        "DOC-CI-0053#0": 1,
+        "DOC-CI-0054#13": 1,
+        "DOC-CI-0038#0": 1,
+        "DOC-SO-0015#16": 2,
+        "DOC-SP-0014#19": 3,
+        "DOC-SO-0015#15": 2,
+        "DOC-CI-0054#8": 1,
+        "DOC-CI-0022#0": 1,
+        "DOC-CI-0020#0": 2,
+        "DOC-SP-0004#0": 1,
+        "DOC-CI-0013#0": 1,
+        "DOC-CI-0039#0": 1,
+        "DOC-CI-0018#0": 1
+      }
+    },
+    {
+      "id": "Q155",
+      "query": "What is the deal value for opportunity OPP-0433?",
+      "type": "id_exact",
+      "category": "Customer Intelligence",
+      "sourceKey": "DOC-CI-0014#0",
+      "expectedDocIds": [
+        "DOC-CI-0014"
+      ],
+      "labels": {
+        "DOC-CI-0014#0": 3
+      }
+    },
+    {
+      "id": "Q156",
+      "query": "What are the main features of the Nexora Sales Cloud platform and how much does it cost per user annually?",
+      "type": "paraphrase",
+      "category": "Product Knowledge",
+      "sourceKey": "DOC-PK-0009#0",
+      "expectedDocIds": [
+        "DOC-PK-0009",
+        "DOC-PK-0024",
+        "DOC-PK-0021",
+        "DOC-MI-0016",
+        "DOC-MI-0007",
+        "DOC-PK-0001"
+      ],
+      "labels": {
+        "DOC-PK-0009#0": 3,
+        "DOC-PK-0024#5": 3,
+        "DOC-PK-0024#27": 1,
+        "DOC-PK-0010#0": 1,
+        "DOC-PK-0021#0": 2,
+        "DOC-PK-0024#10": 1,
+        "DOC-PK-0024#19": 1,
+        "DOC-PK-0024#9": 2,
+        "DOC-PK-0024#18": 1,
+        "DOC-PK-0024#13": 1,
+        "DOC-PK-0024#7": 1,
+        "DOC-PK-0016#0": 1,
+        "DOC-PK-0024#4": 2,
+        "DOC-PK-0013#0": 1,
+        "DOC-MI-0016#8": 3,
+        "DOC-PK-0024#1": 1,
+        "DOC-PK-0024#15": 1,
+        "DOC-MI-0007#0": 2,
+        "DOC-PK-0001#0": 3
+      }
+    },
+    {
+      "id": "Q157",
+      "query": "How are leads distributed among different teams based on geographical area and the size of the companies?",
+      "type": "paraphrase",
+      "category": "Sales Operations",
+      "sourceKey": "DOC-SO-0015#4",
+      "expectedDocIds": [
+        "DOC-SO-0015",
+        "DOC-SO-0004",
+        "DOC-CI-0005",
+        "DOC-CI-0004",
+        "DOC-MI-0016",
+        "DOC-MI-0009"
+      ],
+      "labels": {
+        "DOC-SO-0015#4": 3,
+        "DOC-SO-0004#0": 3,
+        "DOC-SO-0015#5": 1,
+        "DOC-SP-0001#0": 1,
+        "DOC-CI-0005#0": 2,
+        "DOC-SP-0014#4": 1,
+        "DOC-MI-0016#10": 1,
+        "DOC-SP-0014#2": 1,
+        "DOC-MI-0008#0": 1,
+        "DOC-SP-0014#3": 1,
+        "DOC-CI-0004#0": 2,
+        "DOC-MI-0016#11": 2,
+        "DOC-MI-0015#0": 1,
+        "DOC-MI-0009#0": 2,
+        "DOC-MI-0014#0": 1,
+        "DOC-MI-0011#0": 1,
+        "DOC-SP-0007#0": 1,
+        "DOC-MI-0001#0": 1,
+        "DOC-MI-0005#0": 1,
+        "DOC-MI-0016#6": 1,
+        "DOC-MI-0016#14": 1,
+        "DOC-SO-0015#2": 1,
+        "DOC-SO-0015#1": 1,
+        "DOC-SO-0015#11": 2
+      }
+    },
+    {
+      "id": "Q158",
+      "query": "What is the process for enabling EU data residency for customers and how does it affect different service plans?",
+      "type": "paraphrase",
+      "category": "Product Knowledge",
+      "sourceKey": "DOC-PK-0025#9",
+      "expectedDocIds": [
+        "DOC-PK-0025",
+        "DOC-CI-0029",
+        "DOC-SP-0014",
+        "DOC-MI-0009",
+        "DOC-PK-0024",
+        "DOC-PK-0007",
+        "DOC-PK-0002",
+        "DOC-MI-0016",
+        "DOC-PK-0001",
+        "DOC-PK-0004"
+      ],
+      "labels": {
+        "DOC-PK-0025#9": 3,
+        "DOC-PK-0025#8": 2,
+        "DOC-CI-0029#0": 3,
+        "DOC-PK-0025#10": 1,
+        "DOC-SP-0014#6": 3,
+        "DOC-PK-0025#0": 2,
+        "DOC-PK-0025#1": 1,
+        "DOC-MI-0009#0": 2,
+        "DOC-PK-0024#4": 2,
+        "DOC-PK-0007#0": 3,
+        "DOC-PK-0024#22": 2,
+        "DOC-MI-0016#2": 1,
+        "DOC-PK-0002#0": 3,
+        "DOC-MI-0016#14": 2,
+        "DOC-PK-0024#27": 3,
+        "DOC-PK-0001#0": 2,
+        "DOC-SP-0014#14": 1,
+        "DOC-MI-0002#0": 1,
+        "DOC-MI-0016#10": 2,
+        "DOC-PK-0004#0": 3,
+        "DOC-PK-0025#2": 1
+      }
+    },
+    {
+      "id": "Q159",
+      "query": "What are the success criteria agreed upon for the onboarding of the new account?",
+      "type": "customer",
+      "category": "Customer Intelligence",
+      "sourceKey": "DOC-CI-0054#4",
+      "expectedDocIds": [
+        "DOC-CI-0054",
+        "DOC-PK-0024",
+        "DOC-SP-0014"
+      ],
+      "labels": {
+        "DOC-CI-0054#4": 3,
+        "DOC-PK-0024#23": 3,
+        "DOC-CI-0054#5": 2,
+        "DOC-PK-0024#24": 2,
+        "DOC-SP-0014#20": 1,
+        "DOC-SP-0014#5": 3
+      }
+    },
+    {
+      "id": "Q160",
+      "query": "What is the annual revenue for customer CUST-0008?",
+      "type": "id_exact",
+      "category": "Customer Intelligence",
+      "sourceKey": "DOC-CI-0020#0",
+      "expectedDocIds": [
+        "DOC-CI-0020"
+      ],
+      "labels": {
+        "DOC-CI-0020#0": 3
+      }
+    },
+    {
+      "id": "Q161",
+      "query": "What is the current status of the negotiation with Montrose Financial SA?",
+      "type": "customer",
+      "category": "Customer Intelligence",
+      "sourceKey": "DOC-CI-0016#0",
+      "expectedDocIds": [
+        "DOC-CI-0016"
+      ],
+      "labels": {
+        "DOC-CI-0016#0": 3
+      }
+    },
+    {
+      "id": "Q162",
+      "query": "What is the current subscription plan for Yarrow Credit Corp. and what upgrade is recommended?",
+      "type": "customer",
+      "category": "Customer Intelligence",
+      "sourceKey": "DOC-CI-0028#0",
+      "expectedDocIds": [
+        "DOC-CI-0028",
+        "DOC-CI-0026",
+        "DOC-CI-0027",
+        "DOC-PK-0001",
+        "DOC-SP-0013",
+        "DOC-CI-0054"
+      ],
+      "labels": {
+        "DOC-CI-0028#0": 3,
+        "DOC-CI-0026#0": 3,
+        "DOC-CI-0027#0": 3,
+        "DOC-PK-0001#0": 2,
+        "DOC-SP-0013#0": 2,
+        "DOC-CI-0038#0": 1,
+        "DOC-CI-0039#0": 1,
+        "DOC-PK-0016#0": 1,
+        "DOC-CI-0054#11": 2,
+        "DOC-PK-0024#12": 1
+      }
+    },
+    {
+      "id": "Q163",
+      "query": "What is the churn probability for Granite Manufacturing SA and what guidance should Sophie Thornton follow for their renewal in 2027?",
+      "type": "multi_hop",
+      "category": "Customer Intelligence",
+      "sourceKey": "DOC-CI-0008#0",
+      "expectedDocIds": [
+        "DOC-CI-0008",
+        "DOC-CI-0054",
+        "DOC-SO-0015",
+        "DOC-SP-0010"
+      ],
+      "labels": {
+        "DOC-CI-0008#0": 3,
+        "DOC-CI-0054#6": 2,
+        "DOC-CI-0054#13": 1,
+        "DOC-CI-0054#2": 2,
+        "DOC-CI-0043#0": 1,
+        "DOC-SO-0015#14": 2,
+        "DOC-SP-0010#0": 3,
+        "DOC-CI-0054#1": 2,
+        "DOC-MI-0016#12": 1
+      }
+    },
+    {
+      "id": "Q164",
+      "query": "What evidence should be recorded during the sales process according to the Enterprise Sales Master Playbook?",
+      "type": "policy",
+      "category": "Sales Playbooks",
+      "sourceKey": "DOC-SP-0014#7",
+      "expectedDocIds": [
+        "DOC-SP-0014",
+        "DOC-SP-0002",
+        "DOC-SO-0015"
+      ],
+      "labels": {
+        "DOC-SP-0014#7": 3,
+        "DOC-SP-0014#0": 3,
+        "DOC-SP-0014#1": 3,
+        "DOC-SP-0014#5": 1,
+        "DOC-SP-0014#20": 1,
+        "DOC-SP-0014#2": 1,
+        "DOC-SP-0014#15": 1,
+        "DOC-SP-0014#9": 1,
+        "DOC-SP-0014#4": 1,
+        "DOC-SP-0014#8": 1,
+        "DOC-SP-0007#0": 1,
+        "DOC-SP-0002#0": 3,
+        "DOC-SP-0014#12": 1,
+        "DOC-SP-0014#16": 1,
+        "DOC-SP-0014#13": 1,
+        "DOC-SP-0014#6": 3,
+        "DOC-SP-0014#18": 1,
+        "DOC-SP-0014#3": 1,
+        "DOC-SP-0014#10": 2,
+        "DOC-SO-0015#11": 2
+      }
+    },
+    {
+      "id": "Q165",
+      "query": "What are the main features of the Nexora Mobile Field Sales application?",
+      "type": "paraphrase",
+      "category": "Product Knowledge",
+      "sourceKey": "DOC-PK-0021#0",
+      "expectedDocIds": [
+        "DOC-PK-0021",
+        "DOC-PK-0024"
+      ],
+      "labels": {
+        "DOC-PK-0021#0": 3,
+        "DOC-PK-0024#17": 3,
+        "DOC-PK-0002#0": 1,
+        "DOC-PK-0024#2": 1,
+        "DOC-PK-0012#0": 1,
+        "DOC-PK-0024#19": 1
+      }
+    },
+    {
+      "id": "Q166",
+      "query": "What are the definitions of bookings, billings, revenue, pipeline coverage, and win rate according to the Sales Operations Policy Manual?",
+      "type": "policy",
+      "category": "Sales Operations",
+      "sourceKey": "DOC-SO-0015#17",
+      "expectedDocIds": [
+        "DOC-SO-0015",
+        "DOC-PK-0024"
+      ],
+      "labels": {
+        "DOC-SO-0015#17": 3,
+        "DOC-SO-0015#1": 3,
+        "DOC-SO-0015#16": 1,
+        "DOC-SO-0011#0": 1,
+        "DOC-SO-0014#0": 1,
+        "DOC-PK-0024#28": 2,
+        "DOC-SO-0015#5": 3
+      }
+    },
+    {
+      "id": "Q167",
+      "query": "What are the requirements for buyers regarding EU data residency and GDPR in the European market?",
+      "type": "policy",
+      "category": "Market Intelligence",
+      "sourceKey": "DOC-MI-0009#0",
+      "expectedDocIds": [
+        "DOC-MI-0009",
+        "DOC-PK-0025",
+        "DOC-SP-0014",
+        "DOC-CI-0029",
+        "DOC-MI-0016",
+        "DOC-CI-0031",
+        "DOC-CI-0030",
+        "DOC-PK-0007",
+        "DOC-PK-0004",
+        "DOC-MI-0001",
+        "DOC-PK-0002",
+        "DOC-MI-0013"
+      ],
+      "labels": {
+        "DOC-MI-0009#0": 3,
+        "DOC-PK-0025#9": 3,
+        "DOC-PK-0025#8": 2,
+        "DOC-SP-0014#6": 3,
+        "DOC-CI-0029#0": 2,
+        "DOC-PK-0025#10": 1,
+        "DOC-PK-0025#7": 2,
+        "DOC-PK-0025#0": 1,
+        "DOC-MI-0016#2": 2,
+        "DOC-PK-0025#11": 1,
+        "DOC-CI-0031#0": 2,
+        "DOC-MI-0016#10": 3,
+        "DOC-PK-0025#13": 1,
+        "DOC-CI-0030#0": 2,
+        "DOC-PK-0025#1": 3,
+        "DOC-PK-0025#4": 1,
+        "DOC-MI-0016#14": 2,
+        "DOC-PK-0007#0": 3,
+        "DOC-PK-0004#0": 2,
+        "DOC-MI-0001#0": 3,
+        "DOC-MI-0016#3": 2,
+        "DOC-SP-0014#14": 2,
+        "DOC-MI-0002#0": 1,
+        "DOC-PK-0002#0": 2,
+        "DOC-MI-0013#0": 2
+      }
+    },
+    {
+      "id": "Q168",
+      "query": "What is the status of the customer complaint regarding reporting performance and the fix for issue NX-4412?",
+      "type": "customer",
+      "category": "Customer Intelligence",
+      "sourceKey": "DOC-CI-0054#9",
+      "expectedDocIds": [
+        "DOC-CI-0054",
+        "DOC-CI-0036",
+        "DOC-CI-0034",
+        "DOC-CI-0035",
+        "DOC-SP-0014",
+        "DOC-PK-0024",
+        "DOC-PK-0010",
+        "DOC-PK-0004"
+      ],
+      "labels": {
+        "DOC-CI-0054#9": 3,
+        "DOC-CI-0036#0": 3,
+        "DOC-CI-0034#0": 3,
+        "DOC-CI-0035#0": 3,
+        "DOC-SP-0014#14": 2,
+        "DOC-PK-0024#26": 3,
+        "DOC-PK-0010#0": 2,
+        "DOC-PK-0004#0": 3,
+        "DOC-PK-0024#6": 3
+      }
+    },
+    {
+      "id": "Q169",
+      "query": "What are the standard payment periods for regular sales and the Enterprise plan?",
+      "type": "paraphrase",
+      "category": "Sales Operations",
+      "sourceKey": "DOC-SO-0015#13",
+      "expectedDocIds": [
+        "DOC-SO-0015",
+        "DOC-SO-0002",
+        "DOC-SP-0014",
+        "DOC-SP-0004",
+        "DOC-PK-0009"
+      ],
+      "labels": {
+        "DOC-SO-0015#13": 3,
+        "DOC-SO-0002#0": 3,
+        "DOC-SO-0015#12": 3,
+        "DOC-SP-0014#1": 2,
+        "DOC-SP-0004#0": 2,
+        "DOC-SO-0015#3": 2,
+        "DOC-PK-0009#0": 2
+      }
+    },
+    {
+      "id": "Q170",
+      "query": "What is the pricing model for the Nexora Renewal Manager?",
+      "type": "policy",
+      "category": "Product Knowledge",
+      "sourceKey": "DOC-PK-0024#12",
+      "expectedDocIds": [
+        "DOC-PK-0024",
+        "DOC-PK-0016",
+        "DOC-PK-0009",
+        "DOC-PK-0021",
+        "DOC-PK-0013",
+        "DOC-PK-0023"
+      ],
+      "labels": {
+        "DOC-PK-0024#12": 3,
+        "DOC-PK-0016#0": 3,
+        "DOC-PK-0024#11": 1,
+        "DOC-PK-0024#14": 1,
+        "DOC-PK-0009#0": 3,
+        "DOC-PK-0021#0": 3,
+        "DOC-PK-0024#16": 1,
+        "DOC-PK-0024#7": 1,
+        "DOC-PK-0013#0": 3,
+        "DOC-PK-0018#0": 1,
+        "DOC-PK-0024#8": 1,
+        "DOC-PK-0012#0": 1,
+        "DOC-PK-0023#0": 2
+      }
+    },
+    {
+      "id": "Q171",
+      "query": "What is the deal value for opportunity OPP-0663?",
+      "type": "id_exact",
+      "category": "Customer Intelligence",
+      "sourceKey": "DOC-CI-0013#0",
+      "expectedDocIds": [
+        "DOC-CI-0013",
+        "DOC-CI-0012"
+      ],
+      "labels": {
+        "DOC-CI-0013#0": 3,
+        "DOC-CI-0012#0": 2
+      }
+    },
+    {
+      "id": "Q172",
+      "query": "What plans include SAML SSO support for Nexora?",
+      "type": "policy",
+      "category": "Product Knowledge",
+      "sourceKey": "DOC-PK-0002#0",
+      "expectedDocIds": [
+        "DOC-PK-0002",
+        "DOC-PK-0025",
+        "DOC-PK-0024",
+        "DOC-CI-0032"
+      ],
+      "labels": {
+        "DOC-PK-0002#0": 3,
+        "DOC-PK-0024#15": 1,
+        "DOC-PK-0025#1": 3,
+        "DOC-PK-0019#0": 1,
+        "DOC-PK-0024#27": 3,
+        "DOC-PK-0024#4": 3,
+        "DOC-PK-0009#0": 1,
+        "DOC-PK-0025#2": 3,
+        "DOC-PK-0024#5": 2,
+        "DOC-CI-0032#0": 3,
+        "DOC-PK-0024#22": 2
+      }
+    },
+    {
+      "id": "Q173",
+      "query": "What is the main value proposition of Nexora for revenue leaders regarding their pipeline and renewals?",
+      "type": "paraphrase",
+      "category": "Market Intelligence",
+      "sourceKey": "DOC-MI-0016#15",
+      "expectedDocIds": [
+        "DOC-MI-0016",
+        "DOC-MI-0012",
+        "DOC-PK-0024",
+        "DOC-PK-0010",
+        "DOC-PK-0016",
+        "DOC-PK-0005"
+      ],
+      "labels": {
+        "DOC-MI-0016#15": 3,
+        "DOC-MI-0012#0": 3,
+        "DOC-PK-0024#6": 2,
+        "DOC-PK-0024#12": 3,
+        "DOC-PK-0010#0": 2,
+        "DOC-PK-0024#1": 3,
+        "DOC-PK-0016#0": 3,
+        "DOC-PK-0009#0": 1,
+        "DOC-MI-0016#1": 1,
+        "DOC-PK-0024#19": 1,
+        "DOC-MI-0016#12": 3,
+        "DOC-PK-0024#8": 1,
+        "DOC-PK-0012#0": 1,
+        "DOC-MI-0016#0": 3,
+        "DOC-PK-0024#5": 1,
+        "DOC-PK-0023#0": 1,
+        "DOC-PK-0024#21": 2,
+        "DOC-PK-0025#10": 1,
+        "DOC-PK-0024#7": 2,
+        "DOC-PK-0024#10": 3,
+        "DOC-MI-0016#9": 2,
+        "DOC-PK-0024#11": 1,
+        "DOC-PK-0005#0": 3,
+        "DOC-PK-0024#23": 2,
+        "DOC-PK-0024#27": 1,
+        "DOC-MI-0016#4": 1,
+        "DOC-MI-0016#7": 1,
+        "DOC-MI-0016#3": 1,
+        "DOC-MI-0016#5": 1
+      }
+    },
+    {
+      "id": "Q174",
+      "query": "What percentage of the annual target has Sophie Olsen achieved YTD in Q3 2026?",
+      "type": "policy",
+      "category": "Sales Operations",
+      "sourceKey": "DOC-SO-0012#0",
+      "expectedDocIds": [
+        "DOC-SO-0012",
+        "DOC-SO-0003",
+        "DOC-SO-0015"
+      ],
+      "labels": {
+        "DOC-SO-0012#0": 3,
+        "DOC-SO-0014#0": 1,
+        "DOC-SO-0003#0": 2,
+        "DOC-SO-0015#1": 2
+      }
+    },
+    {
+      "id": "Q175",
+      "query": "What features does the Nexora CPQ Studio offer for creating proposals and managing discounts?",
+      "type": "paraphrase",
+      "category": "Product Knowledge",
+      "sourceKey": "DOC-PK-0024#9",
+      "expectedDocIds": [
+        "DOC-PK-0024",
+        "DOC-PK-0013",
+        "DOC-PK-0012",
+        "DOC-PK-0010"
+      ],
+      "labels": {
+        "DOC-PK-0024#9": 3,
+        "DOC-PK-0013#0": 3,
+        "DOC-PK-0024#8": 1,
+        "DOC-PK-0024#6": 2,
+        "DOC-PK-0012#0": 2,
+        "DOC-PK-0010#0": 2,
+        "DOC-MI-0016#8": 1,
+        "DOC-MI-0007#0": 1,
+        "DOC-PK-0024#2": 2,
+        "DOC-PK-0024#3": 1
+      }
+    },
+    {
+      "id": "Q176",
+      "query": "What is the current deal stage for Emberly Financial Ltd's opportunity and what is the expected close date?",
+      "type": "multi_hop",
+      "category": "Customer Intelligence",
+      "sourceKey": "DOC-CI-0034#0",
+      "expectedDocIds": [
+        "DOC-CI-0034"
+      ],
+      "labels": {
+        "DOC-CI-0034#0": 3,
+        "DOC-SO-0005#0": 1,
+        "DOC-SP-0008#0": 1,
+        "DOC-SO-0014#0": 1,
+        "DOC-CI-0002#0": 1,
+        "DOC-SP-0014#16": 1
+      }
+    },
+    {
+      "id": "Q177",
+      "query": "How often should role design be reviewed to ensure it stays current after departures or reorganisations?",
+      "type": "policy",
+      "category": "Product Knowledge",
+      "sourceKey": "DOC-PK-0025#4",
+      "expectedDocIds": [
+        "DOC-PK-0025",
+        "DOC-PK-0024"
+      ],
+      "labels": {
+        "DOC-PK-0025#4": 3,
+        "DOC-SO-0015#11": 1,
+        "DOC-SO-0015#5": 1,
+        "DOC-PK-0024#24": 1,
+        "DOC-PK-0024#23": 2
+      }
+    },
+    {
+      "id": "Q178",
+      "query": "How does Vantara Revenue Cloud's EU hosting compare to Nexora in terms of competitive advantage?",
+      "type": "policy",
+      "category": "Product Knowledge",
+      "sourceKey": "DOC-PK-0025#10",
+      "expectedDocIds": [
+        "DOC-PK-0025",
+        "DOC-MI-0002",
+        "DOC-MI-0016",
+        "DOC-MI-0007",
+        "DOC-PK-0005",
+        "DOC-SP-0006",
+        "DOC-SP-0014",
+        "DOC-MI-0014",
+        "DOC-MI-0009"
+      ],
+      "labels": {
+        "DOC-PK-0025#10": 3,
+        "DOC-MI-0002#0": 2,
+        "DOC-MI-0016#3": 2,
+        "DOC-MI-0016#2": 2,
+        "DOC-MI-0016#0": 1,
+        "DOC-MI-0016#8": 2,
+        "DOC-MI-0016#9": 2,
+        "DOC-MI-0007#0": 2,
+        "DOC-PK-0005#0": 2,
+        "DOC-SP-0006#0": 2,
+        "DOC-SP-0014#12": 3,
+        "DOC-MI-0016#1": 1,
+        "DOC-PK-0025#1": 1,
+        "DOC-MI-0014#0": 2,
+        "DOC-PK-0024#27": 1,
+        "DOC-PK-0002#0": 1,
+        "DOC-MI-0009#0": 3,
+        "DOC-MI-0016#10": 3,
+        "DOC-MI-0016#13": 3,
+        "DOC-MI-0016#12": 2,
+        "DOC-PK-0025#9": 2,
+        "DOC-PK-0025#8": 1
+      }
+    },
+    {
+      "id": "Q179",
+      "query": "What are the definitions of the different opportunity stages in the sales process?",
+      "type": "policy",
+      "category": "Sales Operations",
+      "sourceKey": "DOC-SO-0005#0",
+      "expectedDocIds": [
+        "DOC-SO-0005",
+        "DOC-SO-0015",
+        "DOC-SP-0014",
+        "DOC-PK-0024"
+      ],
+      "labels": {
+        "DOC-SO-0005#0": 3,
+        "DOC-SO-0015#6": 3,
+        "DOC-SP-0014#1": 3,
+        "DOC-SP-0014#2": 1,
+        "DOC-SP-0014#5": 1,
+        "DOC-SP-0002#0": 1,
+        "DOC-SP-0014#7": 1,
+        "DOC-SP-0014#4": 2,
+        "DOC-SO-0015#0": 1,
+        "DOC-SP-0014#0": 1,
+        "DOC-PK-0024#2": 2,
+        "DOC-SP-0014#10": 2,
+        "DOC-SP-0014#15": 2,
+        "DOC-SP-0014#8": 2
+      }
+    },
+    {
+      "id": "Q180",
+      "query": "What strategies should we use to address competitors in various markets?",
+      "type": "paraphrase",
+      "category": "Sales Playbooks",
+      "sourceKey": "DOC-SP-0014#12",
+      "expectedDocIds": [
+        "DOC-SP-0014",
+        "DOC-SP-0006",
+        "DOC-MI-0016",
+        "DOC-CI-0054",
+        "DOC-MI-0003",
+        "DOC-MI-0001",
+        "DOC-SP-0007"
+      ],
+      "labels": {
+        "DOC-SP-0014#12": 3,
+        "DOC-SP-0006#0": 2,
+        "DOC-MI-0014#0": 1,
+        "DOC-MI-0016#13": 1,
+        "DOC-MI-0016#14": 3,
+        "DOC-MI-0016#6": 1,
+        "DOC-SP-0014#13": 2,
+        "DOC-MI-0016#11": 1,
+        "DOC-MI-0005#0": 1,
+        "DOC-MI-0016#7": 1,
+        "DOC-MI-0016#3": 2,
+        "DOC-SP-0009#0": 1,
+        "DOC-MI-0016#1": 2,
+        "DOC-MI-0016#0": 2,
+        "DOC-MI-0016#10": 2,
+        "DOC-MI-0016#5": 1,
+        "DOC-MI-0016#17": 3,
+        "DOC-CI-0054#8": 2,
+        "DOC-MI-0004#0": 1,
+        "DOC-MI-0006#0": 1,
+        "DOC-MI-0016#4": 2,
+        "DOC-MI-0003#0": 2,
+        "DOC-MI-0016#12": 2,
+        "DOC-MI-0001#0": 2,
+        "DOC-MI-0007#0": 1,
+        "DOC-MI-0012#0": 1,
+        "DOC-MI-0011#0": 1,
+        "DOC-PK-0005#0": 1,
+        "DOC-SP-0007#0": 2,
+        "DOC-SP-0014#4": 1,
+        "DOC-SP-0014#7": 1,
+        "DOC-SP-0014#1": 1
+      }
+    },
+    {
+      "id": "Q181",
+      "query": "What is the renewal date for customer CUST-0204?",
+      "type": "id_exact",
+      "category": "Customer Intelligence",
+      "sourceKey": "DOC-CI-0050#0",
+      "expectedDocIds": [
+        "DOC-CI-0050"
+      ],
+      "labels": {
+        "DOC-CI-0050#0": 3,
+        "DOC-CI-0042#0": 1,
+        "DOC-CI-0045#0": 1,
+        "DOC-CI-0041#0": 1,
+        "DOC-CI-0048#0": 1,
+        "DOC-CI-0008#0": 1
+      }
+    },
+    {
+      "id": "Q182",
+      "query": "What are the strengths and weaknesses of the AI-first forecasting start-up?",
+      "type": "policy",
+      "category": "Market Intelligence",
+      "sourceKey": "DOC-MI-0016#7",
+      "expectedDocIds": [
+        "DOC-MI-0016",
+        "DOC-MI-0006",
+        "DOC-PK-0024",
+        "DOC-MI-0002",
+        "DOC-PK-0004"
+      ],
+      "labels": {
+        "DOC-MI-0016#7": 3,
+        "DOC-MI-0006#0": 2,
+        "DOC-MI-0016#9": 1,
+        "DOC-MI-0016#1": 1,
+        "DOC-MI-0016#0": 1,
+        "DOC-PK-0005#0": 1,
+        "DOC-MI-0001#0": 1,
+        "DOC-PK-0011#0": 1,
+        "DOC-MI-0016#15": 3,
+        "DOC-MI-0016#5": 1,
+        "DOC-PK-0024#19": 3,
+        "DOC-MI-0003#0": 1,
+        "DOC-MI-0016#4": 1,
+        "DOC-SP-0006#0": 1,
+        "DOC-MI-0016#3": 2,
+        "DOC-MI-0002#0": 2,
+        "DOC-PK-0004#0": 2,
+        "DOC-MI-0016#12": 3,
+        "DOC-MI-0016#2": 2,
+        "DOC-MI-0016#14": 1,
+        "DOC-MI-0016#8": 1
+      }
+    },
+    {
+      "id": "Q183",
+      "query": "What is required for altering mid-year sales goals, and how should performance issues be evaluated for a sales representative?",
+      "type": "paraphrase",
+      "category": "Sales Operations",
+      "sourceKey": "DOC-SO-0015#2",
+      "expectedDocIds": [
+        "DOC-SO-0015",
+        "DOC-SO-0003",
+        "DOC-SO-0001",
+        "DOC-SO-0012",
+        "DOC-SP-0001"
+      ],
+      "labels": {
+        "DOC-SO-0015#2": 3,
+        "DOC-SO-0003#0": 3,
+        "DOC-SO-0015#1": 3,
+        "DOC-SO-0015#16": 1,
+        "DOC-SO-0001#0": 2,
+        "DOC-SO-0012#0": 2,
+        "DOC-SP-0008#0": 1,
+        "DOC-SO-0015#11": 2,
+        "DOC-SO-0015#0": 1,
+        "DOC-SP-0001#0": 2
+      }
+    },
+    {
+      "id": "Q184",
+      "query": "What are the key changes in buyer preferences regarding sales tools and data hosting for 2026?",
+      "type": "paraphrase",
+      "category": "Market Intelligence",
+      "sourceKey": "DOC-MI-0001#0",
+      "expectedDocIds": [
+        "DOC-MI-0001",
+        "DOC-MI-0016",
+        "DOC-MI-0013",
+        "DOC-PK-0025",
+        "DOC-PK-0005",
+        "DOC-SP-0002",
+        "DOC-SP-0014",
+        "DOC-PK-0004",
+        "DOC-PK-0024"
+      ],
+      "labels": {
+        "DOC-MI-0001#0": 3,
+        "DOC-MI-0016#1": 3,
+        "DOC-MI-0016#0": 3,
+        "DOC-MI-0016#2": 3,
+        "DOC-MI-0013#0": 2,
+        "DOC-PK-0025#10": 2,
+        "DOC-SP-0014#5": 1,
+        "DOC-MI-0016#9": 3,
+        "DOC-PK-0005#0": 3,
+        "DOC-MI-0016#12": 2,
+        "DOC-SP-0002#0": 2,
+        "DOC-MI-0016#10": 2,
+        "DOC-MI-0016#11": 2,
+        "DOC-PK-0025#11": 2,
+        "DOC-SP-0014#6": 3,
+        "DOC-MI-0016#6": 2,
+        "DOC-PK-0004#0": 2,
+        "DOC-MI-0016#14": 2,
+        "DOC-PK-0024#26": 2
+      }
+    },
+    {
+      "id": "Q185",
+      "query": "What are the details of opportunity OPP-0613?",
+      "type": "id_exact",
+      "category": "Customer Intelligence",
+      "sourceKey": "DOC-CI-0029#0",
+      "expectedDocIds": [
+        "DOC-CI-0029"
+      ],
+      "labels": {
+        "DOC-CI-0029#0": 3
+      }
+    },
+    {
+      "id": "Q186",
+      "query": "What type of SSO is supported for Professional and Enterprise plans?",
+      "type": "policy",
+      "category": "Product Knowledge",
+      "sourceKey": "DOC-PK-0025#11",
+      "expectedDocIds": [
+        "DOC-PK-0025",
+        "DOC-PK-0007",
+        "DOC-CI-0032",
+        "DOC-SP-0014",
+        "DOC-PK-0001",
+        "DOC-PK-0002",
+        "DOC-PK-0024",
+        "DOC-CI-0054",
+        "DOC-PK-0009"
+      ],
+      "labels": {
+        "DOC-PK-0025#11": 3,
+        "DOC-PK-0025#2": 3,
+        "DOC-PK-0007#0": 3,
+        "DOC-CI-0032#0": 2,
+        "DOC-SP-0014#8": 3,
+        "DOC-PK-0001#0": 3,
+        "DOC-PK-0002#0": 3,
+        "DOC-PK-0024#4": 3,
+        "DOC-SP-0014#14": 3,
+        "DOC-PK-0024#27": 3,
+        "DOC-PK-0024#15": 2,
+        "DOC-PK-0025#1": 3,
+        "DOC-CI-0054#10": 3,
+        "DOC-PK-0009#0": 2,
+        "DOC-PK-0024#20": 2,
+        "DOC-PK-0025#5": 2,
+        "DOC-PK-0025#8": 1
+      }
+    },
+    {
+      "id": "Q187",
+      "query": "What are effective methods for finalizing a deal that involve planning and collaboration?",
+      "type": "paraphrase",
+      "category": "Sales Playbooks",
+      "sourceKey": "DOC-SP-0003#0",
+      "expectedDocIds": [
+        "DOC-SP-0003",
+        "DOC-SP-0014",
+        "DOC-SP-0004",
+        "DOC-SP-0002",
+        "DOC-SP-0007",
+        "DOC-CI-0003",
+        "DOC-CI-0001",
+        "DOC-SO-0005"
+      ],
+      "labels": {
+        "DOC-SP-0003#0": 3,
+        "DOC-SP-0014#16": 2,
+        "DOC-SP-0004#0": 2,
+        "DOC-SP-0014#11": 2,
+        "DOC-SP-0002#0": 2,
+        "DOC-SP-0014#9": 2,
+        "DOC-SP-0014#20": 1,
+        "DOC-SP-0014#5": 2,
+        "DOC-SP-0007#0": 2,
+        "DOC-SP-0014#8": 1,
+        "DOC-SP-0014#17": 1,
+        "DOC-SP-0014#7": 3,
+        "DOC-SP-0014#15": 1,
+        "DOC-SP-0014#1": 2,
+        "DOC-CI-0002#0": 1,
+        "DOC-SP-0014#18": 1,
+        "DOC-SO-0006#0": 1,
+        "DOC-SP-0008#0": 1,
+        "DOC-SP-0012#0": 1,
+        "DOC-SO-0007#0": 1,
+        "DOC-CI-0003#0": 2,
+        "DOC-CI-0001#0": 2,
+        "DOC-SO-0015#10": 1,
+        "DOC-SP-0014#2": 1,
+        "DOC-SP-0014#6": 2,
+        "DOC-SO-0005#0": 2
+      }
+    },
+    {
+      "id": "Q188",
+      "query": "What are the main features of the Nexora Security & Compliance Pack?",
+      "type": "paraphrase",
+      "category": "Product Knowledge",
+      "sourceKey": "DOC-PK-0019#0",
+      "expectedDocIds": [
+        "DOC-PK-0019",
+        "DOC-PK-0024",
+        "DOC-PK-0025",
+        "DOC-PK-0007"
+      ],
+      "labels": {
+        "DOC-PK-0019#0": 3,
+        "DOC-PK-0024#15": 3,
+        "DOC-PK-0025#1": 2,
+        "DOC-PK-0025#7": 1,
+        "DOC-PK-0007#0": 3,
+        "DOC-PK-0025#0": 1,
+        "DOC-PK-0024#21": 1,
+        "DOC-PK-0024#3": 1,
+        "DOC-PK-0025#11": 3
+      }
+    },
+    {
+      "id": "Q189",
+      "query": "What was the closed-won value for Newhaven Clinics Inc. in October 2026?",
+      "type": "customer",
+      "category": "Sales Operations",
+      "sourceKey": "DOC-SO-0011#0",
+      "expectedDocIds": [
+        "DOC-SO-0011",
+        "DOC-CI-0024"
+      ],
+      "labels": {
+        "DOC-SO-0011#0": 3,
+        "DOC-CI-0024#0": 3
+      }
+    },
+    {
+      "id": "Q190",
+      "query": "What percentage below our pricing is Vantara's effective price for European Professional-tier new business since March 2026?",
+      "type": "policy",
+      "category": "Market Intelligence",
+      "sourceKey": "DOC-MI-0016#13",
+      "expectedDocIds": [
+        "DOC-MI-0016",
+        "DOC-MI-0002",
+        "DOC-MI-0007",
+        "DOC-MI-0014",
+        "DOC-CI-0019",
+        "DOC-SP-0014"
+      ],
+      "labels": {
+        "DOC-MI-0016#13": 3,
+        "DOC-MI-0016#3": 2,
+        "DOC-MI-0002#0": 2,
+        "DOC-MI-0016#8": 3,
+        "DOC-MI-0007#0": 3,
+        "DOC-MI-0016#2": 1,
+        "DOC-MI-0009#0": 1,
+        "DOC-PK-0025#10": 1,
+        "DOC-MI-0016#0": 1,
+        "DOC-MI-0016#10": 1,
+        "DOC-MI-0014#0": 3,
+        "DOC-CI-0019#0": 3,
+        "DOC-SP-0014#12": 3,
+        "DOC-SO-0012#0": 1,
+        "DOC-MI-0016#4": 1,
+        "DOC-MI-0016#12": 1
+      }
+    },
+    {
+      "id": "Q191",
+      "query": "What are the expansion signals for a customer using the Professional module with over 90 percent usage?",
+      "type": "customer",
+      "category": "Customer Intelligence",
+      "sourceKey": "DOC-CI-0054#12",
+      "expectedDocIds": [
+        "DOC-CI-0054",
+        "DOC-PK-0024",
+        "DOC-SP-0013",
+        "DOC-SP-0014",
+        "DOC-SP-0010",
+        "DOC-CI-0027",
+        "DOC-CI-0028",
+        "DOC-MI-0008"
+      ],
+      "labels": {
+        "DOC-CI-0054#12": 3,
+        "DOC-PK-0024#20": 3,
+        "DOC-SP-0013#0": 3,
+        "DOC-SP-0014#20": 3,
+        "DOC-CI-0054#10": 1,
+        "DOC-CI-0026#0": 1,
+        "DOC-SP-0010#0": 3,
+        "DOC-CI-0040#0": 1,
+        "DOC-CI-0039#0": 1,
+        "DOC-CI-0038#0": 1,
+        "DOC-CI-0027#0": 2,
+        "DOC-CI-0028#0": 2,
+        "DOC-CI-0054#11": 2,
+        "DOC-SP-0014#19": 1,
+        "DOC-PK-0024#4": 1,
+        "DOC-PK-0024#27": 1,
+        "DOC-PK-0024#11": 2,
+        "DOC-MI-0008#0": 2,
+        "DOC-CI-0054#0": 3,
+        "DOC-CI-0054#1": 3,
+        "DOC-CI-0054#6": 3,
+        "DOC-CI-0054#4": 1,
+        "DOC-CI-0054#2": 2,
+        "DOC-CI-0054#3": 1,
+        "DOC-CI-0054#5": 2,
+        "DOC-CI-0054#8": 1,
+        "DOC-CI-0054#15": 1
+      }
+    },
+    {
+      "id": "Q192",
+      "query": "What were the results of the Global Revenue Intelligence Webinar Series 2026 regarding lead generation and conversion rates?",
+      "type": "paraphrase",
+      "category": "Market Intelligence",
+      "sourceKey": "DOC-MI-0015#0",
+      "expectedDocIds": [
+        "DOC-MI-0015",
+        "DOC-MI-0016",
+        "DOC-SP-0001",
+        "DOC-SP-0014",
+        "DOC-SO-0014",
+        "DOC-SO-0011"
+      ],
+      "labels": {
+        "DOC-MI-0015#0": 3,
+        "DOC-MI-0016#16": 2,
+        "DOC-SP-0001#0": 2,
+        "DOC-MI-0016#17": 2,
+        "DOC-SP-0014#2": 2,
+        "DOC-SO-0014#0": 2,
+        "DOC-SO-0011#0": 2
+      }
+    },
+    {
+      "id": "Q193",
+      "query": "What is the recommended cadence for the renewal process according to the Renewal and Expansion Playbook?",
+      "type": "policy",
+      "category": "Sales Playbooks",
+      "sourceKey": "DOC-SP-0010#0",
+      "expectedDocIds": [
+        "DOC-SP-0010",
+        "DOC-SP-0014",
+        "DOC-CI-0054",
+        "DOC-PK-0024",
+        "DOC-PK-0016"
+      ],
+      "labels": {
+        "DOC-SP-0010#0": 3,
+        "DOC-SP-0014#19": 3,
+        "DOC-CI-0054#6": 3,
+        "DOC-PK-0024#12": 3,
+        "DOC-PK-0016#0": 2
+      }
+    },
+    {
+      "id": "Q194",
+      "query": "What are the hosting locations for the product and when is APAC planned to be available?",
+      "type": "policy",
+      "category": "Sales Playbooks",
+      "sourceKey": "DOC-SP-0014#14",
+      "expectedDocIds": [
+        "DOC-SP-0014",
+        "DOC-MI-0011",
+        "DOC-CI-0029",
+        "DOC-PK-0025",
+        "DOC-MI-0016",
+        "DOC-PK-0024",
+        "DOC-PK-0005",
+        "DOC-PK-0002"
+      ],
+      "labels": {
+        "DOC-SP-0014#14": 3,
+        "DOC-MI-0011#0": 3,
+        "DOC-CI-0029#0": 3,
+        "DOC-PK-0025#8": 3,
+        "DOC-MI-0016#11": 2,
+        "DOC-MI-0016#2": 3,
+        "DOC-PK-0024#26": 3,
+        "DOC-MI-0016#6": 1,
+        "DOC-MI-0005#0": 1,
+        "DOC-PK-0004#0": 1,
+        "DOC-PK-0025#9": 1,
+        "DOC-PK-0005#0": 2,
+        "DOC-PK-0025#10": 1,
+        "DOC-PK-0024#27": 3,
+        "DOC-SP-0014#6": 1,
+        "DOC-PK-0002#0": 3,
+        "DOC-PK-0024#4": 2,
+        "DOC-MI-0016#9": 2,
+        "DOC-MI-0016#3": 1,
+        "DOC-MI-0001#0": 1,
+        "DOC-SP-0014#12": 1
+      }
+    },
+    {
+      "id": "Q195",
+      "query": "How should I determine the appropriate package for a client needing only basic features?",
+      "type": "paraphrase",
+      "category": "Sales Playbooks",
+      "sourceKey": "DOC-SP-0014#8",
+      "expectedDocIds": [
+        "DOC-SP-0014",
+        "DOC-PK-0024",
+        "DOC-PK-0001",
+        "DOC-CI-0054",
+        "DOC-CI-0026",
+        "DOC-SP-0009",
+        "DOC-PK-0009"
+      ],
+      "labels": {
+        "DOC-SP-0014#8": 3,
+        "DOC-SP-0013#0": 1,
+        "DOC-PK-0024#20": 2,
+        "DOC-PK-0001#0": 2,
+        "DOC-PK-0024#21": 1,
+        "DOC-CI-0054#10": 1,
+        "DOC-PK-0024#4": 3,
+        "DOC-CI-0054#11": 2,
+        "DOC-PK-0024#5": 1,
+        "DOC-CI-0054#12": 1,
+        "DOC-MI-0004#0": 1,
+        "DOC-CI-0026#0": 2,
+        "DOC-SP-0009#0": 3,
+        "DOC-MI-0016#8": 1,
+        "DOC-PK-0024#27": 2,
+        "DOC-PK-0024#3": 1,
+        "DOC-PK-0009#0": 3,
+        "DOC-SP-0014#5": 1,
+        "DOC-PK-0024#17": 1,
+        "DOC-CI-0028#0": 1,
+        "DOC-MI-0007#0": 1,
+        "DOC-SP-0014#4": 1,
+        "DOC-SP-0014#7": 1,
+        "DOC-SP-0014#1": 1,
+        "DOC-SP-0014#12": 1,
+        "DOC-SP-0014#13": 3
+      }
+    },
+    {
+      "id": "Q196",
+      "query": "What countries are included in the Asia-Pacific regional market opportunity, and what factors influence deal decisions?",
+      "type": "paraphrase",
+      "category": "Market Intelligence",
+      "sourceKey": "DOC-MI-0011#0",
+      "expectedDocIds": [
+        "DOC-MI-0011",
+        "DOC-MI-0016",
+        "DOC-MI-0005",
+        "DOC-MI-0010"
+      ],
+      "labels": {
+        "DOC-MI-0011#0": 3,
+        "DOC-MI-0016#11": 2,
+        "DOC-CI-0029#0": 1,
+        "DOC-MI-0005#0": 2,
+        "DOC-MI-0016#6": 2,
+        "DOC-MI-0016#2": 2,
+        "DOC-SP-0014#6": 1,
+        "DOC-MI-0001#0": 1,
+        "DOC-MI-0010#0": 2,
+        "DOC-SP-0014#12": 1,
+        "DOC-MI-0016#0": 2
+      }
+    },
+    {
+      "id": "Q197",
+      "query": "What indicators suggest that a client may be ready to upgrade to a higher service plan?",
+      "type": "paraphrase",
+      "category": "Sales Playbooks",
+      "sourceKey": "DOC-SP-0014#20",
+      "expectedDocIds": [
+        "DOC-SP-0014",
+        "DOC-CI-0054",
+        "DOC-SP-0013",
+        "DOC-SP-0010",
+        "DOC-SO-0015",
+        "DOC-PK-0024",
+        "DOC-CI-0026",
+        "DOC-CI-0027",
+        "DOC-SO-0010",
+        "DOC-CI-0039",
+        "DOC-CI-0028",
+        "DOC-CI-0038"
+      ],
+      "labels": {
+        "DOC-SP-0014#20": 3,
+        "DOC-CI-0054#12": 3,
+        "DOC-CI-0054#11": 1,
+        "DOC-SP-0013#0": 3,
+        "DOC-CI-0054#10": 2,
+        "DOC-SP-0010#0": 3,
+        "DOC-SO-0015#15": 2,
+        "DOC-SP-0014#19": 1,
+        "DOC-PK-0024#20": 3,
+        "DOC-CI-0040#0": 1,
+        "DOC-CI-0026#0": 3,
+        "DOC-CI-0027#0": 3,
+        "DOC-SO-0010#0": 2,
+        "DOC-CI-0039#0": 2,
+        "DOC-PK-0024#4": 1,
+        "DOC-SP-0014#5": 1,
+        "DOC-SP-0009#0": 1,
+        "DOC-CI-0028#0": 3,
+        "DOC-CI-0038#0": 2
+      }
+    },
+    {
+      "id": "Q198",
+      "query": "What are some common mistakes to avoid during security reviews?",
+      "type": "policy",
+      "category": "Product Knowledge",
+      "sourceKey": "DOC-PK-0025#12",
+      "expectedDocIds": [
+        "DOC-PK-0025",
+        "DOC-SP-0014",
+        "DOC-PK-0024"
+      ],
+      "labels": {
+        "DOC-PK-0025#12": 3,
+        "DOC-SP-0014#6": 1,
+        "DOC-SP-0014#8": 2,
+        "DOC-PK-0024#23": 2
+      }
+    },
+    {
+      "id": "Q199",
+      "query": "What is SCIM provisioning and how does it automate account management for users?",
+      "type": "policy",
+      "category": "Product Knowledge",
+      "sourceKey": "DOC-PK-0025#3",
+      "expectedDocIds": [
+        "DOC-PK-0025",
+        "DOC-PK-0024",
+        "DOC-PK-0019"
+      ],
+      "labels": {
+        "DOC-PK-0025#3": 3,
+        "DOC-PK-0007#0": 1,
+        "DOC-PK-0025#11": 2,
+        "DOC-PK-0024#15": 2,
+        "DOC-PK-0019#0": 2,
+        "DOC-PK-0025#1": 3
+      }
+    },
+    {
+      "id": "Q200",
+      "query": "What is the churn probability for our customer based on their product usage and support ticket count?",
+      "type": "customer",
+      "category": "Customer Intelligence",
+      "sourceKey": "DOC-CI-0054#2",
+      "expectedDocIds": [
+        "DOC-CI-0054",
+        "DOC-SO-0010",
+        "DOC-CI-0007",
+        "DOC-CI-0006",
+        "DOC-CI-0008",
+        "DOC-PK-0015",
+        "DOC-SO-0015",
+        "DOC-PK-0024",
+        "DOC-SP-0014",
+        "DOC-CI-0035",
+        "DOC-CI-0020"
+      ],
+      "labels": {
+        "DOC-CI-0054#2": 3,
+        "DOC-SO-0010#0": 3,
+        "DOC-SO-0015#15": 1,
+        "DOC-CI-0007#0": 3,
+        "DOC-SO-0015#16": 1,
+        "DOC-CI-0054#9": 1,
+        "DOC-CI-0054#6": 2,
+        "DOC-CI-0006#0": 3,
+        "DOC-CI-0008#0": 2,
+        "DOC-CI-0052#0": 1,
+        "DOC-CI-0054#1": 2,
+        "DOC-PK-0015#0": 3,
+        "DOC-SO-0015#14": 2,
+        "DOC-PK-0024#11": 3,
+        "DOC-CI-0054#0": 1,
+        "DOC-CI-0051#0": 1,
+        "DOC-CI-0054#12": 1,
+        "DOC-MI-0016#12": 1,
+        "DOC-CI-0053#0": 1,
+        "DOC-CI-0054#8": 1,
+        "DOC-SP-0014#19": 2,
+        "DOC-CI-0040#0": 1,
+        "DOC-CI-0038#0": 1,
+        "DOC-CI-0035#0": 2,
+        "DOC-CI-0039#0": 1,
+        "DOC-CI-0020#0": 3,
+        "DOC-CI-0054#4": 2,
+        "DOC-CI-0054#7": 1,
+        "DOC-CI-0054#3": 1
+      }
+    }
+  ]
+}

@@ -210,6 +210,7 @@ Integrate **Cohere Rerank** into the existing RAG pipeline. Cosmos DB retrieval 
 - Use existing connection strings and configurations to access KB and SQL data.
 - Include relevance labels and expected document IDs as ground truth.
 - Provide an executable command such as `npm run test:rerank` to run all 200 queries and generate JSON/CSV evaluation reports.
+- Use key based auth
 
 ### Environment Configuration
 Use the existing `.env` configuration. Connect to Cosmos DB using:
@@ -247,6 +248,10 @@ $env:RERANK_CANDIDATES=10; npm run test:rerank
 Check the metrics. They should look like the output below.
 
 ![Rerank metrics output](image.png)
+
+Metrix
+
+![alt text](image-4.png)
 
 > Done? Run `/clear` in the Claude prompt.
 

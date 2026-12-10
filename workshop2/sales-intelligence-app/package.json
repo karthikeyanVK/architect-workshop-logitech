@@ -7,12 +7,17 @@
     "build": "next build",
     "start": "next start",
     "test": "vitest run",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "test:rerank": "tsx --tsconfig eval/tsconfig.json --env-file=.env eval/run.ts"
   },
-  "engines": { "node": ">=20" },
+  "engines": {
+    "node": ">=20"
+  },
   "dependencies": {
     "@azure/cosmos": "^4.2.0",
     "@azure/identity": "^4.5.0",
+    "@langchain/core": "^1.5.4",
+    "@langchain/langgraph": "^1.7.8",
     "mssql": "^11.0.1",
     "next": "^15.1.0",
     "node-sql-parser": "^5.3.5",
@@ -30,6 +35,7 @@
     "@types/react": "^19.0.0",
     "@types/react-dom": "^19.0.0",
     "tailwindcss": "^4.0.0",
+    "tsx": "^4.23.15",
     "typescript": "^5.7.0",
     "vitest": "^2.1.8"
   }

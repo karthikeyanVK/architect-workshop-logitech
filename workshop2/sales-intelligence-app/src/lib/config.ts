@@ -25,6 +25,7 @@ export interface Config {
   openai: { endpoint: string; apiKey: string; apiVersion: string; chatDeployment: string; embeddingDeployment: string; dimensions: number };
   cosmos: { endpoint: string; key: string; database: string; container: string };
   kbBlobContainer: string;
+  rerank: { enabled: boolean; candidates: number; timeoutMs: number; endpoint: string; key: string; model: string };
   sql: { connectionString: string; allowedTables: string[]; maxRows: number; timeoutMs: number };
   agent: { maxSteps: number; historyMessages: number };
   logLevel: string;
@@ -51,6 +52,15 @@ export function loadConfig(): Config {
       key: str("COSMOS_KEY"),
       database: withAudience(str("COSMOS_DATABASE"), audience),
       container: withAudience(str("COSMOS_CONTAINER"), audience),
+    },
+    rerank: {
+      enabled: /^(1|true|yes|on)$/i.test(str("RERANK_ENABLED")),
+      candidates: Math.min(Math.max(Math.trunc(num("RERANK_CANDIDATES", 30)), 20), 50),
+      timeoutMs: num("RERANK_TIMEOUT_MS", 3000),
+      // .env has shipped with a stray leading "=" (COSMOS_INFERENCE_ENDPOINT==https://...)
+      endpoint: str("COSMOS_INFERENCE_ENDPOINT").replace(/^=+/, "").replace(/\/+$/, ""),
+      key: str("COSMOS_INFERENCE_KEY"),
+      model: str("RERANKER_MODEL", "aisearch-reranker"),
     },
     kbBlobContainer: withAudience(str("KB_BLOB_CONTAINER"), audience),
     sql: {

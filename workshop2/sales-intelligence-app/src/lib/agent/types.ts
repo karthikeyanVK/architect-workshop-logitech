@@ -31,10 +31,16 @@ export interface Tool {
   run(args: Args, ctx: ToolContext): Promise<ToolResult>;
 }
 
-export type Route = "SQL" | "RAG" | "SQL+RAG" | "DIRECT";
+export type Stage = "planning" | "execution" | "reasoning";
+
+export type Route = "SQL" | "RAG" | "SQL+RAG" | "DIRECT" | "PLAYBOOK";
 
 /** NDJSON events streamed from /api/chat. */
 export type AgentEvent =
+  | { type: "playbook_start"; playbook: string; title: string; input: Record<string, string>; waves: string[][] }
+  | { type: "agent_start"; agent: string; wave: number }
+  | { type: "agent_end"; agent: string; wave: number; ok: boolean; ms: number; toolCalls: number; preview?: string; error?: string }
+  | { type: "stage"; stage: Stage; status: "start" | "end"; iteration: number; detail?: string; replan?: boolean }
   | { type: "step"; step: number }
   | { type: "tool_start"; id: string; name: string; args: unknown }
   | { type: "tool_end"; id: string; name: string; ok: boolean; ms: number; rowCount?: number; truncated?: boolean; error?: string; preview: string }
