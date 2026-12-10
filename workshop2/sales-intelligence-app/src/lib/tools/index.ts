@@ -1,5 +1,6 @@
 import type { Tool, ToolContext, ToolResult } from "../agent/types";
 import { errMsg } from "../logger";
+import { markError, withSpan } from "../obs/tracing";
 import { lookupCustomer } from "./customer";
 import { lookupDeal } from "./deal";
 import { searchKnowledgeBase } from "./kb";
@@ -16,8 +17,19 @@ export const openAiTools = () =>
 
 export const toolKind = (name: string) => byName.get(name)?.kind;
 
-/** Never throws: bad JSON, unknown tool and handler errors all become {ok:false,error} the model can react to. */
-export async function executeTool(name: string, rawArgs: string, ctx: ToolContext): Promise<{ args: unknown; result: ToolResult; ms: number }> {
+type Executed = { args: unknown; result: ToolResult; ms: number };
+
+/** Never throws: bad JSON, unknown tool and handler errors all become {ok:false,error} the model can react to. Traced as `tool.<name>`. */
+export const executeTool = (name: string, rawArgs: string, ctx: ToolContext): Promise<Executed> =>
+  withSpan(`tool.${name}`, { "tool.name": name, "tool.kind": toolKind(name) ?? "unknown" }, async (span) => {
+    const out = await runTool(name, rawArgs, ctx);
+    const { result } = out;
+    span.setAttributes({ "tool.ok": result.ok, "tool.row_count": result.rowCount ?? 0, "tool.truncated": result.truncated ?? false });
+    if (!result.ok) markError(span, result.error ?? "tool failed");
+    return out;
+  });
+
+async function runTool(name: string, rawArgs: string, ctx: ToolContext): Promise<Executed> {
   const t0 = Date.now();
   let args: Record<string, unknown> = {};
   try {

@@ -3,6 +3,7 @@ import { Annotation, END, START, StateGraph, type LangGraphRunnableConfig } from
 import type OpenAI from "openai";
 import type { Config } from "../config";
 import type { Logger } from "../logger";
+import { llmAttrs, setUsage, tracedChat, withSpan } from "../obs/tracing";
 import { getOpenAI } from "../openai";
 import { executeTool, openAiTools, toolKind } from "../tools";
 import { buildSystemPrompt } from "./prompt";
@@ -70,9 +71,11 @@ export function buildAgentGraph({ cfg, log, ctx, signal, used, progress }: Graph
   const emit = (c: LangGraphRunnableConfig, ev: AgentEvent) => c.writer?.(ev);
 
   async function json(messages: Msg[]): Promise<{ raw: string; parsed: Record<string, unknown> | null }> {
-    const res = await getOpenAI().chat.completions.create(
-      { model: cfg.openai.chatDeployment, messages, tools: openAiTools(), tool_choice: "none", response_format: { type: "json_object" }, temperature: 0.2 },
-      { signal },
+    const res = await tracedChat(cfg.openai.chatDeployment, () =>
+      getOpenAI().chat.completions.create(
+        { model: cfg.openai.chatDeployment, messages, tools: openAiTools(), tool_choice: "none", response_format: { type: "json_object" }, temperature: 0.2 },
+        { signal },
+      ),
     );
     const raw = res.choices[0]?.message?.content ?? "";
     return { raw, parsed: parseJson(raw) };
@@ -99,19 +102,25 @@ export function buildAgentGraph({ cfg, log, ctx, signal, used, progress }: Graph
     for (let i = 0; i < cfg.agent.maxSteps; i++) {
       progress.steps++;
       emit(c, { type: "step", step: progress.steps });
-      const stream = await getOpenAI().chat.completions.create(
-        { model: cfg.openai.chatDeployment, messages: msgs, tools: openAiTools(), tool_choice: "auto", stream: true, temperature: 0.2 },
-        { signal },
-      );
-      const batch: { id: string; name: string; args: string }[] = [];
-      for await (const chunk of stream) {
-        for (const tc of chunk.choices[0]?.delta?.tool_calls ?? []) {
-          const b = (batch[tc.index] ??= { id: "", name: "", args: "" });
-          if (tc.id) b.id = tc.id;
-          if (tc.function?.name) b.name += tc.function.name;
-          if (tc.function?.arguments) b.args += tc.function.arguments;
+      const batch = await withSpan("llm.chat", llmAttrs(cfg.openai.chatDeployment, true), async (span) => {
+        const stream = await getOpenAI().chat.completions.create(
+          // include_usage: the final chunk carries token usage (choices: []), read null-safe below.
+          { model: cfg.openai.chatDeployment, messages: msgs, tools: openAiTools(), tool_choice: "auto", stream: true, stream_options: { include_usage: true }, temperature: 0.2 },
+          { signal },
+        );
+        const batch: { id: string; name: string; args: string }[] = [];
+        for await (const chunk of stream) {
+          setUsage(span, chunk.usage);
+          for (const tc of chunk.choices[0]?.delta?.tool_calls ?? []) {
+            const b = (batch[tc.index] ??= { id: "", name: "", args: "" });
+            if (tc.id) b.id = tc.id;
+            if (tc.function?.name) b.name += tc.function.name;
+            if (tc.function?.arguments) b.args += tc.function.arguments;
+          }
         }
-      }
+        span.setAttribute("llm.tool_calls", batch.filter(Boolean).length);
+        return batch;
+      });
       const toolCalls = batch.filter(Boolean);
       if (!toolCalls.length) break;
 
@@ -161,10 +170,19 @@ export function buildAgentGraph({ cfg, log, ctx, signal, used, progress }: Graph
     return { gaps: "", answer, note: "answer ready" };
   }
 
+  /** `node.<name>` span per graph node: iteration, replan (= retry of planning), outcome note. */
+  const traced = (name: string, fn: (s: State, c: LangGraphRunnableConfig) => Promise<Partial<State>>) => (s: State, c: LangGraphRunnableConfig) =>
+    withSpan(`node.${name}`, { "agent.node": name, "agent.iteration": s.iteration, "agent.replan": name === "plan" && !!s.gaps }, async (span) => {
+      const out = await fn(s, c);
+      span.setAttributes({ "agent.iteration": out.iteration ?? s.iteration, "agent.note": (out.note ?? "").slice(0, 200) });
+      if (name === "reason") span.setAttribute("agent.sufficient", !!out.answer);
+      return out;
+    });
+
   return new StateGraph(AgentState)
-    .addNode("plan", plan)
-    .addNode("execute", execute)
-    .addNode("reason", reason)
+    .addNode("plan", traced("plan", plan))
+    .addNode("execute", traced("execute", execute))
+    .addNode("reason", traced("reason", reason))
     .addEdge(START, "plan")
     .addConditionalEdges("plan", (s) => (s.tasks.length ? "execute" : "reason"), ["execute", "reason"])
     .addEdge("execute", "reason")
