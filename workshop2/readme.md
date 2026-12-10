@@ -174,6 +174,7 @@ What's standard industry refund policy? and Per policy, what's P1 SLA?
  Expected: `The search did not return any specific information`.
 
 > If you get any error, stop the running localhost and start again with `npm run dev`.
+> Check the startup log says `Local: http://localhost:3000`. If it says "Port 3000 is in use … using 3001", an old dev server is still running: close that terminal (or stop the `node` process) and start again, otherwise you are testing the old code.
 
 ---
 
