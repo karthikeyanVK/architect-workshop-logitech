@@ -67,7 +67,7 @@ Identify which deals are most likely to close this month,
 which deals need attention, and recommend the next actions.
 ```
 
-Stage indicators should show live progress, then the final recommendations. In case of error, please stop the web and start again. Output should look like:
+Stage indicators should show live progress, then the final recommendations, naming individual deals. Many sample deals have November 2026 close dates, so "this month" can return overdue ones. In case of error, please stop the web and start again. Output should look like:
 
 **Screenshot:**
 
@@ -97,7 +97,7 @@ Output will be: the agent answers ad hoc. No playbook, no agent trace, no struct
 
 ### 2. Define the playbook
 
-Navigate to workshop2/sales-intelligence-app/src/lib/enterprise_sales_assessment.md and copy the below content into the md file
+Open `workshop2/sales-intelligence-app/src/lib/playbook/enterprise_sales_assessment.md` (it exists but is empty) and copy the below content into it:
 
 ````
 # Enterprise Sales Opportunity Assessment
@@ -185,7 +185,7 @@ Ask the **same question** again:
 Run an enterprise sales assessment for Marlowe Credit Group (marlowecredit.com), industry: financial services.
 ```
 
-The trace should show `company_research` and `sales_intelligence` running in parallel, then `opportunity_analysis`, `solution_mapping`, `sales_strategy`, followed by the final report as an assistant message. Then ask `Show the top 5 open deals` - it must use the normal agent, no playbook trace.
+The trace should show `company_research` and `sales_intelligence` running in parallel, then `opportunity_analysis`, `solution_mapping`, `sales_strategy`, followed by the final report as an assistant message. Then ask `Show the top 5 open deals` - it must use the normal agent, no playbook trace, and list five individual deals.
 
 **Screenshot:**
 

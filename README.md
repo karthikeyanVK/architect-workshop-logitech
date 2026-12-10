@@ -18,7 +18,7 @@ Check all your prerequisites, then head to **Workshop 1**.
 
 | Tool | Verify | Expected |
 |------|--------|----------|
-| **Node.js & npm** | `node -v` and `npm -v` | Version number printed - at least 20.x |
+| **Node.js & npm** | `node -v` and `npm -v` | At least 20.x. MCP Inspector (Workshop 4) officially needs 22.23.4+, 24.22.1+ or 26.12.1+ |
 | **Git** | `git --version` | Version number printed |
 | **Claude Code** | `claude --version` | Version number printed |
 | **MCP Inspector** | `npx @modelcontextprotocol/inspector` | Opens inspector UI in browser (Ctrl+C to stop). Used in Workshop 4 |
@@ -30,6 +30,8 @@ Check all your prerequisites, then head to **Workshop 1**.
 ## Setup
 
 **1. Clone repo**
+
+> The repo is private. Ask the trainer for access and sign in first (`gh auth login`), or the clone fails.
 
 ```bash
 git clone https://github.com/karthikeyanVK/architect-workshop-logitech.git
