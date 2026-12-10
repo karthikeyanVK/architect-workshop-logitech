@@ -40,12 +40,13 @@ Add an npm script "verify" that runs unit tests and Playwright (use --reporter=l
 ```bash
 npm run verify
 ```
+also check the `workshop2/sales-intelligence-app/verification/screenshots/` folder for screenshots on major functionality and you can compare the changes.
+
+![alt text](image.png)
 
 All unit and browser tests pass.
 
-Output:
 
-![Verification run](image.png)
 
 ---
 
@@ -82,14 +83,10 @@ Expected: every citation is a clickable indigo chip (S1, S2) that opens its sour
 Do not ask me to check anything manually.
 ````
 
-### 3. What to look for
-
-
-- Screenshot of the fixed answer: `workshop2/sales-intelligence-app/verification/screenshots/citations-fixed.png`. `S1` and `S2` are chips, no raw `[S1, S2]`.
 
 Output:
 
-![Citations fixed](image-1.png)
+![alt text](image-1.png)
 
 ---
 
