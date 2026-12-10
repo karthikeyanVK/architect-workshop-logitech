@@ -1,6 +1,7 @@
 import "server-only";
 import { Container, CosmosClient } from "@azure/cosmos";
 import { loadConfig } from "../config";
+import { withSpan } from "../obs/tracing";
 import { embed } from "../openai";
 import { rerank } from "./rerank";
 import type { KbHit, SearchMode, SearchOptions, SearchTrace } from "./types";
@@ -53,7 +54,21 @@ export const clampCandidates = (n: number): number => Math.min(Math.max(Math.tru
  *   Rerank is fail-open: on failure the original order truncated to top is returned.
  * Category filter is parameterized.
  */
-export async function searchKb(query: string, opts: SearchOptions = {}, trace?: SearchTrace): Promise<KbHit[]> {
+export const searchKb = (query: string, opts: SearchOptions = {}, trace: SearchTrace = {}): Promise<KbHit[]> =>
+  withSpan("rag.search", { "rag.mode": opts.mode ?? "hybrid", "rag.top": opts.top ?? 5, "rag.category": opts.category ?? "" }, async (span) => {
+    const hits = await search(query, opts, trace);
+    const r = trace.rerank;
+    span.setAttributes({
+      "rag.hits": hits.length,
+      "rag.doc_refs": hits.map((h) => `${h.docId}#${h.chunkIndex}`).join(","),
+      "rag.candidate_ms": trace.candidateMs ?? 0,
+      "rag.rerank": !!r,
+      ...(r && { "rerank.ms": r.ms, "rerank.calls": r.calls, ...(r.error && { "rerank.error": r.error }) }),
+    });
+    return hits;
+  });
+
+async function search(query: string, opts: SearchOptions, trace: SearchTrace): Promise<KbHit[]> {
   const t0 = Date.now();
   const cfg = loadConfig();
   const top = Math.min(Math.max(opts.top ?? 5, 1), 10);
@@ -111,10 +126,10 @@ export async function searchKb(query: string, opts: SearchOptions = {}, trace?: 
       linked: { customers: r.customer_ids ?? [], opportunities: r.opportunity_ids ?? [], reps: r.sales_rep_ids ?? [], leads: r.lead_ids ?? [] },
     };
   });
-  if (trace) trace.candidateMs = Date.now() - t0;
+  trace.candidateMs = Date.now() - t0;
   if (!useRerank) return candidates;
   const { hits, ...meta } = await rerank(query, candidates, { topN: top });
-  if (trace) trace.rerank = meta;
+  trace.rerank = meta;
   return hits;
 }
 

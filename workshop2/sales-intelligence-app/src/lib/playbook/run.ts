@@ -4,6 +4,7 @@ import path from "node:path";
 import type OpenAI from "openai";
 import { loadConfig } from "../config";
 import { errMsg, makeLogger } from "../logger";
+import { tracedChat, withSpan } from "../obs/tracing";
 import { getOpenAI } from "../openai";
 import { executeTool, openAiTools, TOOLS } from "../tools";
 import type { AgentEvent, Source, ToolContext } from "../agent/types";
@@ -199,7 +200,7 @@ async function runOne(
   for (let step = 1; step <= MAX_AGENT_STEPS; step++) {
     throwIfAborted(signal);
     const last = step === MAX_AGENT_STEPS;
-    const res = await getOpenAI().chat.completions.create(
+    const res = await tracedChat(cfg.openai.chatDeployment, () => getOpenAI().chat.completions.create(
       {
         model: cfg.openai.chatDeployment,
         messages: msgs,
@@ -208,7 +209,7 @@ async function runOne(
         ...(last || !tools.length ? { response_format: { type: "json_object" as const } } : {}),
       },
       { signal },
-    );
+    ));
     const msg = res.choices[0]?.message;
     const calls = msg?.tool_calls ?? [];
     if (!calls.length) {
@@ -241,7 +242,7 @@ async function runOne(
 
 async function render(pb: Playbook, input: Record<string, string>, agents: AgentRun[], signal?: AbortSignal): Promise<string> {
   const cfg = loadConfig();
-  const res = await getOpenAI().chat.completions.create(
+  const res = await tracedChat(cfg.openai.chatDeployment, () => getOpenAI().chat.completions.create(
     {
       model: cfg.openai.chatDeployment,
       temperature: 0.2,
@@ -258,7 +259,7 @@ async function render(pb: Playbook, input: Record<string, string>, agents: Agent
       ],
     },
     { signal },
-  );
+  ));
   const text = res.choices[0]?.message?.content?.trim();
   if (!text) throw new PlaybookError("The report step returned no content");
   return text;
@@ -268,7 +269,10 @@ async function render(pb: Playbook, input: Record<string, string>, agents: Agent
  * Run each wave with Promise.all. `emit` receives playbook_start / agent_start / agent_end (cancellable via `signal`).
  * A failed agent stops the run after its wave finishes; downstream waves never start.
  */
-export async function runPlaybook(pb: Playbook, input: Record<string, string>, opts: RunOptions = {}): Promise<PlaybookResult> {
+export const runPlaybook = (pb: Playbook, input: Record<string, string>, opts: RunOptions = {}): Promise<PlaybookResult> =>
+  withSpan("playbook.run", { "playbook.id": pb.id, "playbook.agents": pb.agents.length, "agent.route": "PLAYBOOK" }, () => playbook(pb, input, opts));
+
+async function playbook(pb: Playbook, input: Record<string, string>, opts: RunOptions): Promise<PlaybookResult> {
   const { emit = () => {}, signal } = opts;
   const sources: Source[] = [];
   const ctx: ToolContext = opts.ctx ?? {
@@ -295,7 +299,11 @@ export async function runPlaybook(pb: Playbook, input: Record<string, string>, o
         emit({ type: "agent_start", agent: id, wave });
         let run: AgentRun;
         try {
-          const { output, toolCalls } = await runOne(agent, input, upstream, ctx, signal);
+          const { output, toolCalls } = await withSpan("playbook.agent", { "playbook.agent": id, "playbook.wave": wave }, async (span) => {
+            const r = await runOne(agent, input, upstream, ctx, signal);
+            span.setAttribute("playbook.tool_calls", r.toolCalls);
+            return r;
+          });
           run = { id, wave, ok: true, ms: Date.now() - t0, toolCalls, output };
         } catch (e) {
           run = { id, wave, ok: false, ms: Date.now() - t0, toolCalls: 0, output: null, error: errMsg(e).slice(0, 300) };
@@ -314,6 +322,6 @@ export async function runPlaybook(pb: Playbook, input: Record<string, string>, o
     for (const r of results) outputs[r.id] = r.output!;
   }
 
-  const report = await render(pb, input, runs, signal);
+  const report = await withSpan("playbook.render", {}, () => render(pb, input, runs, signal));
   return { agents: runs, report, sources };
 }

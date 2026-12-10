@@ -1,6 +1,8 @@
 import "server-only";
 import { loadConfig } from "../config";
+import type { Span } from "@opentelemetry/api";
 import { errMsg, makeLogger } from "../logger";
+import { markError, withSpanGen } from "../obs/tracing";
 import { AgentState, buildAgentGraph, NODE_STAGE } from "./graph";
 import type { AgentEvent, ChatMessage, Route, Source, ToolContext } from "./types";
 
@@ -18,9 +20,13 @@ export const routeOf = (used: Set<"sql" | "rag">): Route =>
   used.has("sql") && used.has("rag") ? "SQL+RAG" : used.has("sql") ? "SQL" : used.has("rag") ? "RAG" : "DIRECT";
 
 /** LangGraph plan -> execute -> reason loop (replans up to MAX_REPLANS). Yields NDJSON-ready events; never throws (errors become an `error` event). */
-export async function* runAgent(history: ChatMessage[], signal?: AbortSignal): AsyncGenerator<AgentEvent> {
+export const runAgent = (history: ChatMessage[], signal?: AbortSignal): AsyncGenerator<AgentEvent> =>
+  withSpanGen("agent.run", { "agent.history_messages": history.length }, (span) => agentLoop(history, span, signal));
+
+/** Root span `agent.run`: its traceId is the request id (`req` in logs). */
+async function* agentLoop(history: ChatMessage[], span: Span, signal?: AbortSignal): AsyncGenerator<AgentEvent> {
   const cfg = loadConfig();
-  const log = makeLogger(cfg.logLevel).child({ req: crypto.randomUUID().slice(0, 8) });
+  const log = makeLogger(cfg.logLevel).child({ req: span.spanContext().traceId });
   const sources: Source[] = [];
   const ctx: ToolContext = {
     log,
@@ -49,6 +55,7 @@ export async function* runAgent(history: ChatMessage[], signal?: AbortSignal): A
         if (!stage) continue;
         if (delta.iteration !== undefined) iteration = delta.iteration;
         const replan = stage === "reasoning" && !delta.answer;
+        if (replan) span.setAttribute("agent.replans", iteration + 1);
         yield { type: "stage", stage, status: "end", iteration, detail: delta.note, replan };
         if (delta.answer) { answer = delta.answer; yield { type: "text", delta: answer }; }
       }
@@ -57,10 +64,12 @@ export async function* runAgent(history: ChatMessage[], signal?: AbortSignal): A
     const cited = new Set<string>();
     for (const m of answer.matchAll(CITE_RE)) for (const id of m[1].split(/[,;]\s*/)) cited.add(id.trim());
     if (sources.length) yield { type: "citations", items: sources.map((s) => ({ ...s, cited: cited.has(s.id) })) };
+    span.setAttributes({ "agent.route": routeOf(used), "agent.steps": progress.steps, "agent.sources": sources.length });
     yield { type: "done", route: routeOf(used), steps: progress.steps };
   } catch (e) {
-    if (signal?.aborted) return;
+    if (signal?.aborted) { span.setAttribute("agent.aborted", true); return; }
     log.error("agent failed", { error: errMsg(e) });
+    markError(span, errMsg(e));
     yield { type: "error", message: friendly(e) };
   }
 }
