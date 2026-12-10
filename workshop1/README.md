@@ -115,6 +115,10 @@ func start
 
 ---
 
+Once completed you will be able to see the output as below
+
+![alt text](image-1.png)
+
 ## Next
 
 Go to [Workshop 2](../workshop2/readme.md).
