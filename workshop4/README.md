@@ -1,82 +1,133 @@
-# Workshop 4 - UI Prototyping with /prototype
+# Workshop 5 — MCP: Create, Expose & Use
 
-This workshop teaches how to use Matt Pocock's `/prototype` skill to explore UI options for the Sales Intelligence Agent before committing to one design.
-
----
-
-> Run `/clear` in the Claude prompt.
+Wrap the Sales Intelligence Agent as an MCP server, register it in Claude Code, and call it through a `/sales-plan` command.
 
 ---
 
-# Concept 1 - Prototype the Chat UI
+## Part 1 — Create the MCP server
 
-`/prototype` builds a throwaway prototype to answer a design question. It uses mock data only. Prototype code is disposable: verify the idea, then rebuild it properly.
+### 1. Generate the MCP server
 
-### 1. Prototype with Claude Code
+Give the agent this prompt:
 
-Paste into Claude Code:
+```text
+Create an MCP (Model Context Protocol) server for the existing Sales Intelligence Agent using the official 
+@modelcontextprotocol/sdk (TypeScript, stdio transport).
 
-````
-/prototype Create a standalone UI prototype with three selectable modes: Data Analyst, Playbook Agent, and Decision Workspace. Dynamically change descriptions and suggested questions. Clicking questions simulates conversations with realistic hardcoded mock responses, charts, tables, reports and recommendations. Use parallel agents to independently build each mode. No backend or database changes. Preserve existing sidebar, chat layout and dark theme.
-````
+Expose these tools:
+- plan_sales_query: takes a natural-language sales question, returns the Planning stage output (ordered analytical tasks) 
+from the existing LangGraph planner.
+- run_sql_query: runs a read-only SQL query through the existing SQL tool and guardrails, returns rows.
+- search_sales_kb: searches the existing sales KB (RAG) and returns top documents with references.
 
+Validate every tool input with a schema. Return clear errors, never stack traces. Do not log or return credentials.
 
----
-
-
-### 1. Open the prototype
-
-Open in the browser:
-
-```
-http://localhost:3000/prototype-modes
+Reuse the existing agent, tools, SQL connections and config. Do not duplicate logic and do not modify agent behaviour. 
+Place the server in `mcp/` inside `sales-intelligence-app` and add npm scripts `mcp:start` and `mcp:inspect`.
 ```
 
-The page shows three mode tabs at the top: **Data Analyst**, **Playbook Agent** and **Decision Workspace**. Selecting a tab changes the description and the suggested questions. A **PROTOTYPE · MOCK DATA** badge is shown in the top right.
+### 2. Build and inspect
 
-### 2. Verify each mode
+In the `sales-intelligence-app` folder:
 
-Click each tab, then click a suggested question. The question populates the chat and a simulated answer renders from hardcoded mock data.
-
-**Data Analyst** - tool trace, summary, chart (donut) and table.
-
-![Data Analyst output](image.png)
-
-**Playbook Agent** - playbook run with agents grouped in waves, signal bars, report and retention plan.
-
-![Playbook Agent output](image-1.png)
-
-**Decision Workspace** - weighted decision matrix, recommendation with confidence and next steps.
-
-![Decision Workspace output](image-2.png)
-
-Once all three modes work, move to the next step.
-
----
-
-# Tickets
-
-Turn the Decision Workspace prototype into a real feature with the `/ship-feature` skill. It takes a requirement to a reviewable GitHub PR: preflight, issue, branch, implement, validate, commit, push, PR. It asks for approval at three points: create issue, create branch, open PR.
-
-### 1. Prerequisites
-
-- `git` and GitHub CLI signed in: `gh auth login`
-- A repo with a GitHub remote you can push to
-
-### 2. Install the skill
+> **Before you start:** stop `npm run dev` (Ctrl+C in its terminal). A running dev server can block the MCP server from connecting.
 
 ```bash
-npx github:karthikeyanVK/ship-feature
+npm run mcp:inspect
 ```
 
-Source: https://github.com/karthikeyanVK/ship-feature. Restart Claude Code after installing.
+Opens MCP Inspector in the browser.
 
-### 3. Ship the Decision Workspace
+**a) Connect.** The `tsx` server shows **Disconnected**. Click the toggle to switch it to **Connected**.
+
+![Inspector: tsx disconnected](image-3.png)
+
+**b) List tools.** Click the **Tools** tab. All 3 tools should be listed: `plan_sales_query`, `run_sql_query`, `search_sales_kb`.
+
+![Inspector: tools list](image-4.png)
+
+**c) Test `plan_sales_query`.** Select **Plan a sales query**, paste a question into the `question` field, click **Execute Tool**. Expect an ordered list of analytical tasks (no SQL run, no KB search).
+
+Try these questions:
+
+| # | Question | Expect |
+|---|----------|--------|
+| 1 | `We have 5 sales opportunities. Which deals are most likely to close this month and what are the next actions?` | Multiple tasks (SQL + KB) |
+
+
+Output:
+
+![MCP inspector output](image.png)
+
+---
+
+## Part 2 — Expose the MCP to Claude Code
+
+### 1. Register the server
+
+From the repo root:
+
+```bash
+claude mcp add sales-intelligence --scope project -- npm --prefix workshop2/sales-intelligence-app run mcp:start
+```
+
+This writes `.mcp.json` at the repo root so everyone who clones the repo gets it.
+
+### 2. Verify
+
+1. Close `npm run dev`, the Inspector and any running Claude session.
+2. In `workshop2/sales-intelligence-app`, start Claude again:
+
+```bash
+claude
+```
+
+3. Claude asks to approve the new project MCP server. Pick **Use this MCP server**.
+
+![MCP server approval prompt](image-1.png)
+
+4. Check it is connected:
+
+```bash
+claude mcp list
+```
+
+Output should show `sales-intelligence` as connected. Inside Claude, run `/mcp` to see its tools.
+
+![MCP connected](image-2.png)
+
+---
+
+## Part 3 — Add the `/sales-plan` command
+
+### 1. Create the command
 
 Paste into Claude Code:
 
-````
-/ship-feature Implement the "Decision Workspace" mode from the /prototype-modes prototype as a real feature: weighted decision matrix, recommendation with confidence and next steps. Use the prototype as the design reference; replace the hardcoded mock data with real data.
-````
+```text
+Create a project slash command `/sales-plan` at `.claude/commands/sales-plan.md`.
 
-Answer the questions it asks (issue, branch, PR). When it finishes, open the PR link on your GitHub account and review it.
+Behaviour:
+- Takes the user's sales question as $ARGUMENTS.
+- Calls the `plan_sales_query` tool from the `sales-intelligence` MCP server.
+- Prints the returned plan as a numbered task list.
+- Waits for my confirmation before calling `run_sql_query` or `search_sales_kb` for any task.
+
+Add `allowed-tools` in the frontmatter limited to the `sales-intelligence` MCP tools. Keep the file short.
+```
+
+### 2. Use it
+
+```text
+/sales-plan We have 5 sales opportunities. Which deals are most likely to close this month and what are the next actions?
+```
+
+Output:
+
+![/sales-plan command output](image-5.png)
+
+---
+
+## Next
+
+Go to [Workshop 6](../workshop6/README.md).

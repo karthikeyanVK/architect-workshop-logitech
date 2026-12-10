@@ -1,133 +1,96 @@
-# Workshop 5 — MCP: Create, Expose & Use
+# Workshop 6 - pstack and Verification
 
-Wrap the Sales Intelligence Agent as an MCP server, register it in Claude Code, and call it through a `/sales-plan` command.
-
----
-
-## Part 1 — Create the MCP server
-
-### 1. Generate the MCP server
-
-Give the agent this prompt:
-
-```text
-Create an MCP (Model Context Protocol) server for the existing Sales Intelligence Agent using the official 
-@modelcontextprotocol/sdk (TypeScript, stdio transport).
-
-Expose these tools:
-- plan_sales_query: takes a natural-language sales question, returns the Planning stage output (ordered analytical tasks) 
-from the existing LangGraph planner.
-- run_sql_query: runs a read-only SQL query through the existing SQL tool and guardrails, returns rows.
-- search_sales_kb: searches the existing sales KB (RAG) and returns top documents with references.
-
-Validate every tool input with a schema. Return clear errors, never stack traces. Do not log or return credentials.
-
-Reuse the existing agent, tools, SQL connections and config. Do not duplicate logic and do not modify agent behaviour. 
-Place the server in `mcp/` inside `sales-intelligence-app` and add npm scripts `mcp:start` and `mcp:inspect`.
-```
-
-### 2. Build and inspect
-
-In the `sales-intelligence-app` folder:
-
-> **Before you start:** stop `npm run dev` (Ctrl+C in its terminal). A running dev server can block the MCP server from connecting.
-
-```bash
-npm run mcp:inspect
-```
-
-Opens MCP Inspector in the browser.
-
-**a) Connect.** The `tsx` server shows **Disconnected**. Click the toggle to switch it to **Connected**.
-
-![Inspector: tsx disconnected](image-3.png)
-
-**b) List tools.** Click the **Tools** tab. All 3 tools should be listed: `plan_sales_query`, `run_sql_query`, `search_sales_kb`.
-
-![Inspector: tools list](image-4.png)
-
-**c) Test `plan_sales_query`.** Select **Plan a sales query**, paste a question into the `question` field, click **Execute Tool**. Expect an ordered list of analytical tasks (no SQL run, no KB search).
-
-Try these questions:
-
-| # | Question | Expect |
-|---|----------|--------|
-| 1 | `We have 5 sales opportunities. Which deals are most likely to close this month and what are the next actions?` | Multiple tasks (SQL + KB) |
-
-
-Output:
-
-![MCP inspector output](image.png)
+This workshop teaches how to let the agent prove its own work. You give the intent, the agent builds the verification, reproduces a bug, fixes it, and shows evidence. You review the evidence, not every line of code. That is what makes agent-written code trustworthy.
 
 ---
 
-## Part 2 — Expose the MCP to Claude Code
-
-### 1. Register the server
-
-From the repo root:
-
-```bash
-claude mcp add sales-intelligence --scope project -- npm --prefix workshop2/sales-intelligence-app run mcp:start
-```
-
-This writes `.mcp.json` at the repo root so everyone who clones the repo gets it.
-
-### 2. Verify
-
-1. Close `npm run dev`, the Inspector and any running Claude session.
-2. In `workshop2/sales-intelligence-app`, start Claude again:
-
-```bash
-claude
-```
-
-3. Claude asks to approve the new project MCP server. Pick **Use this MCP server**.
-
-![MCP server approval prompt](image-1.png)
-
-4. Check it is connected:
-
-```bash
-claude mcp list
-```
-
-Output should show `sales-intelligence` as connected. Inside Claude, run `/mcp` to see its tools.
-
-![MCP connected](image-2.png)
+> Run `/clear` in the Claude prompt.
 
 ---
 
-## Part 3 — Add the `/sales-plan` command
+> **Assumption:** the Sales Intelligence app from workshop 2 is running locally at `http://localhost:3000` (`npm run dev` in `workshop2/sales-intelligence-app`). The `pstack` plugin is installed (see [Workshop 1 → Prerequisites](../workshop1/README.md#prerequisites)).
 
-### 1. Create the command
+---
+
+# Concept 1 - Create the verification skill
+
+### 1. Use pstack plugin
+
+`/create-verification-skill` of pstack, generates a project-local skill that drives the app the way a user does and proves behavior.
 
 Paste into Claude Code:
 
-```text
-Create a project slash command `/sales-plan` at `.claude/commands/sales-plan.md`.
+````
+/pstack:create-verification-skill for workshop2/sales-intelligence-app.
 
-Behaviour:
-- Takes the user's sales question as $ARGUMENTS.
-- Calls the `plan_sales_query` tool from the `sales-intelligence` MCP server.
-- Prints the returned plan as a numbered task list.
-- Waits for my confirmation before calling `run_sql_query` or `search_sales_kb` for any task.
+Identify the major areas (chat API, SQL guardrails, RAG search, UI chat flow, citation rendering). For each area write:
+- functional test cases (user-level behaviour, as a plain-language table)
+- unit test cases with vitest (existing setup)
+- Playwright test cases that run in a real browser against http://localhost:3000
 
-Add `allowed-tools` in the frontmatter limited to the `sales-intelligence` MCP tools. Keep the file short.
+Save screenshots to workshop2/sales-intelligence-app/verification/screenshots/.
+Add an npm script "verify" that runs unit tests and Playwright (use --reporter=line).
+````
+
+### 2. Verify
+
+- The new skill appears under `.claude/skills/`.
+- In `workshop2/sales-intelligence-app`:
+
+```bash
+npm run verify
 ```
 
-### 2. Use it
-
-```text
-/sales-plan We have 5 sales opportunities. Which deals are most likely to close this month and what are the next actions?
-```
+All unit and browser tests pass.
 
 Output:
 
-![/sales-plan command output](image-5.png)
+![Verification run](image.png)
 
 ---
 
-## Next
+# Concept 2 - Reproduce, fix and verify a bug with poteto-mode
 
-Go to [Workshop 6](../workshop6/README.md).
+
+1. Open `http://localhost:3000`.
+2. Click the suggested question "What is our discount approval policy?".
+3. Wait for the answer. Look at a sentence supported by more than one source.
+
+**Expected:** every citation is a clickable indigo chip (`S1`, `S2`) that opens the source below the answer.
+
+**Actual:** a single citation like `[S1]` is a chip, but a combined one shows the literal text `[S1, S2]` and cannot be clicked.
+
+### 2. Hand it to the agent
+
+Do not tell the agent how to fix it. State the intent and the proof you want.
+
+Paste into Claude Code:
+
+````
+/pstack:poteto-mode Reproduce, fix and verify this bug.
+
+Bug: answers that cite two sources together show raw [S1, S2] text instead of source chips.
+Steps: open http://localhost:3000, click "What is our discount approval policy?", wait for the answer.
+Expected: every citation is a clickable indigo chip (S1, S2) that opens its source. Actual: [S1] is a chip, but [S1, S2] shows as literal text and cannot be clicked.
+
+1. Reproduce first: write a failing Playwright test using the verification skill from Concept 1. Seed a conversation into localStorage (key sia.conversations.v1) whose answer contains [S1, S2] so no backend call is needed.
+2. Fix the root cause so single, combined and multiple citations all render as chips.
+3. Re-run the verification skill and the new test. All must pass.
+4. Take a screenshot of the fixed answer showing the chips and save it to workshop2/sales-intelligence-app/verification/screenshots/citations-fixed.png
+5. Tell me where the screenshot is.
+
+Do not ask me to check anything manually.
+````
+
+### 3. What to look for
+
+
+- Screenshot of the fixed answer: `workshop2/sales-intelligence-app/verification/screenshots/citations-fixed.png`. `S1` and `S2` are chips, no raw `[S1, S2]`.
+
+Output:
+
+![Citations fixed](image-1.png)
+
+---
+
+

@@ -1,6 +1,6 @@
-# Workshop 6 - pstack and Verification
+# Workshop 4 - UI Prototyping with /prototype
 
-This workshop teaches how to let the agent prove its own work. You give the intent, the agent builds the verification, reproduces a bug, fixes it, and shows evidence. You review the evidence, not every line of code. That is what makes agent-written code trustworthy.
+This workshop teaches how to use Matt Pocock's `/prototype` skill to explore UI options for the Sales Intelligence Agent before committing to one design.
 
 ---
 
@@ -8,89 +8,75 @@ This workshop teaches how to let the agent prove its own work. You give the inte
 
 ---
 
-> **Assumption:** the Sales Intelligence app from workshop 2 is running locally at `http://localhost:3000` (`npm run dev` in `workshop2/sales-intelligence-app`). The `pstack` plugin is installed (see [Workshop 1 → Prerequisites](../workshop1/README.md#prerequisites)).
+# Concept 1 - Prototype the Chat UI
 
----
+`/prototype` builds a throwaway prototype to answer a design question. It uses mock data only. Prototype code is disposable: verify the idea, then rebuild it properly.
 
-# Concept 1 - Create the verification skill
-
-### 1. Use pstack plugin
-
-`/create-verification-skill` of pstack, generates a project-local skill that drives the app the way a user does and proves behavior.
+### 1. Prototype with Claude Code
 
 Paste into Claude Code:
 
 ````
-/pstack:create-verification-skill for workshop2/sales-intelligence-app.
-
-Identify the major areas (chat API, SQL guardrails, RAG search, UI chat flow, citation rendering). For each area write:
-- functional test cases (user-level behaviour, as a plain-language table)
-- unit test cases with vitest (existing setup)
-- Playwright test cases that run in a real browser against http://localhost:3000
-
-Save screenshots to workshop2/sales-intelligence-app/verification/screenshots/.
-Add an npm script "verify" that runs unit tests and Playwright (use --reporter=line).
+/prototype Create a standalone UI prototype with three selectable modes: Data Analyst, Playbook Agent, and Decision Workspace. Dynamically change descriptions and suggested questions. Clicking questions simulates conversations with realistic hardcoded mock responses, charts, tables, reports and recommendations. Use parallel agents to independently build each mode. No backend or database changes. Preserve existing sidebar, chat layout and dark theme.
 ````
 
-### 2. Verify
 
-- The new skill appears under `.claude/skills/`.
-- In `workshop2/sales-intelligence-app`:
+---
 
-```bash
-npm run verify
+
+### 1. Open the prototype
+
+Open in the browser:
+
+```
+http://localhost:3000/prototype-modes
 ```
 
-All unit and browser tests pass.
+The page shows three mode tabs at the top: **Data Analyst**, **Playbook Agent** and **Decision Workspace**. Selecting a tab changes the description and the suggested questions. A **PROTOTYPE · MOCK DATA** badge is shown in the top right.
 
-Output:
+### 2. Verify each mode
 
-![Verification run](image.png)
+Click each tab, then click a suggested question. The question populates the chat and a simulated answer renders from hardcoded mock data.
+
+**Data Analyst** - tool trace, summary, chart (donut) and table.
+
+![Data Analyst output](image.png)
+
+**Playbook Agent** - playbook run with agents grouped in waves, signal bars, report and retention plan.
+
+![Playbook Agent output](image-1.png)
+
+**Decision Workspace** - weighted decision matrix, recommendation with confidence and next steps.
+
+![Decision Workspace output](image-2.png)
+
+Once all three modes work, move to the next step.
 
 ---
 
-# Concept 2 - Reproduce, fix and verify a bug with poteto-mode
+# Tickets
 
+Turn the Decision Workspace prototype into a real feature with the `/ship-feature` skill. It takes a requirement to a reviewable GitHub PR: preflight, issue, branch, implement, validate, commit, push, PR. It asks for approval at three points: create issue, create branch, open PR.
 
-1. Open `http://localhost:3000`.
-2. Click the suggested question "What is our discount approval policy?".
-3. Wait for the answer. Look at a sentence supported by more than one source.
+### 1. Prerequisites
 
-**Expected:** every citation is a clickable indigo chip (`S1`, `S2`) that opens the source below the answer.
+- `git` and GitHub CLI signed in: `gh auth login`
+- A repo with a GitHub remote you can push to
 
-**Actual:** a single citation like `[S1]` is a chip, but a combined one shows the literal text `[S1, S2]` and cannot be clicked.
+### 2. Install the skill
 
-### 2. Hand it to the agent
+```bash
+npx github:karthikeyanVK/ship-feature
+```
 
-Do not tell the agent how to fix it. State the intent and the proof you want.
+Source: https://github.com/karthikeyanVK/ship-feature. Restart Claude Code after installing.
+
+### 3. Ship the Decision Workspace
 
 Paste into Claude Code:
 
 ````
-/pstack:poteto-mode Reproduce, fix and verify this bug.
-
-Bug: answers that cite two sources together show raw [S1, S2] text instead of source chips.
-Steps: open http://localhost:3000, click "What is our discount approval policy?", wait for the answer.
-Expected: every citation is a clickable indigo chip (S1, S2) that opens its source. Actual: [S1] is a chip, but [S1, S2] shows as literal text and cannot be clicked.
-
-1. Reproduce first: write a failing Playwright test using the verification skill from Concept 1. Seed a conversation into localStorage (key sia.conversations.v1) whose answer contains [S1, S2] so no backend call is needed.
-2. Fix the root cause so single, combined and multiple citations all render as chips.
-3. Re-run the verification skill and the new test. All must pass.
-4. Take a screenshot of the fixed answer showing the chips and save it to workshop2/sales-intelligence-app/verification/screenshots/citations-fixed.png
-5. Tell me where the screenshot is.
-
-Do not ask me to check anything manually.
+/ship-feature Implement the "Decision Workspace" mode from the /prototype-modes prototype as a real feature: weighted decision matrix, recommendation with confidence and next steps. Use the prototype as the design reference; replace the hardcoded mock data with real data.
 ````
 
-### 3. What to look for
-
-
-- Screenshot of the fixed answer: `workshop2/sales-intelligence-app/verification/screenshots/citations-fixed.png`. `S1` and `S2` are chips, no raw `[S1, S2]`.
-
-Output:
-
-![Citations fixed](image-1.png)
-
----
-
-
+Answer the questions it asks (issue, branch, PR). When it finishes, open the PR link on your GitHub account and review it.
