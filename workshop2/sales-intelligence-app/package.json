@@ -8,7 +8,8 @@
     "start": "next start",
     "test": "vitest run",
     "typecheck": "tsc --noEmit",
-    "test:rerank": "tsx --tsconfig eval/tsconfig.json --env-file=.env eval/run.ts"
+    "test:rerank": "tsx --tsconfig eval/tsconfig.json --env-file=.env eval/run.ts",
+    "build:rerank-dataset": "tsx --tsconfig eval/tsconfig.json --env-file=.env eval/dataset.ts && tsx --tsconfig eval/tsconfig.json --env-file=.env eval/qa-dataset.ts"
   },
   "engines": {
     "node": ">=20"
