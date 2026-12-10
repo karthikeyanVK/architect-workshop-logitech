@@ -136,7 +136,7 @@ Want another keyword example? Try `What does the knowledge base say about OPP-04
 
 Stop the agent from passing off general knowledge as company policy.
 
-### 1. Reproduce the gap
+### 1. Reproduce the gap - Stop Hallucination
 
 In the chat window, ask either:
 
@@ -192,9 +192,18 @@ Confirm `COSMOS_INFERENCE_KEY` and `COSMOS_INFERENCE_ENDPOINT` in `.env` are upd
 Paste into Claude Code:
 
 ```
-## Implement Cohere Reranking
+/plan ## Implement Cohere Reranking
 
 Integrate **Cohere Rerank** into the existing RAG pipeline. Cosmos DB retrieval is already implemented; add reranking as the next stage.
+
+### Parallel Execution
+First produce the plan and wait for my approval. After approval, implement in parallel using sub-agents. Lock the shared contract first (config, `rerank()` signature, `KbHit` fields), then run agents on disjoint files:
+- **Agent A:** Cohere rerank module, config, env example, unit tests.
+- **Agent B:** retrieval changes (candidate fetch, vector/hybrid modes) and tool wiring.
+- **Agent C:** metrics (Precision@5, MRR, NDCG@5) and JSON/CSV report writers.
+- **Agent D:** 200-query dataset generated from the actual KB and SQL data.
+- Then one agent builds the evaluation runner and `npm run test:rerank`, integrating A–D.
+Finish with typecheck, tests and the evaluation run.
 
 ### Implementation
 1. Retrieve top 20–50 candidate documents from Cosmos DB.
