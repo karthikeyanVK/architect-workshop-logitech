@@ -1,111 +1,88 @@
-# Workshop 4 — Eval, Observability & Monitoring with Worktree Isolation
+# Workshop 7 - UI Prototyping with /prototype
 
-Evaluate LLM + RAG quality, then add observability and monitoring so the agent is production-ready.
-
-## Approach: two subagents in isolated worktrees, one prompt
-
-Eval and Observability are independent. One session fans out two subagents with `isolation: "worktree"`. Each gets its own folder and branch, so they can't overwrite each other's files. Both run in the background while the main session stays free. When both finish, the main session merges, fixes conflicts and runs the tests. You validate once, on `main`.
-
-Flow:
-1. Give the single prompt below (Part 1).
-2. Agents build in parallel, then the main session merges.
-3. Run the eval (Part 2).
-4. Start the app and view the Evaluation page and Observability dashboard (Part 3).
+This workshop teaches how to use Matt Pocock's `/prototype` skill to explore UI options for the Sales Intelligence Agent before committing to one design.
 
 ---
-
-## Part 1 — Build with worktree isolation (subagents in parallel)
 
 > Run `/clear` in the Claude prompt.
 
-Then paste:
+---
 
-```text
-/plan Use two subagents with worktree isolation and run them in parallel. In each worktree, copy `.env` from the main checkout and run `npm install` first. Work in parallel inside each agent wherever possible.
+# Concept 1 - Prototype the Chat UI
 
-Agent A — Evaluation (LLM & RAG) for the existing Sales Intelligence Agent:
+`/prototype` builds a throwaway prototype to answer a design question. It uses mock data only. Prototype code is disposable: verify the idea, then rebuild it properly.
 
-LLM Evaluation:
-- Correctness, relevance, groundedness, consistency and format adherence.
-- Use test questions with expected answers and scoring criteria.
+> **Assumption:** the Sales Intelligence app from workshop 2 is still running locally at `http://localhost:3000` (`npm run dev` in `workshop2/sales-intelligence-app`). If not, start it first.
 
-RAG Evaluation:
-- Context precision, context recall, MRR, faithfulness and answer relevance.
-- Evaluate retrieved documents against ground-truth relevance labels.
+### 1. Prototype with Claude Code
 
-Create a test dataset based on existing sales KB and SQL data. Generate a consolidated JSON/CSV report with individual scores and overall metrics, written under `eval/rerank/reports/`. Give me npm scripts `build:rerank-dataset` and `test:rerank`, with detailed RAG and LLM scores.
+Paste into Claude Code:
 
-Add an Evaluation Reports page to the existing app that automatically discovers and displays report folders, metrics, test results, comparisons, timestamps and detailed results. Include summary cards, charts, filters and report details. Newly generated reports must appear automatically without manual configuration.
+````
+/prototype Create a standalone UI prototype with three selectable modes: Data Analyst, Playbook Agent, and Decision Workspace. Dynamically change descriptions and suggested questions. Clicking questions simulates conversations with realistic hardcoded mock responses, charts, tables, reports and recommendations. Use parallel agents to independently build each mode. No backend or database changes. Preserve existing sidebar, chat layout and dark theme.
+````
 
-Agent B — Observability for the existing Sales Intelligence Agent:
+### 2. Verify
 
-Implement end-to-end tracing across LangGraph nodes, LLM calls, SQL execution, RAG retrieval and agent orchestration.
-
-Capture:
-- Request ID and execution flow.
-- Node start/end times and duration.
-- LLM model, token usage and API latency.
-- SQL execution time, rows returned and errors.
-- Retrieval performance and document references.
-- Agent failures, retries and total execution cost.
-
-Add an Observability dashboard to the existing UI showing execution traces, latency, token consumption, error rates and agent status. Use structured logging and OpenTelemetry-compatible tracing. Never log sensitive data or credentials.
-
-Both agents: reuse existing architecture, connections and UI components. Avoid modifying agent functionality and unrelated changes.
-
-When both finish, merge both branches into main, fix any conflicts (expect a small routes/nav conflict, since both add a page), and run the tests.
-```
-
-Approve the plan. The agents run in the background. A worktree where nothing changed is cleaned up automatically.
+The prototype is served at a separate page. Wait for the build to finish, then continue with Concept 2.
 
 ---
 
-## Part 2 — Run the eval (on `main`, after the merge)
+# Concept 2 - Navigate and Verify the Modes
 
-In the `sales-intelligence-app` folder.
+### 1. Open the prototype
 
-### 1. Build the dataset
+Open in the browser:
 
-```bash
-npm run build:rerank-dataset
+```
+http://localhost:3000/prototype-modes
 ```
 
-Output:
+The page shows three mode tabs at the top: **Data Analyst**, **Playbook Agent** and **Decision Workspace**. Selecting a tab changes the description and the suggested questions. A **PROTOTYPE · MOCK DATA** badge is shown in the top right.
 
-![Rerank dataset build output](image.png)
+### 2. Verify each mode
 
-### 2. Run RAG retrieval evaluation
+Click each tab, then click a suggested question. The question populates the chat and a simulated answer renders from hardcoded mock data.
 
-```bash
-npm run test:rerank
-```
+**Data Analyst** - tool trace, summary, chart (donut) and table.
 
-Output:
+![Data Analyst output](image.png)
 
-![Rerank evaluation output](image-2.png)
+**Playbook Agent** - playbook run with agents grouped in waves, signal bars, report and retention plan.
+
+![Playbook Agent output](image-1.png)
+
+**Decision Workspace** - weighted decision matrix, recommendation with confidence and next steps.
+
+![Decision Workspace output](image-2.png)
+
+Once all three modes work, move to the next step.
 
 ---
 
-## Part 3 — Validate on `main`
+# Tickets
+
+Turn the Decision Workspace prototype into a real feature with the `/ship-feature` skill. It takes a requirement to a reviewable GitHub PR: preflight, issue, branch, implement, validate, commit, push, PR. It asks for approval at three points: create issue, create branch, open PR.
+
+### 1. Prerequisites
+
+- `git` and GitHub CLI signed in: `gh auth login`
+- A repo with a GitHub remote you can push to
+
+### 2. Install the skill
 
 ```bash
-npm run dev
+npx github:karthikeyanVK/ship-feature
 ```
 
-Send a few agent questions first so traces show up in the dashboard.
+Source: https://github.com/karthikeyanVK/ship-feature. Restart Claude Code after installing.
 
-### 1. View details in the Evaluation page
+### 3. Ship the Decision Workspace
 
-Click the evaluation link to open the report details:
+Paste into Claude Code:
 
-![Evaluation report details](image-3.png)
+````
+/ship-feature Implement the "Decision Workspace" mode from the /prototype-modes prototype as a real feature: weighted decision matrix, recommendation with confidence and next steps. Use the prototype as the design reference; replace the hardcoded mock data with real data.
+````
 
-### 2. View the Observability dashboard
-
-Navigate to **Observability** in the web app.
-
-Output:
-
-![Observability dashboard](image-1.png)
-
-Both nav entries should be present after the merge. Fix any bug on `main` and commit.
+Answer the questions it asks (issue, branch, PR). When it finishes, open the PR link on your GitHub account and review it.
