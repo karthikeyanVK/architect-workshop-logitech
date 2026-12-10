@@ -219,6 +219,7 @@ Finish with typecheck, tests and the evaluation run.
 - Use existing connection strings and configurations to access KB and SQL data.
 - Include relevance labels and expected document IDs as ground truth.
 - Provide an executable command such as `npm run test:rerank` to run all 200 queries and generate JSON/CSV evaluation reports.
+- Use key based auth
 
 ### Environment Configuration
 Use the existing `.env` configuration. Connect to Cosmos DB using:
@@ -283,7 +284,7 @@ Current output, numbers not highlighted:
 
    ![Agent folder in VS Code](image-1.png)
 
-2. Create a file named `few-shot-examples.md` with this content:
+2. In the file named `few-shot-examples.md` fill with this content:
 
 ````markdown
 Format key numbers in **bold** markdown. Never use HTML tags. Currency is not recorded, so no currency symbol.
@@ -313,7 +314,9 @@ Revenue is **250,000** and expenses are **75,000**.
 Paste into Claude Code:
 
 ````
-Inspect the existing prompt architecture, including `prompt.ts` and `run.ts`. The `few-shot-examples.md` file already exists. Identify the final system prompt construction and load the existing Markdown file into it at runtime. Ensure examples are included before sending the prompt to the LLM. Reuse existing architecture and variable names. Make sure the bold markdown renders with proper color and bold styling.
+Inspect the existing prompt architecture, including `prompt.ts` and `run.ts`. The `few-shot-examples.md` file already exists. 
+Identify the final system prompt construction and load the existing Markdown file into it at runtime. 
+Ensure examples are included before sending the prompt to the LLM. Reuse existing architecture and variable names. Make sure the bold markdown renders with proper color and bold styling.
 
 Add unit tests to verify:
 - Few-shot file loads correctly.
