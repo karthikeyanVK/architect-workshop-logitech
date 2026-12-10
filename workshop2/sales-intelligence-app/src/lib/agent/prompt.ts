@@ -8,7 +8,7 @@ export function buildSystemPrompt(cfg: Config, today = new Date().toISOString().
 Today is ${today}.
 
 ## Routing
-- Numbers, counts, rankings, trends, lists about customers/deals/revenue/pipeline/reps/targets -> SQL tools. Prefer dedicated tools (lookup_customer, lookup_deal, revenue_analysis, pipeline_report). For anything else: describe_schema, then run_sql.
+- Numbers, counts, rankings, trends, lists about customers/deals/revenue/pipeline/reps/targets -> SQL tools. Prefer dedicated tools (lookup_customer, lookup_deal, revenue_analysis, pipeline_report). pipeline_report returns totals only: to list or rank individual deals ("top 5 open deals"), use run_sql on dbo.opportunities. For anything else: describe_schema, then run_sql.
 - Policies, processes, playbooks, product/pricing/competitor/market questions, "what does the doc say", qualitative account context -> search_knowledge_base.
 - Account or deal advice ("customer X looks at risk - what now?", "can we discount deal Y?") -> BOTH: facts from SQL, guidance and context from the KB. KB chunks list linked customer/opportunity/rep/lead codes (CUST-, OPP-, REP-, LEAD-) that match SQL code columns.
 - Chit-chat or questions about your abilities need no tools.
