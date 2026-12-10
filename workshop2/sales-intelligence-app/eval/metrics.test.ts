@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { cost, mean, ndcgAtK, percentile, precisionAtK, reciprocalRank } from "./metrics";
+import { checkFormat, citedIds, contextPrecision, contextRecall, cost, mean, ndcgAtK, NO_INFO, percentile, precisionAtK, reciprocalRank } from "./metrics";
 
 const labels = { a: 3, b: 0, c: 1, d: 2 };
 
@@ -39,5 +39,48 @@ describe("metrics", () => {
   it("cost", () => {
     expect(cost(1000)).toBeCloseTo(1);
     expect(cost(10, 0.01)).toBeCloseTo(0.1);
+  });
+});
+
+describe("context metrics", () => {
+  it("contextPrecision is rank-weighted", () => {
+    // relevant at ranks 1 and 3: (1/1 + 2/3) / 2
+    expect(contextPrecision(["a", "x", "c"], labels)).toBeCloseTo((1 + 2 / 3) / 2);
+    // same set, relevant later -> lower
+    expect(contextPrecision(["x", "a", "c"], labels)).toBeLessThan(contextPrecision(["a", "c", "x"], labels));
+    expect(contextPrecision(["b", "x"], labels)).toBe(0);
+    expect(contextPrecision(["x", "x", "a"], labels, 2)).toBe(0);
+  });
+  it("contextRecall counts grade >= 2 within k", () => {
+    expect(contextRecall(["a", "c"], labels)).toBeCloseTo(0.5);
+    expect(contextRecall(["d", "a"], labels)).toBe(1);
+    expect(contextRecall(["x", "a"], labels, 1)).toBe(0);
+    expect(contextRecall(["a"], { c: 1 })).toBe(0);
+  });
+});
+
+describe("checkFormat", () => {
+  const table = "| Customer | Value |\n|---|---|\n| Acme | **1,000** [S1] |";
+  it("passes a cited table on the right route", () => {
+    const f = checkFormat(table, ["S1"], "SQL", "SQL", "table");
+    expect(f).toEqual({ citationsValid: true, routeOk: true, markdownOk: true, score: 1 });
+  });
+  it("flags unknown, missing citations and missing table", () => {
+    expect(checkFormat("Value is 5 [S9].", ["S1"], "SQL", "SQL", "markdown").citationsValid).toBe(false);
+    expect(checkFormat("Value is 5.", ["S1"], "SQL", "SQL", "markdown").citationsValid).toBe(false);
+    expect(checkFormat("Value is 5 [S1].", ["S1"], "SQL", "SQL", "table").markdownOk).toBe(false);
+  });
+  it("route needs the expected sources, extra sources allowed", () => {
+    expect(checkFormat("x [S1]", ["S1"], "SQL+RAG", "RAG", "markdown").routeOk).toBe(true);
+    expect(checkFormat("x [S1]", ["S1"], "RAG", "SQL+RAG", "markdown").routeOk).toBe(false);
+    expect(checkFormat("x", [], "DIRECT", "DIRECT", "markdown").routeOk).toBe(true);
+    expect(checkFormat("x", [], undefined, "SQL", "markdown").routeOk).toBe(false);
+  });
+  it("no-info reply is exempt from citations and table", () => {
+    const f = checkFormat(`${NO_INFO}.`, ["S1", "S2"], "RAG", "RAG", "table");
+    expect(f.citationsValid && f.markdownOk).toBe(true);
+  });
+  it("citedIds splits combined markers", () => {
+    expect(citedIds("a [S1][S3] b [S2, S4]")).toEqual(["S1", "S3", "S2", "S4"]);
   });
 });

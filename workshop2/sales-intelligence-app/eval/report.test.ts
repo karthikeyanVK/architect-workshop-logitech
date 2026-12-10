@@ -2,15 +2,15 @@ import { mkdtempSync, readFileSync, rmSync } from "node:fs";
 import { tmpdir } from "node:os";
 import path from "node:path";
 import { describe, expect, it } from "vitest";
-import { csvCell, summarize, toCsv, writeReports, type QueryResult } from "./report";
+import { csvCell, summarize, summarizeLlm, toCsv, toLlmCsv, writeReports, type LlmResult, type QueryResult } from "./report";
 
 const r = (o: Partial<QueryResult>): QueryResult => ({
   id: "q1", query: "q", type: "t1", mode: "vector", rankedKeys: [],
-  p5: 0, rr: 0, ndcg5: 0, retrievalMs: 10, rerankMs: 0, totalMs: 10, rerankCalls: 0, ...o,
+  p5: 0, rr: 0, ndcg5: 0, contextPrecision: 0, contextRecall: 0, retrievalMs: 10, rerankMs: 0, totalMs: 10, rerankCalls: 0, ...o,
 });
 
 const data: QueryResult[] = [
-  r({ id: "q1", mode: "vector", p5: 0.2, rr: 0.5, ndcg5: 0.4, totalMs: 10 }),
+  r({ id: "q1", mode: "vector", p5: 0.2, rr: 0.5, ndcg5: 0.4, totalMs: 10, contextPrecision: 1, contextRecall: 0.5, faithfulness: 0.8 }),
   r({ id: "q2", mode: "vector", type: "t2", p5: 0.4, rr: 1, ndcg5: 0.6, totalMs: 20 }),
   r({ id: "q1", mode: "hybrid", p5: 0.4, rr: 1, ndcg5: 0.5, totalMs: 30 }),
   r({ id: "q2", mode: "hybrid", type: "t2", p5: 0.4, rr: 0.5, ndcg5: 0.5, totalMs: 50 }),
@@ -24,6 +24,10 @@ describe("summarize", () => {
     expect(s.modes.vector!.precision5).toBeCloseTo(0.3);
     expect(s.modes.vector!.mrr).toBeCloseTo(0.75);
     expect(s.modes.vector!.rerankMsP50).toBeUndefined();
+    expect(s.modes.vector!.contextPrecision).toBeCloseTo(0.5);
+    expect(s.modes.vector!.contextRecall).toBeCloseTo(0.25);
+    expect(s.modes.vector!.faithfulness).toBeCloseTo(0.8); // undefined values are skipped
+    expect(s.modes.hybrid!.faithfulness).toBeUndefined();
     const rr = s.modes["hybrid+rerank"]!;
     expect(rr.n).toBe(2);
     expect(rr.rerankCalls).toBe(2);
@@ -72,16 +76,46 @@ describe("csv", () => {
   });
 });
 
+const l = (o: Partial<LlmResult>): LlmResult => ({
+  id: "QA1", question: "q", category: "sql", expectedRoute: "SQL", route: "SQL", expectedAnswer: "e", requiredFacts: [],
+  answer: "a", answers: ["a"], correctness: 1, relevance: 1, faithfulness: 1, answerRelevance: 1, consistency: null, format: 1,
+  formatCheck: { citationsValid: true, routeOk: true, markdownOk: true, score: 1 }, score: 1, pass: true, rationale: "",
+  retrievedKeys: [], relevantKeys: [], latencyMs: 100, steps: 1, ...o,
+});
+
+describe("summarizeLlm", () => {
+  it("null when empty", () => expect(summarizeLlm([])).toBeNull());
+  it("aggregates", () => {
+    const s = summarizeLlm([
+      l({}),
+      l({ id: "QA2", category: "kb", correctness: 0, score: 0.2, pass: false, consistency: 0.5, latencyMs: 300, error: "x",
+        formatCheck: { citationsValid: false, routeOk: true, markdownOk: true, score: 2 / 3 } }),
+    ])!;
+    expect(s.passRate).toBe(0.5);
+    expect(s.correctness).toBe(0.5);
+    expect(s.consistency).toBe(0.5); // single-repeat nulls ignored
+    expect(s.citationsValidRate).toBe(0.5);
+    expect(s.errorCount).toBe(1);
+    expect(s.byCategory.kb).toEqual({ n: 1, score: 0.2, correctness: 0, passRate: 0 });
+    expect(toLlmCsv([l({ answer: "a,b" })]).trim().split("\n")).toHaveLength(2);
+  });
+});
+
 describe("writeReports", () => {
-  it("writes three files, creating dir", () => {
+  it("writes the run folder, creating dir", () => {
     const base = mkdtempSync(path.join(tmpdir(), "eval-"));
     const dir = path.join(base, "nested", "out");
     try {
-      writeReports(dir, data, summarize(data), { run: "x" });
+      writeReports(dir, data, summarize(data), { run: "x" }, [l({})]);
       const json = JSON.parse(readFileSync(path.join(dir, "results.json"), "utf8"));
       expect(json.meta.run).toBe("x");
-      expect(json.results).toHaveLength(6);
-      expect(readFileSync(path.join(dir, "results.csv"), "utf8").trim().split("\n")).toHaveLength(7);
+      expect(json.rag).toHaveLength(6);
+      expect(json.llm).toHaveLength(1);
+      const sum = JSON.parse(readFileSync(path.join(dir, "summary.json"), "utf8"));
+      expect(sum.rag.modes.vector.n).toBe(2);
+      expect(sum.llm.n).toBe(1);
+      expect(readFileSync(path.join(dir, "rag.csv"), "utf8").trim().split("\n")).toHaveLength(7);
+      expect(readFileSync(path.join(dir, "llm.csv"), "utf8").trim().split("\n")).toHaveLength(2);
       const md = readFileSync(path.join(dir, "report.md"), "utf8");
       expect(md).toContain("hybrid+rerank");
       expect(md).toContain("silver");

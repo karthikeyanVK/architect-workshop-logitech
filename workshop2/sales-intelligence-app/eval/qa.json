@@ -1,0 +1,807 @@
+{
+  "meta": {
+    "generatedAt": "2026-12-10T11:27:51.182Z",
+    "model": "gpt-4o-mini",
+    "counts": {
+      "sql": 20,
+      "kb": 20,
+      "sql+kb": 4
+    }
+  },
+  "items": [
+    {
+      "id": "QA001",
+      "question": "How many customers do we have in total?",
+      "expectedAnswer": "300 customers",
+      "requiredFacts": [
+        "300 customers"
+      ],
+      "expectedFormat": "markdown",
+      "category": "sql",
+      "expectedRoute": "SQL",
+      "relevantKeys": []
+    },
+    {
+      "id": "QA002",
+      "question": "What is the maximum number of active rules allowed per tenant on the Nexora Pipeline Automation?",
+      "category": "kb",
+      "expectedAnswer": "The maximum number of active rules allowed per tenant on the Nexora Pipeline Automation is 200.",
+      "requiredFacts": [
+        "Maximum 200 active rules per tenant.",
+        "Nexora Pipeline Automation is a rules engine for follow-ups, stale-deal alerts, and approval routing."
+      ],
+      "expectedRoute": "RAG",
+      "expectedFormat": "markdown",
+      "relevantKeys": [
+        "DOC-PK-0024#8",
+        "DOC-PK-0012#0"
+      ]
+    },
+    {
+      "id": "QA003",
+      "question": "What guidance does the KB provide for the renewal opportunity OPP-0630 for Altura Partners Pty Ltd given their at-risk status?",
+      "category": "sql+kb",
+      "expectedAnswer": "For the renewal opportunity OPP-0630 for Altura Partners Pty Ltd, given their at-risk status, it is recommended to conduct executive outreach, create an adoption plan, and review the renewal quote with Finance. Additionally, the renewal process should start 120 days before the renewal date, with specific health and value reviews scheduled.",
+      "requiredFacts": [
+        "Altura Partners Pty Ltd is at risk.",
+        "Renewal opportunity OPP-0630 is valued at $84,000.",
+        "Recommended actions include executive outreach, an adoption plan, and a renewal quote review."
+      ],
+      "expectedRoute": "SQL+RAG",
+      "expectedFormat": "markdown",
+      "relevantKeys": [
+        "DOC-CI-0009#0",
+        "DOC-SP-0014#19",
+        "DOC-SP-0010#0",
+        "DOC-CI-0054#6",
+        "DOC-SO-0015#15"
+      ]
+    },
+    {
+      "id": "QA004",
+      "question": "How many customers do we have in each region?",
+      "expectedAnswer": "Europe: 90; North America: 88; India: 69; Asia-Pacific: 53",
+      "requiredFacts": [
+        "Europe: 90",
+        "North America: 88",
+        "India: 69",
+        "Asia-Pacific: 53"
+      ],
+      "expectedFormat": "table",
+      "category": "sql",
+      "expectedRoute": "SQL",
+      "relevantKeys": []
+    },
+    {
+      "id": "QA005",
+      "question": "What is the Goods and Services Tax (GST) rate on invoices in India?",
+      "category": "kb",
+      "expectedAnswer": "The Goods and Services Tax (GST) rate on invoices in India is 18%.",
+      "requiredFacts": [
+        "GST rate is 18% on invoices in India."
+      ],
+      "expectedRoute": "RAG",
+      "expectedFormat": "markdown",
+      "relevantKeys": [
+        "DOC-MI-0010#0",
+        "DOC-SO-0015#13",
+        "DOC-SO-0002#0",
+        "DOC-MI-0016#11"
+      ]
+    },
+    {
+      "id": "QA006",
+      "question": "What strategies should Mei Lim consider for the renewal proposal with Tidewater Medical Group KK, given their at-risk status?",
+      "category": "sql+kb",
+      "expectedAnswer": "Mei Lim should consider implementing an executive outreach strategy to engage with Tidewater Medical Group KK, as well as developing an adoption plan to improve the low usage of the analytics module. Additionally, a thorough review of the renewal quote with Finance is recommended to address their concerns about evaluating cheaper alternatives.",
+      "requiredFacts": [
+        "Tidewater Medical Group KK is at risk.",
+        "Adoption of the analytics module is low.",
+        "The customer is evaluating a cheaper alternative."
+      ],
+      "expectedRoute": "SQL+RAG",
+      "expectedFormat": "markdown",
+      "relevantKeys": [
+        "DOC-CI-0012#0",
+        "DOC-SP-0014#19",
+        "DOC-SP-0010#0",
+        "DOC-CI-0054#13",
+        "DOC-SO-0015#15",
+        "DOC-CI-0054#6"
+      ]
+    },
+    {
+      "id": "QA007",
+      "question": "Break down our customers by segment.",
+      "expectedAnswer": "SMB: 174; Mid-Market: 66; Enterprise: 60",
+      "requiredFacts": [
+        "SMB: 174",
+        "Mid-Market: 66",
+        "Enterprise: 60"
+      ],
+      "expectedFormat": "table",
+      "category": "sql",
+      "expectedRoute": "SQL",
+      "relevantKeys": []
+    },
+    {
+      "id": "QA008",
+      "question": "What is the maximum number of active rules allowed per tenant in Nexora Pipeline Automation?",
+      "category": "kb",
+      "expectedAnswer": "The maximum number of active rules allowed per tenant in Nexora Pipeline Automation is 200.",
+      "requiredFacts": [
+        "Maximum 200 active rules per tenant.",
+        "Nexora Pipeline Automation is a rules engine for follow-ups and alerts."
+      ],
+      "expectedRoute": "RAG",
+      "expectedFormat": "markdown",
+      "relevantKeys": [
+        "DOC-PK-0012#0",
+        "DOC-PK-0024#8"
+      ]
+    },
+    {
+      "id": "QA009",
+      "question": "What is the recommended upsell strategy for Zinnia Digital Ltd given their current deal stage and customer needs?",
+      "category": "sql+kb",
+      "expectedAnswer": "The recommended upsell strategy for Zinnia Digital Ltd is to upgrade the customer from the Starter plan to the Professional plan, as they have a high usage score of 95.10 and have requested API access, which is not included in their current plan. Additionally, offering a trial of Revenue Analytics would align with their needs for enhanced data capabilities.",
+      "requiredFacts": [
+        "Customer is on Starter plan ($26,500 ARR)",
+        "Usage score is 95.10",
+        "Customer requested API access",
+        "Recommended upgrade to Professional and offer Revenue Analytics trial"
+      ],
+      "expectedRoute": "SQL+RAG",
+      "expectedFormat": "markdown",
+      "relevantKeys": [
+        "DOC-CI-0027#0",
+        "DOC-CI-0026#0",
+        "DOC-SP-0013#0",
+        "DOC-CI-0028#0",
+        "DOC-SP-0014#20",
+        "DOC-PK-0024#20",
+        "DOC-CI-0054#10",
+        "DOC-CI-0054#12",
+        "DOC-CI-0054#13",
+        "DOC-CI-0033#0",
+        "DOC-MI-0008#0",
+        "DOC-SP-0010#0"
+      ]
+    },
+    {
+      "id": "QA010",
+      "question": "Who are our top 5 customers by annual revenue?",
+      "expectedAnswer": "Redwood Technologies KK: 7,915,000,000; Penhallow Commerce BV: 7,895,000,000; Eskdale Digital BV: 7,824,000,000; Eskdale Works Ltd: 7,581,000,000; Cinder Works Group: 7,565,000,000",
+      "requiredFacts": [
+        "Redwood Technologies KK: 7,915,000,000",
+        "Penhallow Commerce BV: 7,895,000,000",
+        "Eskdale Digital BV: 7,824,000,000",
+        "Eskdale Works Ltd: 7,581,000,000",
+        "Cinder Works Group: 7,565,000,000"
+      ],
+      "expectedFormat": "table",
+      "category": "sql",
+      "expectedRoute": "SQL",
+      "relevantKeys": []
+    },
+    {
+      "id": "QA011",
+      "question": "What is the approval process for discounts greater than 20% according to the Discount Approval Policy?",
+      "category": "kb",
+      "expectedAnswer": "Discounts greater than 20% require approval from the VP of Sales and Finance. The approval process involves the sales representative submitting a request in the CRM with justification and competitor evidence, and the approver must respond within 2 business days.",
+      "requiredFacts": [
+        ">20-30% requires VP Sales + Finance approval",
+        "Rep submits request in CRM with justification",
+        "Approver responds within 2 business days"
+      ],
+      "expectedRoute": "RAG",
+      "expectedFormat": "markdown",
+      "relevantKeys": [
+        "DOC-SP-0005#0",
+        "DOC-SO-0015#9",
+        "DOC-SO-0008#0",
+        "DOC-SO-0015#10",
+        "DOC-SP-0014#10",
+        "DOC-SO-0007#0",
+        "DOC-PK-0024#8"
+      ]
+    },
+    {
+      "id": "QA012",
+      "question": "What are the recommended actions for Marlowe Commerce LLC's renewal opportunity OPP-0695 given its current deal stage and customer status?",
+      "category": "sql+kb",
+      "expectedAnswer": "For Marlowe Commerce LLC's renewal opportunity OPP-0695, it is recommended to conduct executive outreach, create an adoption plan, and review the renewal quote with Finance. The customer is currently at risk, and these actions aim to address their declining forecasting usage and the need for a business-case summary.",
+      "requiredFacts": [
+        "The deal stage is Proposal.",
+        "The customer status is At Risk.",
+        "The renewal opportunity value is $66,000."
+      ],
+      "expectedRoute": "SQL+RAG",
+      "expectedFormat": "markdown",
+      "relevantKeys": [
+        "DOC-CI-0011#0"
+      ]
+    },
+    {
+      "id": "QA013",
+      "question": "How many customers currently have the status At Risk?",
+      "expectedAnswer": "43 At Risk customers",
+      "requiredFacts": [
+        "43 At Risk customers"
+      ],
+      "expectedFormat": "markdown",
+      "category": "sql",
+      "expectedRoute": "SQL",
+      "relevantKeys": []
+    },
+    {
+      "id": "QA014",
+      "question": "What should we do if a lead is sitting with a rep on leave?",
+      "category": "kb",
+      "expectedAnswer": "If a lead is sitting with a rep on leave, the lead must be reassigned within two business days to avoid gaps in follow-up. This is a known issue that needs to be addressed promptly to ensure leads are managed effectively.",
+      "requiredFacts": [
+        "Leads must be reassigned within 2 business days if a rep is on leave.",
+        "Leads left with an absent rep are a known gap."
+      ],
+      "expectedRoute": "RAG",
+      "expectedFormat": "markdown",
+      "relevantKeys": [
+        "DOC-SP-0014#4",
+        "DOC-SO-0015#5",
+        "DOC-SO-0004#0",
+        "DOC-SO-0015#11",
+        "DOC-CI-0001#0",
+        "DOC-CI-0009#0",
+        "DOC-CI-0002#0"
+      ]
+    },
+    {
+      "id": "QA015",
+      "question": "What is the total value of our open pipeline and how many open deals are there?",
+      "expectedAnswer": "203 open deals; total value 13,917,905.04",
+      "requiredFacts": [
+        "203 open deals",
+        "total value 13,917,905.04"
+      ],
+      "expectedFormat": "markdown",
+      "category": "sql",
+      "expectedRoute": "SQL",
+      "relevantKeys": []
+    },
+    {
+      "id": "QA016",
+      "question": "How are annual sales targets determined for each sales representative?",
+      "category": "kb",
+      "expectedAnswer": "Annual sales targets for each sales representative are determined based on territory capacity and prior-year bookings, which include new business and expansion but exclude renewals. Managers' targets are the sum of their direct reports' targets, and targets are prorated for new joiners.",
+      "requiredFacts": [
+        "Annual targets are set per rep from territory capacity and prior-year bookings.",
+        "Bookings count new business and expansion; renewals are excluded.",
+        "Managers' targets equal the sum of their direct reports."
+      ],
+      "expectedRoute": "RAG",
+      "expectedFormat": "markdown",
+      "relevantKeys": [
+        "DOC-SO-0003#0",
+        "DOC-SO-0015#1",
+        "DOC-SO-0001#0",
+        "DOC-SO-0015#3",
+        "DOC-SO-0015#7",
+        "DOC-SO-0015#8"
+      ]
+    },
+    {
+      "id": "QA017",
+      "question": "Show the deal count and total deal value by deal stage.",
+      "expectedAnswer": "Closed Won: 310 deals, 22,505,217.74; Closed Lost: 287 deals, 18,100,867.5; Negotiation: 62 deals, 4,228,972.5; Discovery: 45 deals, 3,934,787.58; Proposal: 50 deals, 2,882,284.96; Qualification: 29 deals, 1,691,020; Prospecting: 17 deals, 1,180,840",
+      "requiredFacts": [
+        "Closed Won: 310 deals, 22,505,217.74",
+        "Closed Lost: 287 deals, 18,100,867.5",
+        "Negotiation: 62 deals, 4,228,972.5",
+        "Discovery: 45 deals, 3,934,787.58",
+        "Proposal: 50 deals, 2,882,284.96",
+        "Qualification: 29 deals, 1,691,020",
+        "Prospecting: 17 deals, 1,180,840"
+      ],
+      "expectedFormat": "table",
+      "category": "sql",
+      "expectedRoute": "SQL",
+      "relevantKeys": []
+    },
+    {
+      "id": "QA018",
+      "question": "What is the average duration for enterprise deals with over 1,000 employees?",
+      "category": "kb",
+      "expectedAnswer": "The average duration for enterprise deals with over 1,000 employees is between 120 to 180 days. This timeframe includes various stages such as prospecting, qualification, discovery, proposal, and negotiation.",
+      "requiredFacts": [
+        "Enterprise deals average 120-180 days",
+        "Deals with over 1,000 employees are classified as enterprise deals",
+        "The sales cycle includes multiple stages"
+      ],
+      "expectedRoute": "RAG",
+      "expectedFormat": "markdown",
+      "relevantKeys": [
+        "DOC-SP-0007#0",
+        "DOC-SP-0014#1",
+        "DOC-PK-0024#22",
+        "DOC-MI-0002#0"
+      ]
+    },
+    {
+      "id": "QA019",
+      "question": "How many deals have we closed won and what is their total value?",
+      "expectedAnswer": "310 Closed Won deals; total value 22,505,217.74",
+      "requiredFacts": [
+        "310 Closed Won deals",
+        "total value 22,505,217.74"
+      ],
+      "expectedFormat": "markdown",
+      "category": "sql",
+      "expectedRoute": "SQL",
+      "relevantKeys": []
+    },
+    {
+      "id": "QA020",
+      "question": "What is the policy for applying haircuts to deals with pushed expected close dates?",
+      "category": "kb",
+      "expectedAnswer": "The policy for applying haircuts to deals with pushed expected close dates is to apply a 15 percent haircut to those deals that have already been pushed once. This is particularly relevant for enterprise deals, which tend to slip more often.",
+      "requiredFacts": [
+        "Apply a 15 percent haircut to deals whose expected close date has already been pushed once.",
+        "Enterprise deals slip most."
+      ],
+      "expectedRoute": "RAG",
+      "expectedFormat": "markdown",
+      "relevantKeys": [
+        "DOC-SO-0015#8",
+        "DOC-SO-0006#0",
+        "DOC-SP-0014#18"
+      ]
+    },
+    {
+      "id": "QA021",
+      "question": "Which competitors do we lose to most often? Give the top 3 with lost-deal counts.",
+      "expectedAnswer": "Vantara Revenue Cloud: 48; ClearPath CRM: 40; PipelineIQ: 35",
+      "requiredFacts": [
+        "Vantara Revenue Cloud: 48",
+        "ClearPath CRM: 40",
+        "PipelineIQ: 35"
+      ],
+      "expectedFormat": "table",
+      "category": "sql",
+      "expectedRoute": "SQL",
+      "relevantKeys": []
+    },
+    {
+      "id": "QA022",
+      "question": "What are the common reasons for overdue renewal bills and how can I verify the billing contact?",
+      "category": "kb",
+      "expectedAnswer": "Common reasons for overdue renewal bills include a missing purchase order number, a bounced billing contact, and a disputed price uplift. To verify the billing contact, confirm it before the renewal invoice is sent out.",
+      "requiredFacts": [
+        "Common reasons for overdue renewal bills include a missing purchase order number, a bounced billing contact, and a disputed price uplift.",
+        "Confirm the billing contact before the renewal invoice goes out."
+      ],
+      "expectedRoute": "RAG",
+      "expectedFormat": "markdown",
+      "relevantKeys": [
+        "DOC-SO-0015#14",
+        "DOC-CI-0024#0",
+        "DOC-CI-0054#7",
+        "DOC-CI-0025#0",
+        "DOC-CI-0023#0",
+        "DOC-CI-0054#15",
+        "DOC-CI-0051#0",
+        "DOC-SO-0015#6"
+      ]
+    },
+    {
+      "id": "QA023",
+      "question": "Who are the top 3 sales reps by closed-won deal value?",
+      "expectedAnswer": "Rohit Desai: 2,362,625.04; Anna Lindqvist: 1,908,187.46; Oliver Keller: 1,484,760",
+      "requiredFacts": [
+        "Rohit Desai: 2,362,625.04",
+        "Anna Lindqvist: 1,908,187.46",
+        "Oliver Keller: 1,484,760"
+      ],
+      "expectedFormat": "table",
+      "category": "sql",
+      "expectedRoute": "SQL",
+      "relevantKeys": []
+    },
+    {
+      "id": "QA024",
+      "question": "What are the responses to common objections raised by competitors in the sales playbooks?",
+      "category": "kb",
+      "expectedAnswer": "Responses to common objections include emphasizing total cost of ownership (TCO) when competitors are cheaper, offering flexible billing options for frozen budgets, and suggesting appropriate plans instead of discounting higher-tier options. Additionally, for multi-year price locks, a trade for a 24-month term can be proposed.",
+      "requiredFacts": [
+        "Vantara is cheaper in year one; counter with 3-year TCO.",
+        "Offer quarterly billing for frozen budgets.",
+        "Sell the right plan instead of discounting Enterprise."
+      ],
+      "expectedRoute": "RAG",
+      "expectedFormat": "markdown",
+      "relevantKeys": [
+        "DOC-SP-0006#0",
+        "DOC-SP-0014#13",
+        "DOC-SP-0009#0",
+        "DOC-MI-0016#14",
+        "DOC-MI-0014#0",
+        "DOC-MI-0016#1",
+        "DOC-MI-0016#7",
+        "DOC-CI-0054#8"
+      ]
+    },
+    {
+      "id": "QA025",
+      "question": "How many invoices are overdue and what is the total overdue amount?",
+      "expectedAnswer": "77 overdue invoices; total 1,793,955.49",
+      "requiredFacts": [
+        "77 overdue invoices",
+        "total 1,793,955.49"
+      ],
+      "expectedFormat": "markdown",
+      "category": "sql",
+      "expectedRoute": "SQL",
+      "relevantKeys": []
+    },
+    {
+      "id": "QA026",
+      "question": "What are the advantages and disadvantages of PipelineIQ's pipeline solution for mid-sized businesses?",
+      "category": "kb",
+      "expectedAnswer": "PipelineIQ's pipeline solution offers advantages such as a low cost of $60 per user and simplicity, making it accessible for mid-sized businesses. However, it has disadvantages including shallow analytics, lack of renewal or contract workflows, and limited integrations, which can hinder its effectiveness in more complex scenarios involving finance or customer success.",
+      "requiredFacts": [
+        "Low-cost at $60/user",
+        "Simplicity",
+        "Shallow analytics",
+        "No renewal or contract workflows"
+      ],
+      "expectedRoute": "RAG",
+      "expectedFormat": "markdown",
+      "relevantKeys": [
+        "DOC-MI-0003#0",
+        "DOC-MI-0016#4"
+      ]
+    },
+    {
+      "id": "QA027",
+      "question": "How many active subscriptions do we have per plan?",
+      "expectedAnswer": "Starter: 188; Professional: 111; Enterprise: 78",
+      "requiredFacts": [
+        "Starter: 188",
+        "Professional: 111",
+        "Enterprise: 78"
+      ],
+      "expectedFormat": "table",
+      "category": "sql",
+      "expectedRoute": "SQL",
+      "relevantKeys": []
+    },
+    {
+      "id": "QA028",
+      "question": "What discount percentage is required to match Vantara's effective pricing, and what approvals are needed for different discount levels?",
+      "category": "kb",
+      "expectedAnswer": "To match Vantara's effective pricing, a discount of 15 to 20 percent is required. Discounts above 10 percent need manager approval, while discounts above 20 percent require approval from the VP of Sales and Finance.",
+      "requiredFacts": [
+        "Vantara's effective price is $78 to $85.",
+        "A discount of 15 to 20 percent is needed to match Vantara's pricing.",
+        "Manager approval is needed for discounts above 10 percent.",
+        "VP Sales and Finance approval is needed for discounts above 20 percent."
+      ],
+      "expectedRoute": "RAG",
+      "expectedFormat": "markdown",
+      "relevantKeys": [
+        "DOC-MI-0016#8",
+        "DOC-SP-0005#0",
+        "DOC-SO-0015#9",
+        "DOC-MI-0007#0",
+        "DOC-CI-0013#0",
+        "DOC-MI-0002#0",
+        "DOC-MI-0016#3",
+        "DOC-SO-0008#0",
+        "DOC-SP-0014#10",
+        "DOC-CI-0019#0",
+        "DOC-SO-0015#10",
+        "DOC-MI-0016#13",
+        "DOC-SP-0006#0",
+        "DOC-CI-0054#7",
+        "DOC-MI-0016#14"
+      ]
+    },
+    {
+      "id": "QA029",
+      "question": "How many leads are in each lead status?",
+      "expectedAnswer": "Converted: 560; Contacted: 388; Disqualified: 337; Qualified: 150; New: 65",
+      "requiredFacts": [
+        "Converted: 560",
+        "Contacted: 388",
+        "Disqualified: 337",
+        "Qualified: 150",
+        "New: 65"
+      ],
+      "expectedFormat": "table",
+      "category": "sql",
+      "expectedRoute": "SQL",
+      "relevantKeys": []
+    },
+    {
+      "id": "QA030",
+      "question": "How should we verify the decision-maker's identity and authority before the proposal stage?",
+      "category": "kb",
+      "expectedAnswer": "To verify the decision-maker's identity and authority before the proposal stage, confirm the economic buyer and signing authority. Ensure that you have spoken with the decision maker and recorded their details.",
+      "requiredFacts": [
+        "Confirm the economic buyer and signing authority by Proposal stage.",
+        "A champion is not an economic buyer.",
+        "Is the decision maker named and have I spoken with them?"
+      ],
+      "expectedRoute": "RAG",
+      "expectedFormat": "markdown",
+      "relevantKeys": [
+        "DOC-SP-0014#9",
+        "DOC-SP-0014#5",
+        "DOC-SP-0003#0",
+        "DOC-SP-0014#2",
+        "DOC-SP-0001#0",
+        "DOC-SP-0014#20",
+        "DOC-SP-0002#0",
+        "DOC-SP-0014#16",
+        "DOC-SP-0007#0",
+        "DOC-SP-0014#1"
+      ]
+    },
+    {
+      "id": "QA031",
+      "question": "What is the current deal stage and value of OPP-0378, and which customer is it for?",
+      "expectedAnswer": "stage Closed Won; value 490,500; customer Marlowe Credit Group",
+      "requiredFacts": [
+        "stage Closed Won",
+        "value 490,500",
+        "customer Marlowe Credit Group"
+      ],
+      "expectedFormat": "markdown",
+      "category": "sql",
+      "expectedRoute": "SQL",
+      "relevantKeys": []
+    },
+    {
+      "id": "QA032",
+      "question": "What are the key steps to follow during negotiations for large enterprise agreements?",
+      "category": "kb",
+      "expectedAnswer": "Key steps during negotiations for large enterprise agreements include starting legal and security reviews at the Proposal stage, anchoring discussions on value before price, and pre-agreeing walk-away terms such as floor discount and payment terms. Additionally, if negotiations exceed 45 days, a manager-led call is required to identify and address any blockers.",
+      "requiredFacts": [
+        "Start legal and security reviews at Proposal, not Negotiation.",
+        "Anchor on value: quantify forecast accuracy gains and avoided churn before discussing price.",
+        "Pre-agree your walk-away: floor discount, minimum term, payment terms (net 45 maximum for Enterprise).",
+        "Deals in Negotiation more than 45 days require a manager-led call within 5 business days."
+      ],
+      "expectedRoute": "RAG",
+      "expectedFormat": "markdown",
+      "relevantKeys": [
+        "DOC-SP-0004#0",
+        "DOC-SP-0014#9",
+        "DOC-SP-0014#11",
+        "DOC-SP-0014#10",
+        "DOC-SP-0014#1",
+        "DOC-SP-0003#0",
+        "DOC-SP-0014#16",
+        "DOC-SP-0014#7",
+        "DOC-PK-0025#7",
+        "DOC-PK-0025#9",
+        "DOC-SP-0014#2"
+      ]
+    },
+    {
+      "id": "QA033",
+      "question": "What is the current deal stage and value of OPP-0648, and which customer is it for?",
+      "expectedAnswer": "stage Negotiation; value 445,500; customer Lowell Financial Technologies Pvt Ltd",
+      "requiredFacts": [
+        "stage Negotiation",
+        "value 445,500",
+        "customer Lowell Financial Technologies Pvt Ltd"
+      ],
+      "expectedFormat": "markdown",
+      "category": "sql",
+      "expectedRoute": "SQL",
+      "relevantKeys": []
+    },
+    {
+      "id": "QA034",
+      "question": "How can we improve customer health and renewal rates for our clients?",
+      "category": "kb",
+      "expectedAnswer": "To improve customer health and renewal rates, focus on increasing product adoption, maintain regular contact with customers, and utilize a structured renewal timeline that includes health reviews and value assessments. Additionally, monitor churn probabilities and escalate issues when necessary to ensure timely intervention.",
+      "requiredFacts": [
+        "Adoption is the leading indicator of renewal.",
+        "Churned customers typically had little contact in the 60 days before renewal.",
+        "Health reviews and risk calls should occur 120 days before renewal."
+      ],
+      "expectedRoute": "RAG",
+      "expectedFormat": "markdown",
+      "relevantKeys": [
+        "DOC-CI-0054#0",
+        "DOC-CI-0054#1",
+        "DOC-CI-0054#6",
+        "DOC-CI-0054#15",
+        "DOC-SP-0014#19",
+        "DOC-SO-0015#14",
+        "DOC-SO-0015#15",
+        "DOC-SP-0010#0",
+        "DOC-CI-0054#7",
+        "DOC-CI-0054#2",
+        "DOC-SO-0010#0",
+        "DOC-CI-0054#3",
+        "DOC-PK-0024#11",
+        "DOC-CI-0012#0",
+        "DOC-PK-0024#12",
+        "DOC-PK-0015#0",
+        "DOC-SO-0015#16",
+        "DOC-PK-0016#0",
+        "DOC-CI-0021#0",
+        "DOC-CI-0051#0",
+        "DOC-PK-0024#23",
+        "DOC-CI-0054#4",
+        "DOC-CI-0054#5",
+        "DOC-CI-0054#14",
+        "DOC-CI-0054#9"
+      ]
+    },
+    {
+      "id": "QA035",
+      "question": "What is the current deal stage and value of OPP-0039, and which customer is it for?",
+      "expectedAnswer": "stage Closed Lost; value 438,500.04; customer Umbra Systems Inc.",
+      "requiredFacts": [
+        "stage Closed Lost",
+        "value 438,500.04",
+        "customer Umbra Systems Inc."
+      ],
+      "expectedFormat": "markdown",
+      "category": "sql",
+      "expectedRoute": "SQL",
+      "relevantKeys": []
+    },
+    {
+      "id": "QA036",
+      "question": "What are the current subscription details for Eskdale Works Ltd and any potential expansion opportunities?",
+      "category": "kb",
+      "expectedAnswer": "Eskdale Works Ltd currently has an annual recurring revenue (ARR) of $193,000 for Sales Cloud and Pipeline Automation, with no changes in subscription despite user growth from 80 to 150. There are no open expansion opportunities at this time, but a true-up conversation is recommended with the Chief Technology Officer, Takumi Chen.",
+      "requiredFacts": [
+        "Eskdale Works Ltd has an ARR of $193,000.",
+        "The subscription has not changed despite user growth from 80 to 150.",
+        "No expansion opportunity is currently open."
+      ],
+      "expectedRoute": "RAG",
+      "expectedFormat": "markdown",
+      "relevantKeys": [
+        "DOC-CI-0039#0",
+        "DOC-SP-0010#0",
+        "DOC-CI-0054#12"
+      ]
+    },
+    {
+      "id": "QA037",
+      "question": "What is the current deal stage and value of OPP-0018, and which customer is it for?",
+      "expectedAnswer": "stage Closed Won; value 433,500; customer Meridian Education Inc.",
+      "requiredFacts": [
+        "stage Closed Won",
+        "value 433,500",
+        "customer Meridian Education Inc."
+      ],
+      "expectedFormat": "markdown",
+      "category": "sql",
+      "expectedRoute": "SQL",
+      "relevantKeys": []
+    },
+    {
+      "id": "QA038",
+      "question": "What is the current status of the negotiation with Redwood Systems Group?",
+      "category": "kb",
+      "expectedAnswer": "The negotiation with Redwood Systems Group is currently ongoing and has been open for 111 days, with a proposed amount of $220,000. The process is being delayed due to vendor onboarding and a security questionnaire that are pending with procurement.",
+      "requiredFacts": [
+        "Negotiation has been open for 111 days",
+        "Current amount is $220,000",
+        "Blocker is vendor onboarding and security questionnaire with procurement"
+      ],
+      "expectedRoute": "RAG",
+      "expectedFormat": "markdown",
+      "relevantKeys": [
+        "DOC-CI-0018#0"
+      ]
+    },
+    {
+      "id": "QA039",
+      "question": "Give me the profile of CUST-0001: company name, industry, region and segment.",
+      "expectedAnswer": "Newhaven Clinics Inc.; industry Healthcare; region North America; segment Enterprise",
+      "requiredFacts": [
+        "Newhaven Clinics Inc.",
+        "industry Healthcare",
+        "region North America",
+        "segment Enterprise"
+      ],
+      "expectedFormat": "markdown",
+      "category": "sql",
+      "expectedRoute": "SQL",
+      "relevantKeys": []
+    },
+    {
+      "id": "QA040",
+      "question": "What factors contributed to the churn of Beacon Health Ltd's subscription?",
+      "category": "kb",
+      "expectedAnswer": "The churn of Beacon Health Ltd's subscription was influenced by low usage in the 60 days prior to renewal, sparse contact with the account manager, and overall low adoption of the service. Additionally, factors such as price compared to cheaper tools and missing data residency contributed to customer dissatisfaction.",
+      "requiredFacts": [
+        "CUST-0034 had low usage before renewal",
+        "Contact with account manager was sparse",
+        "Churned customers had low adoption after onboarding",
+        "Price vs. cheaper tools was a reason for leaving"
+      ],
+      "expectedRoute": "RAG",
+      "expectedFormat": "markdown",
+      "relevantKeys": [
+        "DOC-CI-0053#0",
+        "DOC-MI-0013#0",
+        "DOC-CI-0022#0",
+        "DOC-MI-0016#12",
+        "DOC-CI-0054#1",
+        "DOC-CI-0009#0",
+        "DOC-PK-0024#11"
+      ]
+    },
+    {
+      "id": "QA041",
+      "question": "Give me the profile of CUST-0002: company name, industry, region and segment.",
+      "expectedAnswer": "Ivybridge Cloudworks GmbH; industry Technology; region Europe; segment SMB",
+      "requiredFacts": [
+        "Ivybridge Cloudworks GmbH",
+        "industry Technology",
+        "region Europe",
+        "segment SMB"
+      ],
+      "expectedFormat": "markdown",
+      "category": "sql",
+      "expectedRoute": "SQL",
+      "relevantKeys": []
+    },
+    {
+      "id": "QA042",
+      "question": "What is the estimated value of the deal with Wexford Works LLC?",
+      "category": "kb",
+      "expectedAnswer": "The estimated value of the deal with Wexford Works LLC is $260,000.",
+      "requiredFacts": [
+        "Wexford Works LLC has an estimated value of $260,000.",
+        "Wexford Works LLC is in the manufacturing sector.",
+        "Wexford Works LLC has between 1001-5000 employees."
+      ],
+      "expectedRoute": "RAG",
+      "expectedFormat": "markdown",
+      "relevantKeys": [
+        "DOC-CI-0004#0"
+      ]
+    },
+    {
+      "id": "QA043",
+      "question": "Give me the profile of CUST-0003: company name, industry, region and segment.",
+      "expectedAnswer": "Emberly Campus Technologies Pvt Ltd; industry Education; region India; segment SMB",
+      "requiredFacts": [
+        "Emberly Campus Technologies Pvt Ltd",
+        "industry Education",
+        "region India",
+        "segment SMB"
+      ],
+      "expectedFormat": "markdown",
+      "category": "sql",
+      "expectedRoute": "SQL",
+      "relevantKeys": []
+    },
+    {
+      "id": "QA044",
+      "question": "What are the current usage and adoption scores for Verdant Stores BV?",
+      "category": "kb",
+      "expectedAnswer": "The current usage score for Verdant Stores BV is 96.89, and the adoption score is 91.79.",
+      "requiredFacts": [
+        "Usage score is 96.89",
+        "Adoption score is 91.79",
+        "Customer is Verdant Stores BV"
+      ],
+      "expectedRoute": "RAG",
+      "expectedFormat": "markdown",
+      "relevantKeys": [
+        "DOC-CI-0026#0"
+      ]
+    }
+  ]
+}
