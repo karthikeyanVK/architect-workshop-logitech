@@ -21,6 +21,8 @@ Check all your prerequisites, then head to **Workshop 1**.
 | **Node.js & npm** | `node -v` and `npm -v` | Version number printed - at least 20.x |
 | **Git** | `git --version` | Version number printed |
 | **Claude Code** | `claude --version` | Version number printed |
+| **Azure Functions Core Tools** | `func --version` | 4.x printed. Install steps in Workshop 1 |
+| **GitHub CLI** | `gh auth status` | Logged in. Used in Workshop 6 |
 | **MCP Inspector** | `npx @modelcontextprotocol/inspector` | Opens inspector UI in browser (Ctrl+C to stop). Used in Workshop 4 |
 
 > **Note:** "command not found" / "not recognized" means not installed. Install first.

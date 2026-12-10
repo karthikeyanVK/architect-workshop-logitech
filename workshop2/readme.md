@@ -85,9 +85,7 @@ In the chat window at `localhost:3000`, ask:
 What does the knowledge base say about OPP-0663?
 ```
 
-Expected (broken) answer: *"The search did not return any specific information."*
-
-The note does exist: *Deal Desk Notes - Dunmore Wireless Group*. Vector search returned five passages about **other** deals (Verdant Stores, Oakhaven Software, …). The system prompt's Tool Rules then correctly refuse to present those as an answer.
+Expected (broken) answer: passages about **other** deals (Redwood Systems, Oakhaven Software, …) and no mention of *Deal Desk Notes - Dunmore Wireless Group*, even though that note exists. Vector search can't match the exact code.
 
 ### 2. Fix it with Claude Code
 
@@ -149,7 +147,7 @@ The agent answers from general knowledge, even though the data isn't in the RAG.
 
 ### 2. Fix it
 
-Paste the below prompt in `/lib/agent/prompt.ts`, above `## Style`:
+Paste the below prompt in `workshop2/sales-intelligence-app/src/lib/agent/prompt.ts`, above `## Style`:
 
 ```
 ## Tool Rules
@@ -248,8 +246,16 @@ Use the existing `.env` configuration. Connect to Cosmos DB using:
 
 ### 3. Run the evaluation
 
-```bash
+PowerShell:
+
+```powershell
 $env:RERANK_CANDIDATES=10; npm run test:rerank
+```
+
+bash / macOS:
+
+```bash
+RERANK_CANDIDATES=10 npm run test:rerank
 ```
 
 ### 4. Verify

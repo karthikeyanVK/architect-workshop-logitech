@@ -76,7 +76,7 @@ This writes `.mcp.json` at the repo root so everyone who clones the repo gets it
 ### 2. Verify
 
 1. Close `npm run dev`, the Inspector and any running Claude session.
-2. In `workshop2/sales-intelligence-app`, start Claude again:
+2. From the **repo root** (where `.mcp.json` was written), start Claude again. The registered command uses `--prefix workshop2/sales-intelligence-app`, which only resolves from the repo root:
 
 ```bash
 claude

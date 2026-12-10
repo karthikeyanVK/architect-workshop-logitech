@@ -52,6 +52,7 @@ All unit and browser tests pass.
 
 # Concept 2 - Reproduce, fix and verify a bug with poteto-mode
 
+### 1. See the bug
 
 1. Open `http://localhost:3000`.
 2. Click the suggested question "What is our discount approval policy?".

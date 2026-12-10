@@ -17,16 +17,16 @@ This workshop teaches how to use Matt Pocock's `/prototype` skill to explore UI 
 Paste into Claude Code:
 
 ````
-/prototype Create a standalone UI prototype with three selectable modes: Data Analyst, Playbook Agent, and Decision Workspace. Dynamically change descriptions and suggested questions. Clicking questions simulates conversations with realistic hardcoded mock responses, charts, tables, reports and recommendations. Use parallel agents to independently build each mode. No backend or database changes. Preserve existing sidebar, chat layout and dark theme.
+/prototype Create a standalone UI prototype with three selectable modes: Data Analyst, Playbook Agent, and Decision Workspace. Dynamically change descriptions and suggested questions. Clicking questions simulates conversations with realistic hardcoded mock responses, charts, tables, reports and recommendations. Serve it at the route /prototype-modes in the existing Next.js app. Use parallel agents to independently build each mode. No backend or database changes. Preserve existing sidebar, chat layout and dark theme.
 ````
 
 
 ---
 
 
-### 1. Open the prototype
+### 2. Open the prototype
 
-Open in the browser:
+With `npm run dev` running in `workshop2/sales-intelligence-app`, open in the browser:
 
 ```
 http://localhost:3000/prototype-modes
@@ -34,7 +34,7 @@ http://localhost:3000/prototype-modes
 
 The page shows three mode tabs at the top: **Data Analyst**, **Playbook Agent** and **Decision Workspace**. Selecting a tab changes the description and the suggested questions. A **PROTOTYPE · MOCK DATA** badge is shown in the top right.
 
-### 2. Verify each mode
+### 3. Verify each mode
 
 Click each tab, then click a suggested question. The question populates the chat and a simulated answer renders from hardcoded mock data.
 
@@ -61,7 +61,7 @@ Turn the Decision Workspace prototype into a real feature with the `/ship-featur
 ### 1. Prerequisites
 
 - `git` and GitHub CLI signed in: `gh auth login`
-- A repo with a GitHub remote you can push to
+- A repo with a GitHub remote you can push to. A clone of the workshop repo can't be pushed to: fork it first, or point `origin` at your own repo.
 
 ### 2. Install the skill
 

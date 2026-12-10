@@ -97,7 +97,7 @@ Output will be: the agent answers ad hoc. No playbook, no agent trace, no struct
 
 ### 2. Define the playbook
 
-Navigate to workshop2/sales-intelligence-app/src/lib/enterprise_sales_assessment.md and copy the below content into the md file
+Open `workshop2/sales-intelligence-app/src/lib/playbook/enterprise_sales_assessment.md` (it exists but is empty) and paste the content below into it:
 
 ````
 # Enterprise Sales Opportunity Assessment
