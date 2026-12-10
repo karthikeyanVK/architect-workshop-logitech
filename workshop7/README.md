@@ -33,7 +33,7 @@ RAG Evaluation:
 - Context precision, context recall, MRR, faithfulness and answer relevance.
 - Evaluate retrieved documents against ground-truth relevance labels.
 
-Create a test dataset based on existing sales KB and SQL data. Generate a consolidated JSON/CSV report with individual scores and overall metrics, written under `eval/rerank/reports/`. Give me npm scripts `build:rerank-dataset` and `test:rerank`, with detailed RAG and LLM scores.
+Create a test dataset based on existing sales KB and SQL data. Generate a consolidated JSON/CSV report with individual scores and overall metrics, written under `eval/rerank/reports/`. Give me npm scripts `build:rerank-dataset` and `test:rerank`, with detailed RAG and LLM scores. Add `--limit N` and `--skip-llm` options to `test:rerank` for quick runs.
 
 Add an Evaluation Reports page to the existing app that automatically discovers and displays report folders, metrics, test results, comparisons, timestamps and detailed results. Include summary cards, charts, filters and report details. Newly generated reports must appear automatically without manual configuration.
 
@@ -75,6 +75,8 @@ Output:
 ![Rerank dataset build output](image.png)
 
 ### 2. Run RAG retrieval evaluation
+
+> Scoring answers with an LLM is slow. Start with `npm run test:rerank -- --skip-llm` (about 3 minutes for 200 queries) or `npm run test:rerank -- --limit 12`.
 
 ```bash
 npm run test:rerank

@@ -23,6 +23,7 @@ from the existing LangGraph planner.
 Validate every tool input with a schema. Return clear errors, never stack traces. Do not log or return credentials.
 
 Reuse the existing agent, tools, SQL connections and config. Do not duplicate logic and do not modify agent behaviour. 
+Send all logs to stderr: stdout carries the MCP protocol. If you add zod, use ^3.25 (openai v4 does not accept zod 4).
 Place the server in `mcp/` inside `sales-intelligence-app` and add npm scripts `mcp:start` and `mcp:inspect`.
 ```
 
@@ -68,15 +69,17 @@ Output:
 From the repo root:
 
 ```bash
-claude mcp add sales-intelligence --scope project -- npm --prefix workshop2/sales-intelligence-app run mcp:start
+claude mcp add sales-intelligence --scope project -- npm --silent --prefix workshop2/sales-intelligence-app run mcp:start
 ```
+
+> `--silent` stops npm printing its banner into the MCP stream.
 
 This writes `.mcp.json` at the repo root so everyone who clones the repo gets it.
 
 ### 2. Verify
 
 1. Close `npm run dev`, the Inspector and any running Claude session.
-2. In `workshop2/sales-intelligence-app`, start Claude again:
+2. From the **repo root**, start Claude again. The server path is relative, so it fails to connect if you start Claude in the app folder:
 
 ```bash
 claude
@@ -102,7 +105,7 @@ Output should show `sales-intelligence` as connected. Inside Claude, run `/mcp` 
 
 ### 1. Create the command
 
-Paste into Claude Code:
+Paste into Claude Code (still at the repo root):
 
 ```text
 Create a project slash command `/sales-plan` at `.claude/commands/sales-plan.md`.

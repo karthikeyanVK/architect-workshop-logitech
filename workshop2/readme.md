@@ -28,7 +28,7 @@
 
 ## Configure Environment
 
-1. Rename `.env.example` to `.env`.
+1. In `workshop2/sales-intelligence-app`, rename `.env.example` to `.env`.
 2. Copy the values for these keys from the [shared doc](https://docs.google.com/document/d/1RIvGaK9cib93uB1Xj0LqmIQtQO2MUR3m/edit?usp=sharing&ouid=115100016247713276633&rtpof=true&sd=true):
 
    | Key |
@@ -45,7 +45,7 @@
 
 3. Set `AUDIENCE_NAME` to your name + your assigned number, e.g. `yourname3`.
 
-> Use the **same** value as in Workshop 1. Don't change it.
+> `AUDIENCE_NAME`, `COSMOS_ENDPOINT` and `COSMOS_KEY` must be the **same** as in Workshop 1. If any of them differs, the app looks in a different database and the knowledge base check fails with a 404.
 
 ---
 
@@ -67,7 +67,9 @@ In a new VS Code terminal:
 npm run dev
 ```
 
-Open <http://localhost:3000>.
+Open <http://localhost:3000>. The top right should say **SQL and knowledge base connected (124 docs)**.
+
+> Port 3000 busy? Check that an older copy of the app isn't still running: you would be testing the wrong code.
 
 ---
 
@@ -85,9 +87,9 @@ In the chat window at `localhost:3000`, ask:
 What does the knowledge base say about OPP-0663?
 ```
 
-Expected (broken) answer: *"The search did not return any specific information."*
+Expected (broken) answer: the agent says it found nothing about OPP-0663, then offers notes about **other** deals. Wording varies.
 
-The note does exist: *Deal Desk Notes - Dunmore Wireless Group*. Vector search returned five passages about **other** deals (Verdant Stores, Oakhaven Software, …). The system prompt's Tool Rules then correctly refuse to present those as an answer.
+The note does exist: *Deal Desk Notes - Dunmore Wireless Group*. Vector search returned five passages about other deals (Redwood Systems, Verdant Stores, …) and the agent presented them as "related". The [Prompt engineering](#prompt-engineering) exercise stops that second problem.
 
 ### 2. Fix it with Claude Code
 
@@ -142,26 +144,26 @@ In the chat window, ask either:
 
 ```
 What's standard industry refund policy?
-Per policy, what's P1 SLA?
+Per policy, what's our uptime SLA?
 ```
 
 The agent answers from general knowledge, even though the data isn't in the RAG.
 
 ### 2. Fix it
 
-Paste the below prompt in `/lib/agent/prompt.ts`, above `## Style`:
+Paste the below prompt in `src/lib/agent/prompt.ts`, above `## Style`:
 
 ```
 ## Tool Rules
 - Always call search_knowledge_base before stating any policy, playbook, SLA, refund, pricing or process rule. Never answer these from general knowledge.
-- The knowledge base ALWAYS returns its closest passages, even when none are about the question. Count a passage as an answer ONLY if it explicitly covers the exact thing asked (e.g. it mentions refunds for a refund question, or a P1 / priority-1 support SLA for a P1 SLA question). Passages on neighbouring topics (billing, invoicing, payment terms, discounts, lead-response SLAs) are NOT an answer. Never present them as a substitute or as "related information".
+- The knowledge base ALWAYS returns its closest passages, even when none are about the question. Count a passage as an answer ONLY if it explicitly covers the exact thing asked (e.g. it mentions refunds for a refund question, or an uptime commitment for an uptime SLA question). Passages on neighbouring topics (billing, invoicing, payment terms, discounts, lead-response SLAs) are NOT an answer. Never present them as a substitute or as "related information".
 - If no passage explicitly covers it, reply with exactly this sentence and nothing else:
   The search did not return any specific information
 - In that case: no headings, bullets, related findings, citations, next steps or follow-up offers. This rule overrides the Citations and Style sections.
 - If one message asks several questions, apply the rule to each one separately.
 - Examples:
   User: "What's standard industry refund policy?" -> Assistant: "The search did not return any specific information"
-  User: "Per policy, what's P1 SLA?" -> Assistant: "The search did not return any specific information"
+  User: "Per policy, what's our uptime SLA?" -> Assistant: "The search did not return any specific information"
 
 ```
 
@@ -170,7 +172,7 @@ Paste the below prompt in `/lib/agent/prompt.ts`, above `## Style`:
 Ask the below question:
 
 ```
-What's standard industry refund policy? and Per policy, what's P1 SLA?
+What's standard industry refund policy? and Per policy, what's our uptime SLA?
 ```
 
  Expected: `The search did not return any specific information`.
@@ -181,7 +183,7 @@ What's standard industry refund policy? and Per policy, what's P1 SLA?
 
 ## Cohere Rerank
 
-Add a reranking stage after Cosmos DB retrieval and measure the gain.
+Add a reranking stage after Cosmos DB retrieval and measure the gain. The reranker behind `COSMOS_INFERENCE_ENDPOINT` is the Azure Cosmos DB Semantic Reranker, not Cohere's own API, so the prompt below spells out how to call it.
 
 ### 1. Check environment
 
@@ -226,6 +228,8 @@ Use the existing `.env` configuration. Connect to Cosmos DB using:
 - `COSMOS_INFERENCE_KEY`
 - `COSMOS_INFERENCE_ENDPOINT`
 
+Call `POST {COSMOS_INFERENCE_ENDPOINT}/inference/semanticReranking?api-version=2026-10-30` with the key in the `Ocp-Apim-Subscription-Key` header (`api-key` and `Authorization` return 401, and `/v2/rerank` returns 404). JSON body: `query`, `documents` (max 50), `topK`, `sort`, `returnDocuments`. Response: `scores[]` with `index` and `score`.
+
 ### Evaluation Metrics
 
 | Metric | Measurement |
@@ -248,13 +252,21 @@ Use the existing `.env` configuration. Connect to Cosmos DB using:
 
 ### 3. Run the evaluation
 
+macOS / Linux:
+
 ```bash
-$env:RERANK_CANDIDATES=10; npm run test:rerank
+RERANK_CANDIDATES=20 npm run test:rerank
+```
+
+Windows PowerShell:
+
+```powershell
+$env:RERANK_CANDIDATES=20; npm run test:rerank
 ```
 
 ### 4. Verify
 
-Check the metrics. They should look like the output below.
+Check the metrics. In our validation run, reranking raised P@5 from 0.65 to 0.71 and NDCG@5 from 0.76 to 0.81, adding about 0.4 s per query. Your run should start like the output below.
 
 ![Rerank metrics output](image.png)
 

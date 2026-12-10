@@ -21,7 +21,7 @@ Install Azure Functions Core Tools (`func`):
 npm install -g azure-functions-core-tools@4 --unsafe-perm true
 ```
 
-Install the skills/plugins used in Workshop 4. Do it now so later workshops need no setup.
+Install the skills/plugins used in Workshops 5 and 6. Do it now so later workshops need no setup.
 
 ### Prototype skill ([mattpocock/skills](https://github.com/mattpocock/skills/blob/main/skills/engineering/prototype/SKILL.md))
 
@@ -61,7 +61,7 @@ Then run setup once and pick your models:
 ## Steps
 
 1. [Configure credentials](#configure-credentials)
-2. [Upload KB files](#upload-kb-files-to-cosmos-db)
+2. [Upload KB files](#upload-kb-files-to-blob-storage)
 3. [Start the pipeline](#start-the-pipeline)
 4. [Next](#next)
 
@@ -86,18 +86,16 @@ In `workshop1/sales-intelligence-jobs`:
 5. Set `COSMOS_ENDPOINT`:
 
    ```
- 
    https://salesintelligence-agentic-ws-<YOURNUMBERASSIGNED>.documents.azure.com:443/
-   
    ```
 
-> **Check:** `AUDIENCE_NAME` is set and `COSMOS_ENDPOINT` is updated.
+> **Check:** `AUDIENCE_NAME` is set and `COSMOS_ENDPOINT` is updated. Note both, plus `COSMOS_KEY`: Workshop 2 must use exactly the same three values.
 
 ---
 
-## Upload KB Files to Cosmos DB
+## Upload KB Files to Blob Storage
 
-Uploads local `knowledge-base/` to blob container `knowledge-base-<AUDIENCE_NAME>` (created if missing):
+From the repo root, this uploads local `knowledge-base/` to blob container `knowledge-base-<AUDIENCE_NAME>` (created if missing):
 
 ```bash
 cd workshop1/sales-intelligence-jobs
@@ -114,6 +112,10 @@ Once the files are copied, run in the same terminal. This chunks the KB so Cosmo
 ```bash
 func start
 ```
+
+> `address already in use` on port 7071? Another `func` is running. Stop it, or use `func start --port 7072`.
+
+Wait for `"msg":"ingestion finished"` with `"ingested":124` and `"failed":0` (about 30 seconds), then stop it with Ctrl+C.
 
 ---
 

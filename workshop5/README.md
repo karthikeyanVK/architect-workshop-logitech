@@ -26,7 +26,7 @@ Paste into Claude Code:
 Identify the major areas (chat API, SQL guardrails, RAG search, UI chat flow, citation rendering). For each area write:
 - functional test cases (user-level behaviour, as a plain-language table)
 - unit test cases with vitest (existing setup)
-- Playwright test cases that run in a real browser against http://localhost:3000
+- Playwright test cases that run in a real browser against http://localhost:3000. Use the installed Chrome (channel: "chrome")
 
 Save screenshots to workshop2/sales-intelligence-app/verification/screenshots/.
 Add an npm script "verify" that runs unit tests and Playwright (use --reporter=line).
@@ -34,7 +34,9 @@ Add an npm script "verify" that runs unit tests and Playwright (use --reporter=l
 
 ### 2. Verify
 
-- The new skill appears under `.claude/skills/`.
+- The new skill appears under `.claude/skills/`. Restart Claude Code if it isn't listed.
+- If Playwright says a browser is missing, run `npx playwright install chromium`.
+- If installing Playwright fails with `ERESOLVE` and mentions `zod`, run `npm install zod@^3.25.76` first.
 - In `workshop2/sales-intelligence-app`:
 
 ```bash
@@ -52,6 +54,7 @@ All unit and browser tests pass.
 
 # Concept 2 - Reproduce, fix and verify a bug with poteto-mode
 
+### 1. See the bug
 
 1. Open `http://localhost:3000`.
 2. Click the suggested question "What is our discount approval policy?".
@@ -60,6 +63,8 @@ All unit and browser tests pass.
 **Expected:** every citation is a clickable indigo chip (`S1`, `S2`) that opens the source below the answer.
 
 **Actual:** a single citation like `[S1]` is a chip, but a combined one shows the literal text `[S1, S2]` and cannot be clicked.
+
+> The model doesn't always combine citations. If you only see single chips, carry on: the test in the next step seeds the combined form.
 
 ### 2. Hand it to the agent
 
