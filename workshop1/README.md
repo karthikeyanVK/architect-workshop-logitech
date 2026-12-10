@@ -1,6 +1,6 @@
 # Workshop 1 — RAG & Data Ingestion
 
-> Get your data ready for your RAG. Sets up the job pipeline that powers data ingestion, which every later workshop depends on.
+> Get your data ready for your RAG. Sets up the job pipeline that powers data ingestion, which every later workshop depends on. In this workshop, you first copy the static files (policies, rules, etc.) from local to Azure Blob Storage during initialization. The files are then chunked, embedded, and pushed to Azure Cosmos DB as vectors for vector search.
 
 ## Overview
 
