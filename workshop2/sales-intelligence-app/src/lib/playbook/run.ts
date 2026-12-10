@@ -171,7 +171,7 @@ function parseObject(raw: string): Record<string, unknown> | null {
   return null;
 }
 
-async function runOne(
+export async function runOne(
   agent: PlaybookAgent,
   input: Record<string, string>,
   upstream: Record<string, unknown>,

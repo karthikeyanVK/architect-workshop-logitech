@@ -38,6 +38,7 @@ export default function Sidebar({ conversations, activeId, busy, open, onClose, 
         </div>
         <nav aria-label="Pages" className="flex gap-1 px-3 pb-2 text-sm">
           <Link href="/" className="rounded-lg px-2 py-1 hover:bg-zinc-100 focus-visible:outline-2 focus-visible:outline-indigo-500 dark:hover:bg-zinc-800">Chat</Link>
+          <Link href="/decision" className="rounded-lg px-2 py-1 hover:bg-zinc-100 focus-visible:outline-2 focus-visible:outline-indigo-500 dark:hover:bg-zinc-800">Decisions</Link>
           <Link href="/evals" className="rounded-lg px-2 py-1 hover:bg-zinc-100 focus-visible:outline-2 focus-visible:outline-indigo-500 dark:hover:bg-zinc-800">Evaluation</Link>
           <Link href="/observability" className="rounded-lg px-2 py-1 hover:bg-zinc-100 focus-visible:outline-2 focus-visible:outline-indigo-500 dark:hover:bg-zinc-800">Observability</Link>
         </nav>
