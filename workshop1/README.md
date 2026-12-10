@@ -72,7 +72,7 @@ Then run setup once and pick your models:
 In `workshop1/sales-intelligence-jobs`:
 
 1. Rename `local.settings.example.json` → `local.settings.json`.
-2. Open the [workshop credentials doc](https://docs.google.com/document/d/1n8jc7n50C1VxDVNuezUE2nOtSilXtP-j7D-vPMpMs20/edit?usp=sharing) and copy the values for **your group**:
+2. Open the [workshop credentials doc](https://docs.google.com/document/d/1BhXjnNh3anZjxMOE_oWr5tojkQLm6X7w/edit?usp=sharing&ouid=115100016247713276633&rtpof=true&sd=true) and copy the values for **your group**:
    - `API_KEY`
    - `AZURE_STORAGE_CONNECTION_STRING`
    - `AzureWebJobsStorage`

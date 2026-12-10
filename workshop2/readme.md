@@ -29,7 +29,7 @@
 ## Configure Environment
 
 1. Rename `.env.example` to `.env`.
-2. Copy the values for these keys from the [shared doc](https://docs.google.com/document/d/1Z6GpFdtjK4mnuXADWi8en0MYPlHV5fG0mr_tdt8tNSc/edit?usp=sharing):
+2. Copy the values for these keys from the [shared doc](https://docs.google.com/document/d/1RIvGaK9cib93uB1Xj0LqmIQtQO2MUR3m/edit?usp=sharing&ouid=115100016247713276633&rtpof=true&sd=true):
 
    | Key |
    |-----|
