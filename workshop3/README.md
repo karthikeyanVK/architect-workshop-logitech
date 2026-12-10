@@ -65,7 +65,7 @@ Identify which deals are most likely to close this month,
 which deals need attention, and recommend the next actions.
 ```
 
-Stage indicators should show live progress, then the final recommendations. Output should look like:
+Stage indicators should show live progress, then the final recommendations. In case of error, please stop the web and start agein. Output should look like:
 
 ![Planning and reasoning output](image-1.png)
 
@@ -302,3 +302,7 @@ Run an enterprise sales assessment for Marlowe Credit Group (marlowecredit.com),
 The trace should show `company_research` and `sales_intelligence` running in parallel, then `opportunity_analysis`, `solution_mapping`, `sales_strategy`, followed by the final report as an assistant message. Then ask `Show the top 5 open deals` - it must use the normal agent, no playbook trace.
 
 ![alt text](image-7.png)
+
+## Next
+
+Go to [Workshop 4](../workshop4/README.md).
