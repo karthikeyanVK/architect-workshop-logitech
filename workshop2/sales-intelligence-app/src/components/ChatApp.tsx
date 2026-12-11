@@ -1,4 +1,5 @@
 "use client";
+import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
 import { useChat } from "@/lib/client/useChat";
 import Composer from "./Composer";
@@ -47,6 +48,7 @@ export default function ChatApp() {
             <svg viewBox="0 0 16 16" className="h-4 w-4" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round"><path d="M2 4h12M2 8h12M2 12h12" /></svg>
           </button>
           <h1 className="min-w-0 flex-1 truncate text-sm font-semibold">{active?.title ?? "New chat"}</h1>
+          <Link href="/decision" className="rounded-lg border border-zinc-300 px-2.5 py-1 text-xs font-medium hover:border-indigo-400 focus-visible:outline-2 focus-visible:outline-indigo-500 dark:border-zinc-700">Decision Workspace</Link>
           <HealthDot health={health} failed={failed} />
         </header>
         <HealthBanner health={health} failed={failed} />
