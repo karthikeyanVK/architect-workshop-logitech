@@ -18,6 +18,8 @@ Flow:
 
 > Run `/clear` in the Claude prompt.
 
+> **Commit first.** Worktree agents start from your last commit, not your working folder. If Workshops 2-6 are uncommitted, the agents build on the original starter code. From the repo root run `git add -A && git commit -m "workshops 2-6"` (`.env` is git-ignored).
+
 Then paste:
 
 ```text
