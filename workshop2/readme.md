@@ -300,7 +300,7 @@ Format key numbers in **bold** markdown. Never use HTML tags. Currency is not re
 Input: Total revenue is 150000.
 
 Output:
-Total revenue is **150,000**.
+Total revenue is **$150,000**.
 
 ## Example 2
 Input: Profit increased by 25%.
@@ -312,7 +312,7 @@ Profit increased by **25%**.
 Input: Revenue is 250000 and expenses are 75000.
 
 Output:
-Revenue is **250,000** and expenses are **75,000**.
+Revenue is **$250,000** and expenses are **$75,000**.
 
 ````
 
