@@ -340,4 +340,15 @@ Output should look like:
 
 ![Numbers rendered in green](image-3.png)
 
+## Decision Workspace
+
+Open **http://localhost:3000/decision** (or use the *Decision Workspace* button in the chat header) to turn a decision question into a weighted decision matrix, a recommendation with a confidence rating, and next steps.
+
+- Optionally list the options to compare (one per line); otherwise the agent proposes them.
+- The agent gathers evidence with the same read-only SQL and knowledge-base tools as the chat, then proposes criteria, weights and 1-5 scores. Every score cites its evidence as `[S#]`.
+- Totals, ranking, the winner and the confidence score are computed in code, not by the model. Confidence combines the lead over the runner-up (40%), the share of scores backed by cited evidence (40%) and the number of distinct sources (20%). With no evidence at all it is capped at 30 (Low).
+- API: `POST /api/decision` with `{ "question": string, "options"?: string[] }`. Errors: 400 bad input, 503 missing configuration or model service unavailable, 502 the agent could not produce a usable matrix, 500 anything else.
+
+Verify: ask `Should we offer Ivybridge Cloudworks a discount to prevent churn?` and check that the matrix has a highlighted winner, that the scores cite sources you can expand, and that the confidence factors explain the rating. Unit tests: `npm test`.
+
 Go to [Workshop 3](../workshop3/README.md).
