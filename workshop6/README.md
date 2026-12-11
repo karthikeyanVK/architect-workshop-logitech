@@ -38,6 +38,8 @@ The page shows three mode tabs at the top: **Data Analyst**, **Playbook Agent** 
 
 Click each tab, then click a suggested question. The question populates the chat and a simulated answer renders from hardcoded mock data.
 
+> The prototype is generated, so your layout and mock content will differ from the screenshots below. What matters: each tab changes the description and suggestions, and each suggestion plays a simulated answer.
+
 **Data Analyst** - tool trace, summary, chart (donut) and table.
 
 ![Data Analyst output](image.png)

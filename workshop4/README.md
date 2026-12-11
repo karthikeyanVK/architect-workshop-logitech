@@ -52,7 +52,7 @@ Try these questions:
 
 | # | Question | Expect |
 |---|----------|--------|
-| 1 | `We have 5 sales opportunities. Which deals are most likely to close this month and what are the next actions?` | Multiple tasks (SQL + KB) |
+| 1 | `We have 5 sales opportunities. Which deals are most likely to close this month and what are the next actions?` | An ordered list of 1 or more tasks, each naming its tool (usually `run_sql`, sometimes also `search_knowledge_base`) |
 
 
 Output:
