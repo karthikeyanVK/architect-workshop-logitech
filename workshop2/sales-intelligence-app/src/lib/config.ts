@@ -8,6 +8,11 @@ const num = (k: string, d: number): number => {
   if (!Number.isFinite(n) || n <= 0) throw new Error(`Env ${k} must be a positive number`);
   return n;
 };
+const bool = (k: string, d: boolean): boolean => {
+  const v = str(k);
+  if (!v) return d;
+  return /^(true|1|yes)$/i.test(v);
+};
 
 /** <base>-<audience>; idempotent if the value already carries the suffix (same rule as the ingestion job). */
 export const withAudience = (base: string, audience: string): string =>
@@ -28,6 +33,17 @@ export interface Config {
   sql: { connectionString: string; allowedTables: string[]; maxRows: number; timeoutMs: number };
   agent: { maxSteps: number; historyMessages: number };
   logLevel: string;
+  rerank: {
+    endpoint: string;    // COSMOS_INFERENCE_ENDPOINT
+    key: string;         // COSMOS_INFERENCE_KEY
+    model: string;       // RERANK_MODEL, default "aisearch-reranker"
+    apiVersion: string;  // RERANK_API_VERSION, default "2026-10-30"
+    path: string;        // RERANK_PATH, default "/inference/semanticReranking"
+    enabled: boolean;    // RERANK_ENABLED, default true
+    candidates: number;  // RERANK_CANDIDATES pool size, default 30 (clamped 20–50)
+    topN: number;        // RERANK_TOP_N final results, default 5
+    timeoutMs: number;   // RERANK_TIMEOUT_MS, default 10000
+  };
 }
 
 let cached: Config | undefined;
@@ -62,6 +78,17 @@ export function loadConfig(): Config {
     },
     agent: { maxSteps: num("AGENT_MAX_STEPS", 6), historyMessages: num("AGENT_HISTORY_MESSAGES", 20) },
     logLevel: str("LOG_LEVEL", "info"),
+    rerank: {
+      endpoint: str("COSMOS_INFERENCE_ENDPOINT"),
+      key: str("COSMOS_INFERENCE_KEY"),
+      model: str("RERANK_MODEL", "aisearch-reranker"),
+      apiVersion: str("RERANK_API_VERSION", "2026-10-30"),
+      path: str("RERANK_PATH", "/inference/semanticReranking"),
+      enabled: bool("RERANK_ENABLED", true),
+      candidates: Math.min(50, Math.max(20, num("RERANK_CANDIDATES", 30))),
+      topN: num("RERANK_TOP_N", 5),
+      timeoutMs: num("RERANK_TIMEOUT_MS", 10000),
+    },
   };
   return cached;
 }
@@ -87,5 +114,7 @@ export function missingConfig(cfg: Config = loadConfig()): string[] {
 export function configWarnings(): string[] {
   const w: string[] = [];
   if (!str("SQL_DB_SALESINTELLIGENCE_READONLY")) w.push("SQL_DB_SALESINTELLIGENCE_READONLY not set; using main SQL login (app-level read-only guard only)");
+  if (bool("RERANK_ENABLED", true) && (!str("COSMOS_INFERENCE_ENDPOINT") || !str("COSMOS_INFERENCE_KEY")))
+    w.push("RERANK_ENABLED is true but COSMOS_INFERENCE_ENDPOINT or COSMOS_INFERENCE_KEY is missing; reranking will be skipped");
   return w;
 }

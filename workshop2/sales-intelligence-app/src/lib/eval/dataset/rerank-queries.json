@@ -1,0 +1,1970 @@
+[
+  {
+    "id": "q001",
+    "query": "Meeting Notes - Pinecrest Labs Pte Ltd Proposal Review meeting proposal revised",
+    "category": "Customer Intelligence",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-CI-0001"
+    ],
+    "source": "kb"
+  },
+  {
+    "id": "q002",
+    "query": "Meeting Notes - Valemont Transport LLC Proposal Review buyer meeting proposal",
+    "category": "Customer Intelligence",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-CI-0003"
+    ],
+    "source": "kb"
+  },
+  {
+    "id": "q003",
+    "query": "Lead Intake Note - Lowell Grid LLC lead europe grid",
+    "category": "Customer Intelligence",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-CI-0005"
+    ],
+    "source": "kb"
+  },
+  {
+    "id": "q004",
+    "query": "Churn Warning Conversation - Emberly Campus Technologies Pvt Ltd campus churn conversation",
+    "category": "Customer Intelligence",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-CI-0007"
+    ],
+    "source": "kb"
+  },
+  {
+    "id": "q005",
+    "query": "Renewal Discussion Notes - Altura Partners Pty Ltd renewal 2026 0012",
+    "category": "Customer Intelligence",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-CI-0009"
+    ],
+    "source": "kb"
+  },
+  {
+    "id": "q006",
+    "query": "Renewal Discussion Notes - Marlowe Commerce LLC renewal 2026 0027",
+    "category": "Customer Intelligence",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-CI-0011"
+    ],
+    "source": "kb"
+  },
+  {
+    "id": "q007",
+    "query": "Deal Desk Notes - Dunmore Wireless Group deal desk recorded",
+    "category": "Customer Intelligence",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-CI-0013"
+    ],
+    "source": "kb"
+  },
+  {
+    "id": "q008",
+    "query": "Deal Desk Notes - Birchwood Power BV deal desk 0621",
+    "category": "Customer Intelligence",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-CI-0015"
+    ],
+    "source": "kb"
+  },
+  {
+    "id": "q009",
+    "query": "Negotiation Notes - Vantage Wellness BV negotiation days discount",
+    "category": "Customer Intelligence",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-CI-0017"
+    ],
+    "source": "kb"
+  },
+  {
+    "id": "q010",
+    "query": "Call Transcript - Loss Debrief Wexford Care Partners Inc. vantara buyer carter",
+    "category": "Customer Intelligence",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-CI-0019"
+    ],
+    "source": "kb"
+  },
+  {
+    "id": "q011",
+    "query": "Adoption Review - Radnor Health Corp. adoption health sales",
+    "category": "Customer Intelligence",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-CI-0021"
+    ],
+    "source": "kb"
+  },
+  {
+    "id": "q012",
+    "query": "Finance Follow-up After Renewal - Granite Institute Pte Ltd renewal invoice finance",
+    "category": "Customer Intelligence",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-CI-0023"
+    ],
+    "source": "kb"
+  },
+  {
+    "id": "q013",
+    "query": "Finance Follow-up After Renewal - Vantage Commerce KK renewal finance customer",
+    "category": "Customer Intelligence",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-CI-0025"
+    ],
+    "source": "kb"
+  },
+  {
+    "id": "q014",
+    "query": "Upsell Opportunity - Zinnia Digital Ltd operations opportunity revenue",
+    "category": "Customer Intelligence",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-CI-0027"
+    ],
+    "source": "kb"
+  },
+  {
+    "id": "q015",
+    "query": "Objection Log - EU/APAC Data Residency apac hosting region",
+    "category": "Customer Intelligence",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-CI-0029"
+    ],
+    "source": "kb"
+  },
+  {
+    "id": "q016",
+    "query": "Call Transcript - Gladstone Health BV Security Review buyer confirm region",
+    "category": "Customer Intelligence",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-CI-0031"
+    ],
+    "source": "kb"
+  },
+  {
+    "id": "q017",
+    "query": "Customer Feedback - Birchwood Campus Technologies Pvt Ltd (CRM Sync Request) customer sync 0015",
+    "category": "Customer Intelligence",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-CI-0033"
+    ],
+    "source": "kb"
+  },
+  {
+    "id": "q018",
+    "query": "Customer Complaint - Yarrow Marketplace Ltd Reporting Performance customer renewal 0218",
+    "category": "Customer Intelligence",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-CI-0035"
+    ],
+    "source": "kb"
+  },
+  {
+    "id": "q019",
+    "query": "Lead Review - High Score, Low Engagement lead score 0067",
+    "category": "Customer Intelligence",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-CI-0037"
+    ],
+    "source": "kb"
+  },
+  {
+    "id": "q020",
+    "query": "Usage Growth Review - Eskdale Works Ltd contract 0040 active",
+    "category": "Customer Intelligence",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-CI-0039"
+    ],
+    "source": "kb"
+  },
+  {
+    "id": "q021",
+    "query": "Quarterly Business Review Notes - Emberly Manufacturing Pvt Ltd review 0103 2027",
+    "category": "Customer Intelligence",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-CI-0041"
+    ],
+    "source": "kb"
+  },
+  {
+    "id": "q022",
+    "query": "Renewal Planning Notes - Fairmont Fabrication Ltd renewal 0134 2027",
+    "category": "Customer Intelligence",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-CI-0043"
+    ],
+    "source": "kb"
+  },
+  {
+    "id": "q023",
+    "query": "Quarterly Business Review Notes - Emberly Software Group review 0151 2027",
+    "category": "Customer Intelligence",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-CI-0045"
+    ],
+    "source": "kb"
+  },
+  {
+    "id": "q024",
+    "query": "Renewal Planning Notes - Pinecrest Medical Group Technologies Pvt Ltd renewal 0121 2027",
+    "category": "Customer Intelligence",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-CI-0047"
+    ],
+    "source": "kb"
+  },
+  {
+    "id": "q025",
+    "query": "Quarterly Business Review Notes - Eskdale Digital BV customer review sales",
+    "category": "Customer Intelligence",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-CI-0049"
+    ],
+    "source": "kb"
+  },
+  {
+    "id": "q026",
+    "query": "Churn Post-mortem - Pinecrest Education Corp. 0019 2026 account",
+    "category": "Customer Intelligence",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-CI-0051"
+    ],
+    "source": "kb"
+  },
+  {
+    "id": "q027",
+    "query": "Churn Post-mortem - Beacon Health Ltd health 0034 2026",
+    "category": "Customer Intelligence",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-CI-0053"
+    ],
+    "source": "kb"
+  },
+  {
+    "id": "q028",
+    "query": "Customer Success and Churn Prevention Handbook 2. Principles adoption contact renewal",
+    "category": "Customer Intelligence",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-CI-0054"
+    ],
+    "source": "kb"
+  },
+  {
+    "id": "q029",
+    "query": "Customer Success and Churn Prevention Handbook 3.3 Reading the score honestly score account always",
+    "category": "Customer Intelligence",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-CI-0054"
+    ],
+    "source": "kb"
+  },
+  {
+    "id": "q030",
+    "query": "Customer Success and Churn Prevention Handbook 4.3 Typical adoption failures and responses adoption import replacement",
+    "category": "Customer Intelligence",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-CI-0054"
+    ],
+    "source": "kb"
+  },
+  {
+    "id": "q031",
+    "query": "Customer Success and Churn Prevention Handbook 5.3 Renewal pricing renewal uplift billing",
+    "category": "Customer Intelligence",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-CI-0054"
+    ],
+    "source": "kb"
+  },
+  {
+    "id": "q032",
+    "query": "Customer Success and Churn Prevention Handbook 6.3 Support tickets rising date customer escalations",
+    "category": "Customer Intelligence",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-CI-0054"
+    ],
+    "source": "kb"
+  },
+  {
+    "id": "q033",
+    "query": "Industry Trends 2026 - Revenue Intelligence buyers 2026 answers",
+    "category": "Market Intelligence",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-MI-0001"
+    ],
+    "source": "kb"
+  },
+  {
+    "id": "q034",
+    "query": "Competitor Profile - Vantara Revenue Cloud 2026 europe market",
+    "category": "Market Intelligence",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-MI-0002"
+    ],
+    "source": "kb"
+  },
+  {
+    "id": "q035",
+    "query": "Competitor Profile - PipelineIQ analytics buyers competitor",
+    "category": "Market Intelligence",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-MI-0003"
+    ],
+    "source": "kb"
+  },
+  {
+    "id": "q036",
+    "query": "Competitor Profile - ClearPath CRM america clearpath companies",
+    "category": "Market Intelligence",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-MI-0004"
+    ],
+    "source": "kb"
+  },
+  {
+    "id": "q037",
+    "query": "Competitor Profile - Strata Sales Suite local apac appears",
+    "category": "Market Intelligence",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-MI-0005"
+    ],
+    "source": "kb"
+  },
+  {
+    "id": "q038",
+    "query": "Competitor Profile - Orbit Revenue answers appears audited",
+    "category": "Market Intelligence",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-MI-0006"
+    ],
+    "source": "kb"
+  },
+  {
+    "id": "q039",
+    "query": "Competitor Pricing Comparison discount vantara deals",
+    "category": "Market Intelligence",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-MI-0007"
+    ],
+    "source": "kb"
+  },
+  {
+    "id": "q040",
+    "query": "Regional Market Opportunity - North America market technology accounts",
+    "category": "Market Intelligence",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-MI-0008"
+    ],
+    "source": "kb"
+  },
+  {
+    "id": "q041",
+    "query": "Regional Market Opportunity - Europe buyers enterprise market",
+    "category": "Market Intelligence",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-MI-0009"
+    ],
+    "source": "kb"
+  },
+  {
+    "id": "q042",
+    "query": "Regional Market Opportunity - India india market bfsi",
+    "category": "Market Intelligence",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-MI-0010"
+    ],
+    "source": "kb"
+  },
+  {
+    "id": "q043",
+    "query": "Regional Market Opportunity - Asia-Pacific deals residency 2027",
+    "category": "Market Intelligence",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-MI-0011"
+    ],
+    "source": "kb"
+  },
+  {
+    "id": "q044",
+    "query": "Competitive Positioning Statement revenue every accuracy",
+    "category": "Market Intelligence",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-MI-0012"
+    ],
+    "source": "kb"
+  },
+  {
+    "id": "q045",
+    "query": "Buyer Research Summary - Why Customers Choose and Leave customers adoption choose",
+    "category": "Market Intelligence",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-MI-0013"
+    ],
+    "source": "kb"
+  },
+  {
+    "id": "q046",
+    "query": "Win/Loss Analysis 2025-2026 - Competitor Patterns revenue 2026 cloud",
+    "category": "Market Intelligence",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-MI-0014"
+    ],
+    "source": "kb"
+  },
+  {
+    "id": "q047",
+    "query": "Campaign Post-mortem - Global Revenue Intelligence Webinar Series 2026 2026 lead converted",
+    "category": "Market Intelligence",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-MI-0015"
+    ],
+    "source": "kb"
+  },
+  {
+    "id": "q048",
+    "query": "Competitive Intelligence Report 2026 market revenue 2026",
+    "category": "Market Intelligence",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-MI-0016"
+    ],
+    "source": "kb"
+  },
+  {
+    "id": "q049",
+    "query": "Competitive Intelligence Report 2026 2. Market trends answer buyers data",
+    "category": "Market Intelligence",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-MI-0016"
+    ],
+    "source": "kb"
+  },
+  {
+    "id": "q050",
+    "query": "Competitive Intelligence Report 2026 2.3 Data sovereignty region 2026 apac",
+    "category": "Market Intelligence",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-MI-0016"
+    ],
+    "source": "kb"
+  },
+  {
+    "id": "q051",
+    "query": "Competitive Intelligence Report 2026 3. Competitor profiles implementation 2026 deals",
+    "category": "Market Intelligence",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-MI-0016"
+    ],
+    "source": "kb"
+  },
+  {
+    "id": "q052",
+    "query": "Competitive Intelligence Report 2026 3.2 PipelineIQ pipeline price renewal",
+    "category": "Market Intelligence",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-MI-0016"
+    ],
+    "source": "kb"
+  },
+  {
+    "id": "q053",
+    "query": "Competitive Intelligence Report 2026 3.3 ClearPath CRM america below buyers",
+    "category": "Market Intelligence",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-MI-0016"
+    ],
+    "source": "kb"
+  },
+  {
+    "id": "q054",
+    "query": "Competitive Intelligence Report 2026 3.4 Strata Sales Suite apac local data",
+    "category": "Market Intelligence",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-MI-0016"
+    ],
+    "source": "kb"
+  },
+  {
+    "id": "q055",
+    "query": "Competitive Intelligence Report 2026 3.5 Orbit Revenue positioning support answers",
+    "category": "Market Intelligence",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-MI-0016"
+    ],
+    "source": "kb"
+  },
+  {
+    "id": "q056",
+    "query": "Competitive Intelligence Report 2026 4. Pricing comparison discount percent needs",
+    "category": "Market Intelligence",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-MI-0016"
+    ],
+    "source": "kb"
+  },
+  {
+    "id": "q057",
+    "query": "Competitive Intelligence Report 2026 5. Capability comparison capability data region",
+    "category": "Market Intelligence",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-MI-0016"
+    ],
+    "source": "kb"
+  },
+  {
+    "id": "q058",
+    "query": "Competitive Intelligence Report 2026 6. Regional opportunity demand main market",
+    "category": "Market Intelligence",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-MI-0016"
+    ],
+    "source": "kb"
+  },
+  {
+    "id": "q059",
+    "query": "Competitive Intelligence Report 2026 6.3 India deals local residency",
+    "category": "Market Intelligence",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-MI-0016"
+    ],
+    "source": "kb"
+  },
+  {
+    "id": "q060",
+    "query": "Competitive Intelligence Report 2026 7. Win and loss patterns percent customers adoption",
+    "category": "Market Intelligence",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-MI-0016"
+    ],
+    "source": "kb"
+  },
+  {
+    "id": "q061",
+    "query": "Competitive Intelligence Report 2026 7.3 Competitor loss pattern competitor effect losses",
+    "category": "Market Intelligence",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-MI-0016"
+    ],
+    "source": "kb"
+  },
+  {
+    "id": "q062",
+    "query": "Competitive Intelligence Report 2026 7.4 What to do about it discovery hosting loss",
+    "category": "Market Intelligence",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-MI-0016"
+    ],
+    "source": "kb"
+  },
+  {
+    "id": "q063",
+    "query": "Competitive Intelligence Report 2026 8. Positioning statement revenue every accuracy",
+    "category": "Market Intelligence",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-MI-0016"
+    ],
+    "source": "kb"
+  },
+  {
+    "id": "q064",
+    "query": "Competitive Intelligence Report 2026 9. Campaign learnings follow campaign registration",
+    "category": "Market Intelligence",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-MI-0016"
+    ],
+    "source": "kb"
+  },
+  {
+    "id": "q065",
+    "query": "Pricing and Packaging Guide data users 100k",
+    "category": "Product Knowledge",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-PK-0001"
+    ],
+    "source": "kb"
+  },
+  {
+    "id": "q066",
+    "query": "Integration Guide connect data microsoft",
+    "category": "Product Knowledge",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-PK-0003"
+    ],
+    "source": "kb"
+  },
+  {
+    "id": "q067",
+    "query": "Competitive Product Comparison Guide data region 2026",
+    "category": "Product Knowledge",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-PK-0005"
+    ],
+    "source": "kb"
+  },
+  {
+    "id": "q068",
+    "query": "Feature Documentation - Security and Compliance compliance enterprise pack",
+    "category": "Product Knowledge",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-PK-0007"
+    ],
+    "source": "kb"
+  },
+  {
+    "id": "q069",
+    "query": "Nexora Sales Cloud - Product Description cloud core nexora",
+    "category": "Product Knowledge",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-PK-0009"
+    ],
+    "source": "kb"
+  },
+  {
+    "id": "q070",
+    "query": "Nexora Forecast Pro - Product Description forecast nexora product",
+    "category": "Product Knowledge",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-PK-0011"
+    ],
+    "source": "kb"
+  },
+  {
+    "id": "q071",
+    "query": "Nexora CPQ Studio - Product Description quote nexora product",
+    "category": "Product Knowledge",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-PK-0013"
+    ],
+    "source": "kb"
+  },
+  {
+    "id": "q072",
+    "query": "Nexora Customer Health Monitor - Product Description customer health product",
+    "category": "Product Knowledge",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-PK-0015"
+    ],
+    "source": "kb"
+  },
+  {
+    "id": "q073",
+    "query": "Nexora Conversation Intelligence - Product Description conversation detection intelligence",
+    "category": "Product Knowledge",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-PK-0017"
+    ],
+    "source": "kb"
+  },
+  {
+    "id": "q074",
+    "query": "Nexora Security & Compliance Pack - Product Description security compliance nexora",
+    "category": "Product Knowledge",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-PK-0019"
+    ],
+    "source": "kb"
+  },
+  {
+    "id": "q075",
+    "query": "Nexora Mobile Field Sales - Product Description mobile field nexora",
+    "category": "Product Knowledge",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-PK-0021"
+    ],
+    "source": "kb"
+  },
+  {
+    "id": "q076",
+    "query": "Nexora AI Revenue Copilot - Product Description revenue usage based",
+    "category": "Product Knowledge",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-PK-0023"
+    ],
+    "source": "kb"
+  },
+  {
+    "id": "q077",
+    "query": "Nexora Platform Complete Product Handbook 2. Platform overview answer back companies",
+    "category": "Product Knowledge",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-PK-0024"
+    ],
+    "source": "kb"
+  },
+  {
+    "id": "q078",
+    "query": "Nexora Platform Complete Product Handbook 2.2 Module families sales analytics automation",
+    "category": "Product Knowledge",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-PK-0024"
+    ],
+    "source": "kb"
+  },
+  {
+    "id": "q079",
+    "query": "Nexora Platform Complete Product Handbook 4. The fifteen modules sales buyers cloud",
+    "category": "Product Knowledge",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-PK-0024"
+    ],
+    "source": "kb"
+  },
+  {
+    "id": "q080",
+    "query": "Nexora Platform Complete Product Handbook Nexora Forecast Pro forecast snapshots weekly",
+    "category": "Product Knowledge",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-PK-0024"
+    ],
+    "source": "kb"
+  },
+  {
+    "id": "q081",
+    "query": "Nexora Platform Complete Product Handbook Nexora CPQ Studio quote currency buyers",
+    "category": "Product Knowledge",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-PK-0024"
+    ],
+    "source": "kb"
+  },
+  {
+    "id": "q082",
+    "query": "Nexora Platform Complete Product Handbook Nexora Customer Health Monitor customer account health",
+    "category": "Product Knowledge",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-PK-0024"
+    ],
+    "source": "kb"
+  },
+  {
+    "id": "q083",
+    "query": "Nexora Platform Complete Product Handbook Nexora Conversation Intelligence buyers calls competitor",
+    "category": "Product Knowledge",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-PK-0024"
+    ],
+    "source": "kb"
+  },
+  {
+    "id": "q084",
+    "query": "Nexora Platform Complete Product Handbook Nexora Security & Compliance Pack security pack allow",
+    "category": "Product Knowledge",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-PK-0024"
+    ],
+    "source": "kb"
+  },
+  {
+    "id": "q085",
+    "query": "Nexora Platform Complete Product Handbook Nexora Mobile Field Sales offline read account",
+    "category": "Product Knowledge",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-PK-0024"
+    ],
+    "source": "kb"
+  },
+  {
+    "id": "q086",
+    "query": "Nexora Platform Complete Product Handbook Nexora AI Revenue Copilot usage data records",
+    "category": "Product Knowledge",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-PK-0024"
+    ],
+    "source": "kb"
+  },
+  {
+    "id": "q087",
+    "query": "Nexora Platform Complete Product Handbook 5.1 Typical bundles cloud sales aimed",
+    "category": "Product Knowledge",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-PK-0024"
+    ],
+    "source": "kb"
+  },
+  {
+    "id": "q088",
+    "query": "Nexora Platform Complete Product Handbook 6.2 What makes onboarding succeed account administrators adoption",
+    "category": "Product Knowledge",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-PK-0024"
+    ],
+    "source": "kb"
+  },
+  {
+    "id": "q089",
+    "query": "Nexora Platform Complete Product Handbook 7. Support tiers support customer business",
+    "category": "Product Knowledge",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-PK-0024"
+    ],
+    "source": "kb"
+  },
+  {
+    "id": "q090",
+    "query": "Nexora Platform Complete Product Handbook 9. Frequently asked questions data connect enterprise",
+    "category": "Product Knowledge",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-PK-0024"
+    ],
+    "source": "kb"
+  },
+  {
+    "id": "q091",
+    "query": "Security, Compliance and Data Residency Whitepaper data answer most",
+    "category": "Product Knowledge",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-PK-0025"
+    ],
+    "source": "kb"
+  },
+  {
+    "id": "q092",
+    "query": "Security, Compliance and Data Residency Whitepaper 3. Identity and access security access admin",
+    "category": "Product Knowledge",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-PK-0025"
+    ],
+    "source": "kb"
+  },
+  {
+    "id": "q093",
+    "query": "Security, Compliance and Data Residency Whitepaper 3.4 Roles administrators roles administrator",
+    "category": "Product Knowledge",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-PK-0025"
+    ],
+    "source": "kb"
+  },
+  {
+    "id": "q094",
+    "query": "Security, Compliance and Data Residency Whitepaper 4.3 Backups audit logs backups",
+    "category": "Product Knowledge",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-PK-0025"
+    ],
+    "source": "kb"
+  },
+  {
+    "id": "q095",
+    "query": "Security, Compliance and Data Residency Whitepaper 7. Data residency available region 2026",
+    "category": "Product Knowledge",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-PK-0025"
+    ],
+    "source": "kb"
+  },
+  {
+    "id": "q096",
+    "query": "Security, Compliance and Data Residency Whitepaper 7.4 Competitive context hosting nexora answer",
+    "category": "Product Knowledge",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-PK-0025"
+    ],
+    "source": "kb"
+  },
+  {
+    "id": "q097",
+    "query": "Sales Commission Policy FY2026 commission first attainment",
+    "category": "Sales Operations",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-SO-0001"
+    ],
+    "source": "kb"
+  },
+  {
+    "id": "q098",
+    "query": "Revenue Recognition Guidelines revenue annual billing",
+    "category": "Sales Operations",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-SO-0002"
+    ],
+    "source": "kb"
+  },
+  {
+    "id": "q099",
+    "query": "Sales Target Policy target bookings expansion",
+    "category": "Sales Operations",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-SO-0003"
+    ],
+    "source": "kb"
+  },
+  {
+    "id": "q100",
+    "query": "Lead Assignment Rules leads within business",
+    "category": "Sales Operations",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-SO-0004"
+    ],
+    "source": "kb"
+  },
+  {
+    "id": "q101",
+    "query": "Opportunity Stage Definitions proposal closed confirmed",
+    "category": "Sales Operations",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-SO-0005"
+    ],
+    "source": "kb"
+  },
+  {
+    "id": "q102",
+    "query": "Forecasting Methodology commit forecast date",
+    "category": "Sales Operations",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-SO-0006"
+    ],
+    "source": "kb"
+  },
+  {
+    "id": "q103",
+    "query": "Sales Escalation Procedures above customer days",
+    "category": "Sales Operations",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-SO-0007"
+    ],
+    "source": "kb"
+  },
+  {
+    "id": "q104",
+    "query": "Discount Approval Workflow discount approval above",
+    "category": "Sales Operations",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-SO-0008"
+    ],
+    "source": "kb"
+  },
+  {
+    "id": "q105",
+    "query": "Pipeline Hygiene Standards days activity capacity",
+    "category": "Sales Operations",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-SO-0009"
+    ],
+    "source": "kb"
+  },
+  {
+    "id": "q106",
+    "query": "Churn Risk and Health Score Guide risk score health",
+    "category": "Sales Operations",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-SO-0010"
+    ],
+    "source": "kb"
+  },
+  {
+    "id": "q107",
+    "query": "Monthly Revenue Review - October 2026 october cust september",
+    "category": "Sales Operations",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-SO-0011"
+    ],
+    "source": "kb"
+  },
+  {
+    "id": "q108",
+    "query": "Rep Performance Review - Q3 2026 (Sophie Olsen) target calls discovery",
+    "category": "Sales Operations",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-SO-0012"
+    ],
+    "source": "kb"
+  },
+  {
+    "id": "q109",
+    "query": "Pipeline Capacity Review - Marcus Carter capacity carter enterprise",
+    "category": "Sales Operations",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-SO-0013"
+    ],
+    "source": "kb"
+  },
+  {
+    "id": "q110",
+    "query": "Q3 2026 Forecast vs Actual Review closed 2026 actual",
+    "category": "Sales Operations",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-SO-0014"
+    ],
+    "source": "kb"
+  },
+  {
+    "id": "q111",
+    "query": "Sales Operations Policy Manual policy sales manual",
+    "category": "Sales Operations",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-SO-0015"
+    ],
+    "source": "kb"
+  },
+  {
+    "id": "q112",
+    "query": "Sales Operations Policy Manual 2. Targets and attainment targets attainment bookings",
+    "category": "Sales Operations",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-SO-0015"
+    ],
+    "source": "kb"
+  },
+  {
+    "id": "q113",
+    "query": "Sales Operations Policy Manual 2.3 Changes change performance territory",
+    "category": "Sales Operations",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-SO-0015"
+    ],
+    "source": "kb"
+  },
+  {
+    "id": "q114",
+    "query": "Sales Operations Policy Manual 3. Commission percent commission first",
+    "category": "Sales Operations",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-SO-0015"
+    ],
+    "source": "kb"
+  },
+  {
+    "id": "q115",
+    "query": "Sales Operations Policy Manual 4. Lead assignment assignment lead leads",
+    "category": "Sales Operations",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-SO-0015"
+    ],
+    "source": "kb"
+  },
+  {
+    "id": "q116",
+    "query": "Sales Operations Policy Manual 4.2 Service levels leave within business",
+    "category": "Sales Operations",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-SO-0015"
+    ],
+    "source": "kb"
+  },
+  {
+    "id": "q117",
+    "query": "Sales Operations Policy Manual 5. Stage definitions proposal closed confirmed",
+    "category": "Sales Operations",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-SO-0015"
+    ],
+    "source": "kb"
+  },
+  {
+    "id": "q118",
+    "query": "Sales Operations Policy Manual 6. Forecasting methodology commit above activity",
+    "category": "Sales Operations",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-SO-0015"
+    ],
+    "source": "kb"
+  },
+  {
+    "id": "q119",
+    "query": "Sales Operations Policy Manual 6.4 Known biases and haircuts deals close closed",
+    "category": "Sales Operations",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-SO-0015"
+    ],
+    "source": "kb"
+  },
+  {
+    "id": "q120",
+    "query": "Sales Operations Policy Manual 7. Discount approval above approval approvals",
+    "category": "Sales Operations",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-SO-0015"
+    ],
+    "source": "kb"
+  },
+  {
+    "id": "q121",
+    "query": "Sales Operations Policy Manual 7.3 Deal desk above deal discount",
+    "category": "Sales Operations",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-SO-0015"
+    ],
+    "source": "kb"
+  },
+  {
+    "id": "q122",
+    "query": "Sales Operations Policy Manual 9. Pipeline hygiene days activity capacity",
+    "category": "Sales Operations",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-SO-0015"
+    ],
+    "source": "kb"
+  },
+  {
+    "id": "q123",
+    "query": "Sales Operations Policy Manual 10. Revenue recognition and billing revenue billing monthly",
+    "category": "Sales Operations",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-SO-0015"
+    ],
+    "source": "kb"
+  },
+  {
+    "id": "q124",
+    "query": "Sales Operations Policy Manual 10.3 Discounts on invoices percent discounts invoice",
+    "category": "Sales Operations",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-SO-0015"
+    ],
+    "source": "kb"
+  },
+  {
+    "id": "q125",
+    "query": "Sales Operations Policy Manual 10.6 Overdue renewal invoices billing churn contact",
+    "category": "Sales Operations",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-SO-0015"
+    ],
+    "source": "kb"
+  },
+  {
+    "id": "q126",
+    "query": "Sales Operations Policy Manual 11.3 Drivers score days escalation",
+    "category": "Sales Operations",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-SO-0015"
+    ],
+    "source": "kb"
+  },
+  {
+    "id": "q127",
+    "query": "Sales Operations Policy Manual 11.5 Interpreting the score review deals finance",
+    "category": "Sales Operations",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-SO-0015"
+    ],
+    "source": "kb"
+  },
+  {
+    "id": "q128",
+    "query": "Sales Operations Policy Manual 13. Reporting definitions closed billings bookings",
+    "category": "Sales Operations",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-SO-0015"
+    ],
+    "source": "kb"
+  },
+  {
+    "id": "q129",
+    "query": "Lead Qualification Guidelines lead score qualification",
+    "category": "Sales Playbooks",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-SP-0001"
+    ],
+    "source": "kb"
+  },
+  {
+    "id": "q130",
+    "query": "Sales Discovery Framework call calls data",
+    "category": "Sales Playbooks",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-SP-0002"
+    ],
+    "source": "kb"
+  },
+  {
+    "id": "q131",
+    "query": "Deal Closure Strategies buyer customer deal",
+    "category": "Sales Playbooks",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-SP-0003"
+    ],
+    "source": "kb"
+  },
+  {
+    "id": "q132",
+    "query": "Negotiation Guidelines for Enterprise Deals enterprise negotiation days",
+    "category": "Sales Playbooks",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-SP-0004"
+    ],
+    "source": "kb"
+  },
+  {
+    "id": "q133",
+    "query": "Discount Approval Policy discount sales approval",
+    "category": "Sales Playbooks",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-SP-0005"
+    ],
+    "source": "kb"
+  },
+  {
+    "id": "q134",
+    "query": "Competitor Objection Handling counter vantara competitor",
+    "category": "Sales Playbooks",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-SP-0006"
+    ],
+    "source": "kb"
+  },
+  {
+    "id": "q135",
+    "query": "Enterprise Sales Strategy enterprise deals 200k",
+    "category": "Sales Playbooks",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-SP-0007"
+    ],
+    "source": "kb"
+  },
+  {
+    "id": "q136",
+    "query": "Opportunity Prioritisation Framework close date days",
+    "category": "Sales Playbooks",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-SP-0008"
+    ],
+    "source": "kb"
+  },
+  {
+    "id": "q137",
+    "query": "Pricing Objection Handling pricing lock objection",
+    "category": "Sales Playbooks",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-SP-0009"
+    ],
+    "source": "kb"
+  },
+  {
+    "id": "q138",
+    "query": "Renewal and Expansion Playbook renewal expansion plan",
+    "category": "Sales Playbooks",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-SP-0010"
+    ],
+    "source": "kb"
+  },
+  {
+    "id": "q139",
+    "query": "Champion and Economic Buyer Engagement buyer champion economic",
+    "category": "Sales Playbooks",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-SP-0011"
+    ],
+    "source": "kb"
+  },
+  {
+    "id": "q140",
+    "query": "Re-engaging Stalled Opportunities stalled days decision",
+    "category": "Sales Playbooks",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-SP-0012"
+    ],
+    "source": "kb"
+  },
+  {
+    "id": "q141",
+    "query": "Upsell and Cross-sell Guide already customers forecast",
+    "category": "Sales Playbooks",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-SP-0013"
+    ],
+    "source": "kb"
+  },
+  {
+    "id": "q142",
+    "query": "Enterprise Sales Master Playbook sales first guidelines",
+    "category": "Sales Playbooks",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-SP-0014"
+    ],
+    "source": "kb"
+  },
+  {
+    "id": "q143",
+    "query": "Enterprise Sales Master Playbook 2. The sales motion at a glance days proposal budget",
+    "category": "Sales Playbooks",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-SP-0014"
+    ],
+    "source": "kb"
+  },
+  {
+    "id": "q144",
+    "query": "Enterprise Sales Master Playbook 3. Stage 1: Prospecting and lead qualification lead conversation decision",
+    "category": "Sales Playbooks",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-SP-0014"
+    ],
+    "source": "kb"
+  },
+  {
+    "id": "q145",
+    "query": "Enterprise Sales Master Playbook 3.3 Speed rules touch days first",
+    "category": "Sales Playbooks",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-SP-0014"
+    ],
+    "source": "kb"
+  },
+  {
+    "id": "q146",
+    "query": "Enterprise Sales Master Playbook 3.5 Common failures headquarters lead because",
+    "category": "Sales Playbooks",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-SP-0014"
+    ],
+    "source": "kb"
+  },
+  {
+    "id": "q147",
+    "query": "Enterprise Sales Master Playbook 4.1 The three-call structure call accuracy agree",
+    "category": "Sales Playbooks",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-SP-0014"
+    ],
+    "source": "kb"
+  },
+  {
+    "id": "q148",
+    "query": "Enterprise Sales Master Playbook 4.3 The residency and security rule buyer hosting needs",
+    "category": "Sales Playbooks",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-SP-0014"
+    ],
+    "source": "kb"
+  },
+  {
+    "id": "q149",
+    "query": "Enterprise Sales Master Playbook 4.4 Evidence to record proposal action address",
+    "category": "Sales Playbooks",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-SP-0014"
+    ],
+    "source": "kb"
+  },
+  {
+    "id": "q150",
+    "query": "Enterprise Sales Master Playbook 5.2 Choose the right plan enterprise plan security",
+    "category": "Sales Playbooks",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-SP-0014"
+    ],
+    "source": "kb"
+  },
+  {
+    "id": "q151",
+    "query": "Enterprise Sales Master Playbook 5.4 Confirm the economic buyer buyer economic stage",
+    "category": "Sales Playbooks",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-SP-0014"
+    ],
+    "source": "kb"
+  },
+  {
+    "id": "q152",
+    "query": "Enterprise Sales Master Playbook 6.2 Concession order above discount sales",
+    "category": "Sales Playbooks",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-SP-0014"
+    ],
+    "source": "kb"
+  },
+  {
+    "id": "q153",
+    "query": "Enterprise Sales Master Playbook 6.4 The 45-day rule legal remedy days",
+    "category": "Sales Playbooks",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-SP-0014"
+    ],
+    "source": "kb"
+  },
+  {
+    "id": "q154",
+    "query": "Enterprise Sales Master Playbook 7. Competitive handling competitor loss market",
+    "category": "Sales Playbooks",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-SP-0014"
+    ],
+    "source": "kb"
+  },
+  {
+    "id": "q155",
+    "query": "Enterprise Sales Master Playbook 8. Objection handling lock anchor billing",
+    "category": "Sales Playbooks",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-SP-0014"
+    ],
+    "source": "kb"
+  },
+  {
+    "id": "q156",
+    "query": "Enterprise Sales Master Playbook 8.2 Product objections data enterprise 2026",
+    "category": "Sales Playbooks",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-SP-0014"
+    ],
+    "source": "kb"
+  },
+  {
+    "id": "q157",
+    "query": "Enterprise Sales Master Playbook 8.3 How to log objections contact objection activity",
+    "category": "Sales Playbooks",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-SP-0014"
+    ],
+    "source": "kb"
+  },
+  {
+    "id": "q158",
+    "query": "Enterprise Sales Master Playbook 10. Closing buyer customer economic",
+    "category": "Sales Playbooks",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-SP-0014"
+    ],
+    "source": "kb"
+  },
+  {
+    "id": "q159",
+    "query": "Enterprise Sales Master Playbook 11. Stalled deals stalled days deals",
+    "category": "Sales Playbooks",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-SP-0014"
+    ],
+    "source": "kb"
+  },
+  {
+    "id": "q160",
+    "query": "Enterprise Sales Master Playbook 12. Prioritisation percent close date",
+    "category": "Sales Playbooks",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-SP-0014"
+    ],
+    "source": "kb"
+  },
+  {
+    "id": "q161",
+    "query": "what do we know about OPP-0553",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-CI-0024"
+    ],
+    "source": "identifier"
+  },
+  {
+    "id": "q162",
+    "query": "what do we know about OPP-0457",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-SO-0011"
+    ],
+    "source": "identifier"
+  },
+  {
+    "id": "q163",
+    "query": "sales representative profile REP-11",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-CI-0042",
+      "DOC-MI-0014"
+    ],
+    "source": "identifier"
+  },
+  {
+    "id": "q164",
+    "query": "what do we know about OPP-0476",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-CI-0025"
+    ],
+    "source": "identifier"
+  },
+  {
+    "id": "q165",
+    "query": "account context for CUST-0188",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-CI-0042"
+    ],
+    "source": "identifier"
+  },
+  {
+    "id": "q166",
+    "query": "account context for CUST-0235",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-CI-0044"
+    ],
+    "source": "identifier"
+  },
+  {
+    "id": "q167",
+    "query": "what do we know about OPP-0610",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-SO-0011"
+    ],
+    "source": "identifier"
+  },
+  {
+    "id": "q168",
+    "query": "what do we know about OPP-0167",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-MI-0014"
+    ],
+    "source": "identifier"
+  },
+  {
+    "id": "q169",
+    "query": "account context for CUST-0004",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-CI-0008"
+    ],
+    "source": "identifier"
+  },
+  {
+    "id": "q170",
+    "query": "account context for CUST-0001",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-SO-0011"
+    ],
+    "source": "identifier"
+  },
+  {
+    "id": "q171",
+    "query": "lead information for LEAD-1480",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-MI-0015"
+    ],
+    "source": "identifier"
+  },
+  {
+    "id": "q172",
+    "query": "what do we know about OPP-0514",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-CI-0017"
+    ],
+    "source": "identifier"
+  },
+  {
+    "id": "q173",
+    "query": "account context for CUST-0103",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-CI-0041"
+    ],
+    "source": "identifier"
+  },
+  {
+    "id": "q174",
+    "query": "what do we know about OPP-0536",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-SO-0011"
+    ],
+    "source": "identifier"
+  },
+  {
+    "id": "q175",
+    "query": "lead information for LEAD-0878",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-CI-0037"
+    ],
+    "source": "identifier"
+  },
+  {
+    "id": "q176",
+    "query": "what do we know about OPP-0784",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-SO-0013"
+    ],
+    "source": "identifier"
+  },
+  {
+    "id": "q177",
+    "query": "account context for CUST-0027",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-CI-0011"
+    ],
+    "source": "identifier"
+  },
+  {
+    "id": "q178",
+    "query": "lead information for LEAD-0894",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-CI-0016"
+    ],
+    "source": "identifier"
+  },
+  {
+    "id": "q179",
+    "query": "account context for CUST-0022",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-CI-0034"
+    ],
+    "source": "identifier"
+  },
+  {
+    "id": "q180",
+    "query": "account context for CUST-0093",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-CI-0036"
+    ],
+    "source": "identifier"
+  },
+  {
+    "id": "q181",
+    "query": "lead information for LEAD-1206",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-CI-0037"
+    ],
+    "source": "identifier"
+  },
+  {
+    "id": "q182",
+    "query": "lead information for LEAD-0067",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-CI-0037"
+    ],
+    "source": "identifier"
+  },
+  {
+    "id": "q183",
+    "query": "what do we know about OPP-0666",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-SO-0013"
+    ],
+    "source": "identifier"
+  },
+  {
+    "id": "q184",
+    "query": "what do we know about OPP-0525",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-CI-0002"
+    ],
+    "source": "identifier"
+  },
+  {
+    "id": "q185",
+    "query": "lead information for LEAD-0732",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-CI-0001"
+    ],
+    "source": "identifier"
+  },
+  {
+    "id": "q186",
+    "query": "sales representative profile REP-22",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-CI-0037"
+    ],
+    "source": "identifier"
+  },
+  {
+    "id": "q187",
+    "query": "account context for CUST-0040",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-CI-0039"
+    ],
+    "source": "identifier"
+  },
+  {
+    "id": "q188",
+    "query": "what do we know about OPP-0593",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-SO-0014"
+    ],
+    "source": "identifier"
+  },
+  {
+    "id": "q189",
+    "query": "sales representative profile REP-30",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-CI-0012",
+      "DOC-CI-0014",
+      "DOC-CI-0029",
+      "DOC-CI-0043"
+    ],
+    "source": "identifier"
+  },
+  {
+    "id": "q190",
+    "query": "account context for CUST-0218",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-CI-0035"
+    ],
+    "source": "identifier"
+  },
+  {
+    "id": "q191",
+    "query": "account context for CUST-0007",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-CI-0026"
+    ],
+    "source": "identifier"
+  },
+  {
+    "id": "q192",
+    "query": "lead information for LEAD-1230",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-MI-0015"
+    ],
+    "source": "identifier"
+  },
+  {
+    "id": "q193",
+    "query": "sales representative profile REP-08",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-CI-0021",
+      "DOC-MI-0014"
+    ],
+    "source": "identifier"
+  },
+  {
+    "id": "q194",
+    "query": "sales representative profile REP-16",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-CI-0002",
+      "DOC-CI-0008",
+      "DOC-CI-0029",
+      "DOC-CI-0050"
+    ],
+    "source": "identifier"
+  },
+  {
+    "id": "q195",
+    "query": "sales representative profile REP-24",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-CI-0038"
+    ],
+    "source": "identifier"
+  },
+  {
+    "id": "q196",
+    "query": "what do we know about OPP-0433",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-CI-0014"
+    ],
+    "source": "identifier"
+  },
+  {
+    "id": "q197",
+    "query": "what do we know about OPP-0243",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-MI-0014"
+    ],
+    "source": "identifier"
+  },
+  {
+    "id": "q198",
+    "query": "what do we know about OPP-0745",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-SO-0013"
+    ],
+    "source": "identifier"
+  },
+  {
+    "id": "q199",
+    "query": "what do we know about OPP-0763",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-SO-0013"
+    ],
+    "source": "identifier"
+  },
+  {
+    "id": "q200",
+    "query": "account context for CUST-0151",
+    "mode_hint": "hybrid",
+    "relevantDocIds": [
+      "DOC-CI-0045"
+    ],
+    "source": "identifier"
+  }
+]

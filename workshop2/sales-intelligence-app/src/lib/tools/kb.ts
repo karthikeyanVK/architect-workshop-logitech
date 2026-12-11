@@ -25,12 +25,13 @@ export const searchKnowledgeBase: Tool = {
     const category = args.category ? argEnum(args, "category", KB_CATEGORIES) : undefined;
     const hits = await searchKb(query, { category, top: argInt(args, "top", 5, 1, 10) });
     const data = hits.map((h) => ({
-      source_id: ctx.addSource({ kind: "kb", docId: h.docId, title: h.title, category: h.category, path: h.path, heading: h.heading, snippet: h.text.replace(/\s+/g, " ").slice(0, 320), score: h.score }),
+      source_id: ctx.addSource({ kind: "kb", docId: h.docId, title: h.title, category: h.category, path: h.path, heading: h.heading, snippet: h.text.replace(/\s+/g, " ").slice(0, 320), score: h.score, rerankScore: h.rerankScore }),
       title: h.title,
       category: h.category,
       subcategory: h.subcategory,
       heading: h.heading,
       score: h.score,
+      rerankScore: h.rerankScore,
       linked: h.linked,
       text: h.text.length > 1800 ? `${h.text.slice(0, 1800)}…` : h.text,
     }));

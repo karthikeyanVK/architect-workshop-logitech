@@ -2,7 +2,7 @@ import { describe, expect, it } from "vitest";
 import type { AgentEvent } from "../agent/types";
 import { applyEvent, titleFrom, type UiMessage } from "./chatState";
 
-const base: UiMessage = { id: "a", role: "assistant", content: "", steps: [], sources: [], status: "streaming", startedAt: 1000 };
+const base: UiMessage = { id: "a", role: "assistant", content: "", steps: [], stages: [], sources: [], status: "streaming", startedAt: 1000 };
 const run = (events: AgentEvent[]) => events.reduce((m, e) => applyEvent(m, e, 3500), base);
 
 describe("applyEvent", () => {

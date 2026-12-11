@@ -53,8 +53,8 @@ export function useChat() {
         ...conv.messages.filter((m) => m.content && m.status !== "error").map((m) => ({ role: m.role, content: m.content })),
         { role: "user", content },
       ];
-      const userMsg: UiMessage = { id: uid(), role: "user", content, steps: [], sources: [], status: "done", startedAt: now };
-      const asst: UiMessage = { id: uid(), role: "assistant", content: "", steps: [], sources: [], status: "streaming", startedAt: now };
+      const userMsg: UiMessage = { id: uid(), role: "user", content, steps: [], stages: [], sources: [], status: "done", startedAt: now };
+      const asst: UiMessage = { id: uid(), role: "assistant", content: "", steps: [], stages: [], sources: [], status: "streaming", startedAt: now };
 
       setConversations((prev) => {
         const base = prev.some((c) => c.id === conv.id) ? prev : [conv, ...prev];

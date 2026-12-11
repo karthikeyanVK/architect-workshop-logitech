@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "sales-intelligence": {
+      "type": "stdio",
+      "command": "npm",
+      "args": [
+        "--prefix",
+        "workshop2/sales-intelligence-app",
+        "run",
+        "mcp:start"
+      ],
+      "env": {}
+    }
+  }
+}

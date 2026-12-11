@@ -7,12 +7,22 @@
     "build": "next build",
     "start": "next start",
     "test": "vitest run",
-    "typecheck": "tsc --noEmit"
+    "verify": "vitest run --reporter=verbose && npx playwright test --reporter=line",
+    "typecheck": "tsc --noEmit",
+    "test:rerank": "node --env-file=.env --import ./scripts/server-only-loader.mjs --import tsx scripts/eval-rerank.ts",
+    "gen:rerank-dataset": "node --env-file=.env --import ./scripts/server-only-loader.mjs --import tsx scripts/gen-rerank-dataset.ts",
+    "mcp:start": "node --env-file=.env --import ./scripts/server-only-loader.mjs --import tsx mcp/server.ts",
+    "mcp:inspect": "npx @modelcontextprotocol/inspector -- node --env-file=.env --import ./scripts/server-only-loader.mjs --import tsx mcp/server.ts"
   },
-  "engines": { "node": ">=20" },
+  "engines": {
+    "node": ">=20"
+  },
   "dependencies": {
     "@azure/cosmos": "^4.2.0",
     "@azure/identity": "^4.5.0",
+    "@langchain/core": "^1.5.4",
+    "@langchain/langgraph": "^1.7.8",
+    "@modelcontextprotocol/sdk": "^1.32.2",
     "mssql": "^11.0.1",
     "next": "^15.1.0",
     "node-sql-parser": "^5.3.5",
@@ -21,15 +31,18 @@
     "react-dom": "^19.0.0",
     "react-markdown": "^9.0.1",
     "remark-gfm": "^4.0.0",
-    "server-only": "^0.0.1"
+    "server-only": "^0.0.1",
+    "zod": "^3.25.76"
   },
   "devDependencies": {
+    "@playwright/test": "^1.66.0",
     "@tailwindcss/postcss": "^4.0.0",
     "@types/mssql": "^9.1.5",
     "@types/node": "^22.10.0",
     "@types/react": "^19.0.0",
     "@types/react-dom": "^19.0.0",
     "tailwindcss": "^4.0.0",
+    "tsx": "^4.19.0",
     "typescript": "^5.7.0",
     "vitest": "^2.1.8"
   }

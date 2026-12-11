@@ -1,0 +1,601 @@
+queryId,query,mode,p5,mrr,ndcg5,retrievalMs,rerankMs,tokens
+q001,Meeting Notes - Pinecrest Labs Pte Ltd Proposal Review meeting proposal revised,vector,0.2,1,1,576,0,
+q001,Meeting Notes - Pinecrest Labs Pte Ltd Proposal Review meeting proposal revised,hybrid,0.2,1,1,162,0,
+q001,Meeting Notes - Pinecrest Labs Pte Ltd Proposal Review meeting proposal revised,hybrid+rerank,0.2,1,1,162,965,4068
+q002,Meeting Notes - Valemont Transport LLC Proposal Review buyer meeting proposal,vector,0.2,1,1,523,0,
+q002,Meeting Notes - Valemont Transport LLC Proposal Review buyer meeting proposal,hybrid,0.2,1,1,247,0,
+q002,Meeting Notes - Valemont Transport LLC Proposal Review buyer meeting proposal,hybrid+rerank,0.2,1,1,247,997,3884
+q003,Lead Intake Note - Lowell Grid LLC lead europe grid,vector,0.2,1,1,483,0,
+q003,Lead Intake Note - Lowell Grid LLC lead europe grid,hybrid,0.2,1,1,122,0,
+q003,Lead Intake Note - Lowell Grid LLC lead europe grid,hybrid+rerank,0.2,1,1,122,1086,4065
+q004,Churn Warning Conversation - Emberly Campus Technologies Pvt Ltd campus churn conversation,vector,0.2,1,1,443,0,
+q004,Churn Warning Conversation - Emberly Campus Technologies Pvt Ltd campus churn conversation,hybrid,0.2,1,1,212,0,
+q004,Churn Warning Conversation - Emberly Campus Technologies Pvt Ltd campus churn conversation,hybrid+rerank,0.2,1,1,212,1125,4456
+q005,Renewal Discussion Notes - Altura Partners Pty Ltd renewal 2026 0012,vector,0.2,1,1,166,0,
+q005,Renewal Discussion Notes - Altura Partners Pty Ltd renewal 2026 0012,hybrid,0.2,1,1,146,0,
+q005,Renewal Discussion Notes - Altura Partners Pty Ltd renewal 2026 0012,hybrid+rerank,0.2,1,1,146,352,4156
+q006,Renewal Discussion Notes - Marlowe Commerce LLC renewal 2026 0027,vector,0.2,1,1,168,0,
+q006,Renewal Discussion Notes - Marlowe Commerce LLC renewal 2026 0027,hybrid,0.2,1,1,91,0,
+q006,Renewal Discussion Notes - Marlowe Commerce LLC renewal 2026 0027,hybrid+rerank,0.2,1,1,91,380,4233
+q007,Deal Desk Notes - Dunmore Wireless Group deal desk recorded,vector,0.2,1,1,174,0,
+q007,Deal Desk Notes - Dunmore Wireless Group deal desk recorded,hybrid,0.2,1,1,97,0,
+q007,Deal Desk Notes - Dunmore Wireless Group deal desk recorded,hybrid+rerank,0.2,1,1,97,997,4260
+q008,Deal Desk Notes - Birchwood Power BV deal desk 0621,vector,0.2,1,1,107,0,
+q008,Deal Desk Notes - Birchwood Power BV deal desk 0621,hybrid,0.2,1,1,222,0,
+q008,Deal Desk Notes - Birchwood Power BV deal desk 0621,hybrid+rerank,0.2,1,1,222,1042,3981
+q009,Negotiation Notes - Vantage Wellness BV negotiation days discount,vector,0.2,1,1,145,0,
+q009,Negotiation Notes - Vantage Wellness BV negotiation days discount,hybrid,0.2,1,1,144,0,
+q009,Negotiation Notes - Vantage Wellness BV negotiation days discount,hybrid+rerank,0.2,1,1,144,1116,4525
+q010,Call Transcript - Loss Debrief Wexford Care Partners Inc. vantara buyer carter,vector,0.2,1,1,137,0,
+q010,Call Transcript - Loss Debrief Wexford Care Partners Inc. vantara buyer carter,hybrid,0.2,1,1,116,0,
+q010,Call Transcript - Loss Debrief Wexford Care Partners Inc. vantara buyer carter,hybrid+rerank,0.2,1,1,116,368,4281
+q011,Adoption Review - Radnor Health Corp. adoption health sales,vector,0.2,1,1,145,0,
+q011,Adoption Review - Radnor Health Corp. adoption health sales,hybrid,0.2,1,1,143,0,
+q011,Adoption Review - Radnor Health Corp. adoption health sales,hybrid+rerank,0.2,1,1,143,344,3999
+q012,Finance Follow-up After Renewal - Granite Institute Pte Ltd renewal invoice finance,vector,0.2,1,1,96,0,
+q012,Finance Follow-up After Renewal - Granite Institute Pte Ltd renewal invoice finance,hybrid,0.2,1,1,101,0,
+q012,Finance Follow-up After Renewal - Granite Institute Pte Ltd renewal invoice finance,hybrid+rerank,0.2,1,1,101,385,4554
+q013,Finance Follow-up After Renewal - Vantage Commerce KK renewal finance customer,vector,0.2,1,1,131,0,
+q013,Finance Follow-up After Renewal - Vantage Commerce KK renewal finance customer,hybrid,0.2,1,1,107,0,
+q013,Finance Follow-up After Renewal - Vantage Commerce KK renewal finance customer,hybrid+rerank,0.2,1,1,107,354,4506
+q014,Upsell Opportunity - Zinnia Digital Ltd operations opportunity revenue,vector,0.2,1,1,114,0,
+q014,Upsell Opportunity - Zinnia Digital Ltd operations opportunity revenue,hybrid,0.2,1,1,99,0,
+q014,Upsell Opportunity - Zinnia Digital Ltd operations opportunity revenue,hybrid+rerank,0.2,1,1,99,349,4257
+q015,Objection Log - EU/APAC Data Residency apac hosting region,vector,0.2,1,1,106,0,
+q015,Objection Log - EU/APAC Data Residency apac hosting region,hybrid,0.2,1,1,100,0,
+q015,Objection Log - EU/APAC Data Residency apac hosting region,hybrid+rerank,0.2,1,1,100,382,4873
+q016,Call Transcript - Gladstone Health BV Security Review buyer confirm region,vector,0.2,1,1,94,0,
+q016,Call Transcript - Gladstone Health BV Security Review buyer confirm region,hybrid,0.2,1,1,99,0,
+q016,Call Transcript - Gladstone Health BV Security Review buyer confirm region,hybrid+rerank,0.2,1,1,99,336,4150
+q017,Customer Feedback - Birchwood Campus Technologies Pvt Ltd (CRM Sync Request) customer sync 0015,vector,0.2,1,1,108,0,
+q017,Customer Feedback - Birchwood Campus Technologies Pvt Ltd (CRM Sync Request) customer sync 0015,hybrid,0.2,1,1,101,0,
+q017,Customer Feedback - Birchwood Campus Technologies Pvt Ltd (CRM Sync Request) customer sync 0015,hybrid+rerank,0.2,1,1,101,318,4435
+q018,Customer Complaint - Yarrow Marketplace Ltd Reporting Performance customer renewal 0218,vector,0.2,1,1,96,0,
+q018,Customer Complaint - Yarrow Marketplace Ltd Reporting Performance customer renewal 0218,hybrid,0.2,1,1,98,0,
+q018,Customer Complaint - Yarrow Marketplace Ltd Reporting Performance customer renewal 0218,hybrid+rerank,0.2,1,1,98,344,4321
+q019,"Lead Review - High Score, Low Engagement lead score 0067",vector,0.2,1,1,104,0,
+q019,"Lead Review - High Score, Low Engagement lead score 0067",hybrid,0.2,1,1,102,0,
+q019,"Lead Review - High Score, Low Engagement lead score 0067",hybrid+rerank,0.2,1,1,102,377,4405
+q020,Usage Growth Review - Eskdale Works Ltd contract 0040 active,vector,0.2,1,1,96,0,
+q020,Usage Growth Review - Eskdale Works Ltd contract 0040 active,hybrid,0.2,1,1,93,0,
+q020,Usage Growth Review - Eskdale Works Ltd contract 0040 active,hybrid+rerank,0.2,1,1,93,322,4182
+q021,Quarterly Business Review Notes - Emberly Manufacturing Pvt Ltd review 0103 2027,vector,0.2,1,1,89,0,
+q021,Quarterly Business Review Notes - Emberly Manufacturing Pvt Ltd review 0103 2027,hybrid,0.2,1,1,94,0,
+q021,Quarterly Business Review Notes - Emberly Manufacturing Pvt Ltd review 0103 2027,hybrid+rerank,0.2,1,1,94,371,4187
+q022,Renewal Planning Notes - Fairmont Fabrication Ltd renewal 0134 2027,vector,0.2,1,1,107,0,
+q022,Renewal Planning Notes - Fairmont Fabrication Ltd renewal 0134 2027,hybrid,0.2,1,1,104,0,
+q022,Renewal Planning Notes - Fairmont Fabrication Ltd renewal 0134 2027,hybrid+rerank,0.2,1,1,104,352,4399
+q023,Quarterly Business Review Notes - Emberly Software Group review 0151 2027,vector,0.2,1,1,95,0,
+q023,Quarterly Business Review Notes - Emberly Software Group review 0151 2027,hybrid,0.2,1,1,97,0,
+q023,Quarterly Business Review Notes - Emberly Software Group review 0151 2027,hybrid+rerank,0.2,1,1,97,328,4406
+q024,Renewal Planning Notes - Pinecrest Medical Group Technologies Pvt Ltd renewal 0121 2027,vector,0.2,1,1,95,0,
+q024,Renewal Planning Notes - Pinecrest Medical Group Technologies Pvt Ltd renewal 0121 2027,hybrid,0.2,1,1,99,0,
+q024,Renewal Planning Notes - Pinecrest Medical Group Technologies Pvt Ltd renewal 0121 2027,hybrid+rerank,0.2,1,1,99,346,4496
+q025,Quarterly Business Review Notes - Eskdale Digital BV customer review sales,vector,0.2,1,1,82,0,
+q025,Quarterly Business Review Notes - Eskdale Digital BV customer review sales,hybrid,0.2,1,1,97,0,
+q025,Quarterly Business Review Notes - Eskdale Digital BV customer review sales,hybrid+rerank,0.2,1,1,97,383,4225
+q026,Churn Post-mortem - Pinecrest Education Corp. 0019 2026 account,vector,0.2,1,1,107,0,
+q026,Churn Post-mortem - Pinecrest Education Corp. 0019 2026 account,hybrid,0.2,1,1,105,0,
+q026,Churn Post-mortem - Pinecrest Education Corp. 0019 2026 account,hybrid+rerank,0.2,1,1,105,326,4279
+q027,Churn Post-mortem - Beacon Health Ltd health 0034 2026,vector,0.2,1,1,97,0,
+q027,Churn Post-mortem - Beacon Health Ltd health 0034 2026,hybrid,0.2,1,1,97,0,
+q027,Churn Post-mortem - Beacon Health Ltd health 0034 2026,hybrid+rerank,0.2,1,1,97,345,4544
+q028,Customer Success and Churn Prevention Handbook 2. Principles adoption contact renewal,vector,1,1,2.9484591188793923,98,0,
+q028,Customer Success and Churn Prevention Handbook 2. Principles adoption contact renewal,hybrid,1,1,2.9484591188793923,99,0,
+q028,Customer Success and Churn Prevention Handbook 2. Principles adoption contact renewal,hybrid+rerank,0.8,1,2.5177825608059994,99,343,4702
+q029,Customer Success and Churn Prevention Handbook 3.3 Reading the score honestly score account always,vector,0.6,1,2.0616063116448506,103,0,
+q029,Customer Success and Churn Prevention Handbook 3.3 Reading the score honestly score account always,hybrid,0.6,1,2.0616063116448506,107,0,
+q029,Customer Success and Churn Prevention Handbook 3.3 Reading the score honestly score account always,hybrid+rerank,0.6,1,2.1309297535714578,107,372,4746
+q030,Customer Success and Churn Prevention Handbook 4.3 Typical adoption failures and responses adoption import replacement,vector,0.8,1,2.5616063116448506,125,0,
+q030,Customer Success and Churn Prevention Handbook 4.3 Typical adoption failures and responses adoption import replacement,hybrid,0.8,1,2.5616063116448506,107,0,
+q030,Customer Success and Churn Prevention Handbook 4.3 Typical adoption failures and responses adoption import replacement,hybrid+rerank,0.8,1,2.4484591188793923,107,1106,4638
+q031,Customer Success and Churn Prevention Handbook 5.3 Renewal pricing renewal uplift billing,vector,0.8,1,2.5616063116448506,101,0,
+q031,Customer Success and Churn Prevention Handbook 5.3 Renewal pricing renewal uplift billing,hybrid,0.8,1,2.5616063116448506,109,0,
+q031,Customer Success and Churn Prevention Handbook 5.3 Renewal pricing renewal uplift billing,hybrid+rerank,0.6,1,1.9306765580733931,109,377,4790
+q032,Customer Success and Churn Prevention Handbook 6.3 Support tickets rising date customer escalations,vector,0.8,1,2.5177825608059994,98,0,
+q032,Customer Success and Churn Prevention Handbook 6.3 Support tickets rising date customer escalations,hybrid,0.8,1,2.5177825608059994,99,0,
+q032,Customer Success and Churn Prevention Handbook 6.3 Support tickets rising date customer escalations,hybrid+rerank,0.6,1,2.0177825608059994,99,343,4699
+q033,Industry Trends 2026 - Revenue Intelligence buyers 2026 answers,vector,0.2,1,1,102,0,
+q033,Industry Trends 2026 - Revenue Intelligence buyers 2026 answers,hybrid,0.2,1,1,95,0,
+q033,Industry Trends 2026 - Revenue Intelligence buyers 2026 answers,hybrid+rerank,0.2,0.5,0.6309297535714575,95,345,5302
+q034,Competitor Profile - Vantara Revenue Cloud 2026 europe market,vector,0.2,1,1,111,0,
+q034,Competitor Profile - Vantara Revenue Cloud 2026 europe market,hybrid,0.2,1,1,111,0,
+q034,Competitor Profile - Vantara Revenue Cloud 2026 europe market,hybrid+rerank,0.2,1,1,111,351,4916
+q035,Competitor Profile - PipelineIQ analytics buyers competitor,vector,0.2,1,1,101,0,
+q035,Competitor Profile - PipelineIQ analytics buyers competitor,hybrid,0.2,1,1,96,0,
+q035,Competitor Profile - PipelineIQ analytics buyers competitor,hybrid+rerank,0.2,0.5,0.6309297535714575,96,346,5001
+q036,Competitor Profile - ClearPath CRM america clearpath companies,vector,0.2,1,1,92,0,
+q036,Competitor Profile - ClearPath CRM america clearpath companies,hybrid,0.2,1,1,107,0,
+q036,Competitor Profile - ClearPath CRM america clearpath companies,hybrid+rerank,0.2,1,1,107,369,4765
+q037,Competitor Profile - Strata Sales Suite local apac appears,vector,0.2,1,1,102,0,
+q037,Competitor Profile - Strata Sales Suite local apac appears,hybrid,0.2,1,1,101,0,
+q037,Competitor Profile - Strata Sales Suite local apac appears,hybrid+rerank,0.2,1,1,101,341,4851
+q038,Competitor Profile - Orbit Revenue answers appears audited,vector,0.2,1,1,89,0,
+q038,Competitor Profile - Orbit Revenue answers appears audited,hybrid,0.2,1,1,104,0,
+q038,Competitor Profile - Orbit Revenue answers appears audited,hybrid+rerank,0.2,1,1,104,355,5113
+q039,Competitor Pricing Comparison discount vantara deals,vector,0.2,1,1,104,0,
+q039,Competitor Pricing Comparison discount vantara deals,hybrid,0.2,1,1,95,0,
+q039,Competitor Pricing Comparison discount vantara deals,hybrid+rerank,0.2,1,1,95,343,4750
+q040,Regional Market Opportunity - North America market technology accounts,vector,0.2,1,1,93,0,
+q040,Regional Market Opportunity - North America market technology accounts,hybrid,0.2,1,1,92,0,
+q040,Regional Market Opportunity - North America market technology accounts,hybrid+rerank,0.2,1,1,92,354,4571
+q041,Regional Market Opportunity - Europe buyers enterprise market,vector,0.2,1,1,99,0,
+q041,Regional Market Opportunity - Europe buyers enterprise market,hybrid,0.2,1,1,106,0,
+q041,Regional Market Opportunity - Europe buyers enterprise market,hybrid+rerank,0.2,1,1,106,333,4694
+q042,Regional Market Opportunity - India india market bfsi,vector,0.2,1,1,94,0,
+q042,Regional Market Opportunity - India india market bfsi,hybrid,0.2,1,1,94,0,
+q042,Regional Market Opportunity - India india market bfsi,hybrid+rerank,0.2,1,1,94,334,4321
+q043,Regional Market Opportunity - Asia-Pacific deals residency 2027,vector,0.2,1,1,100,0,
+q043,Regional Market Opportunity - Asia-Pacific deals residency 2027,hybrid,0.2,1,1,101,0,
+q043,Regional Market Opportunity - Asia-Pacific deals residency 2027,hybrid+rerank,0.2,1,1,101,357,4833
+q044,Competitive Positioning Statement revenue every accuracy,vector,0.2,1,1,90,0,
+q044,Competitive Positioning Statement revenue every accuracy,hybrid,0.2,1,1,104,0,
+q044,Competitive Positioning Statement revenue every accuracy,hybrid+rerank,0.2,1,1,104,340,4647
+q045,Buyer Research Summary - Why Customers Choose and Leave customers adoption choose,vector,0.2,1,1,205,0,
+q045,Buyer Research Summary - Why Customers Choose and Leave customers adoption choose,hybrid,0.2,1,1,93,0,
+q045,Buyer Research Summary - Why Customers Choose and Leave customers adoption choose,hybrid+rerank,0.2,0.5,0.6309297535714575,93,338,4617
+q046,Win/Loss Analysis 2025-2026 - Competitor Patterns revenue 2026 cloud,vector,0.2,1,1,107,0,
+q046,Win/Loss Analysis 2025-2026 - Competitor Patterns revenue 2026 cloud,hybrid,0.2,1,1,105,0,
+q046,Win/Loss Analysis 2025-2026 - Competitor Patterns revenue 2026 cloud,hybrid+rerank,0.2,1,1,105,357,5130
+q047,Campaign Post-mortem - Global Revenue Intelligence Webinar Series 2026 2026 lead converted,vector,0.2,1,1,99,0,
+q047,Campaign Post-mortem - Global Revenue Intelligence Webinar Series 2026 2026 lead converted,hybrid,0.2,1,1,93,0,
+q047,Campaign Post-mortem - Global Revenue Intelligence Webinar Series 2026 2026 lead converted,hybrid+rerank,0.2,1,1,93,350,5013
+q048,Competitive Intelligence Report 2026 market revenue 2026,vector,0.8,1,2.3175293653079345,93,0,
+q048,Competitive Intelligence Report 2026 market revenue 2026,hybrid,0.8,1,2.3175293653079345,97,0,
+q048,Competitive Intelligence Report 2026 market revenue 2026,hybrid+rerank,0.8,1,2.4484591188793923,97,346,4871
+q049,Competitive Intelligence Report 2026 2. Market trends answer buyers data,vector,0.8,0.5,1.9484591188793923,104,0,
+q049,Competitive Intelligence Report 2026 2. Market trends answer buyers data,hybrid,0.8,0.5,1.9484591188793923,97,0,
+q049,Competitive Intelligence Report 2026 2. Market trends answer buyers data,hybrid+rerank,0.6,1,2.1309297535714578,97,380,5039
+q050,Competitive Intelligence Report 2026 2.3 Data sovereignty region 2026 apac,vector,0.8,1,2.4484591188793923,116,0,
+q050,Competitive Intelligence Report 2026 2.3 Data sovereignty region 2026 apac,hybrid,0.8,1,2.4484591188793923,99,0,
+q050,Competitive Intelligence Report 2026 2.3 Data sovereignty region 2026 apac,hybrid+rerank,0.8,1,2.4484591188793923,99,418,5027
+q051,Competitive Intelligence Report 2026 3. Competitor profiles implementation 2026 deals,vector,0.8,1,2.5616063116448506,98,0,
+q051,Competitive Intelligence Report 2026 3. Competitor profiles implementation 2026 deals,hybrid,0.8,1,2.5616063116448506,97,0,
+q051,Competitive Intelligence Report 2026 3. Competitor profiles implementation 2026 deals,hybrid+rerank,0.6,1,1.8175293653079347,97,380,5065
+q052,Competitive Intelligence Report 2026 3.2 PipelineIQ pipeline price renewal,vector,0.6,1,1.9306765580733931,100,0,
+q052,Competitive Intelligence Report 2026 3.2 PipelineIQ pipeline price renewal,hybrid,0.6,1,1.9306765580733931,96,0,
+q052,Competitive Intelligence Report 2026 3.2 PipelineIQ pipeline price renewal,hybrid+rerank,0.8,1,2.5616063116448506,96,358,4825
+q053,Competitive Intelligence Report 2026 3.3 ClearPath CRM america below buyers,vector,0.8,1,2.3175293653079345,109,0,
+q053,Competitive Intelligence Report 2026 3.3 ClearPath CRM america below buyers,hybrid,0.8,1,2.3175293653079345,103,0,
+q053,Competitive Intelligence Report 2026 3.3 ClearPath CRM america below buyers,hybrid+rerank,1,1,2.9484591188793923,103,343,4958
+q054,Competitive Intelligence Report 2026 3.4 Strata Sales Suite apac local data,vector,0.6,1,1.8868528072345416,103,0,
+q054,Competitive Intelligence Report 2026 3.4 Strata Sales Suite apac local data,hybrid,0.6,1,1.8868528072345416,97,0,
+q054,Competitive Intelligence Report 2026 3.4 Strata Sales Suite apac local data,hybrid+rerank,0.6,1,1.8868528072345416,97,342,5014
+q055,Competitive Intelligence Report 2026 3.5 Orbit Revenue positioning support answers,vector,0.6,1,1.9306765580733931,97,0,
+q055,Competitive Intelligence Report 2026 3.5 Orbit Revenue positioning support answers,hybrid,0.6,1,1.9306765580733931,102,0,
+q055,Competitive Intelligence Report 2026 3.5 Orbit Revenue positioning support answers,hybrid+rerank,0.4,1,1.3868528072345416,102,343,5007
+q056,Competitive Intelligence Report 2026 4. Pricing comparison discount percent needs,vector,0.8,1,2.3175293653079345,107,0,
+q056,Competitive Intelligence Report 2026 4. Pricing comparison discount percent needs,hybrid,0.8,1,2.3175293653079345,103,0,
+q056,Competitive Intelligence Report 2026 4. Pricing comparison discount percent needs,hybrid+rerank,0.4,1,1.5,103,465,5002
+q057,Competitive Intelligence Report 2026 5. Capability comparison capability data region,vector,0.8,1,2.4484591188793923,104,0,
+q057,Competitive Intelligence Report 2026 5. Capability comparison capability data region,hybrid,0.8,1,2.4484591188793923,103,0,
+q057,Competitive Intelligence Report 2026 5. Capability comparison capability data region,hybrid+rerank,0.6,1,1.8175293653079347,103,331,4959
+q058,Competitive Intelligence Report 2026 6. Regional opportunity demand main market,vector,0.6,1,2.1309297535714578,103,0,
+q058,Competitive Intelligence Report 2026 6. Regional opportunity demand main market,hybrid,0.6,1,2.1309297535714578,95,0,
+q058,Competitive Intelligence Report 2026 6. Regional opportunity demand main market,hybrid+rerank,0.4,1,1.3868528072345416,95,340,4815
+q059,Competitive Intelligence Report 2026 6.3 India deals local residency,vector,0.2,1,1,100,0,
+q059,Competitive Intelligence Report 2026 6.3 India deals local residency,hybrid,0.2,1,1,95,0,
+q059,Competitive Intelligence Report 2026 6.3 India deals local residency,hybrid+rerank,0.6,1,2.0616063116448506,95,1168,4533
+q060,Competitive Intelligence Report 2026 7. Win and loss patterns percent customers adoption,vector,0.8,1,2.3175293653079345,101,0,
+q060,Competitive Intelligence Report 2026 7. Win and loss patterns percent customers adoption,hybrid,0.8,1,2.3175293653079345,99,0,
+q060,Competitive Intelligence Report 2026 7. Win and loss patterns percent customers adoption,hybrid+rerank,0.6,1,2.0616063116448506,99,355,4922
+q061,Competitive Intelligence Report 2026 7.3 Competitor loss pattern competitor effect losses,vector,0.6,1,1.9306765580733931,99,0,
+q061,Competitive Intelligence Report 2026 7.3 Competitor loss pattern competitor effect losses,hybrid,0.6,1,1.9306765580733931,95,0,
+q061,Competitive Intelligence Report 2026 7.3 Competitor loss pattern competitor effect losses,hybrid+rerank,0.8,1,2.3175293653079345,95,357,5072
+q062,Competitive Intelligence Report 2026 7.4 What to do about it discovery hosting loss,vector,0.8,1,2.5616063116448506,104,0,
+q062,Competitive Intelligence Report 2026 7.4 What to do about it discovery hosting loss,hybrid,0.8,1,2.5616063116448506,98,0,
+q062,Competitive Intelligence Report 2026 7.4 What to do about it discovery hosting loss,hybrid+rerank,0.6,1,2.1309297535714578,98,361,4924
+q063,Competitive Intelligence Report 2026 8. Positioning statement revenue every accuracy,vector,0.8,1,2.3175293653079345,109,0,
+q063,Competitive Intelligence Report 2026 8. Positioning statement revenue every accuracy,hybrid,0.8,1,2.3175293653079345,104,0,
+q063,Competitive Intelligence Report 2026 8. Positioning statement revenue every accuracy,hybrid+rerank,0.8,1,2.3175293653079345,104,367,4941
+q064,Competitive Intelligence Report 2026 9. Campaign learnings follow campaign registration,vector,0.8,1,2.3175293653079345,107,0,
+q064,Competitive Intelligence Report 2026 9. Campaign learnings follow campaign registration,hybrid,0.8,1,2.3175293653079345,110,0,
+q064,Competitive Intelligence Report 2026 9. Campaign learnings follow campaign registration,hybrid+rerank,0.6,1,2.0616063116448506,110,353,4744
+q065,Pricing and Packaging Guide data users 100k,vector,0.2,1,1,92,0,
+q065,Pricing and Packaging Guide data users 100k,hybrid,0.2,1,1,94,0,
+q065,Pricing and Packaging Guide data users 100k,hybrid+rerank,0.2,1,1,94,364,5705
+q066,Integration Guide connect data microsoft,vector,0.2,1,1,103,0,
+q066,Integration Guide connect data microsoft,hybrid,0.2,1,1,105,0,
+q066,Integration Guide connect data microsoft,hybrid+rerank,0.2,1,1,105,1844,4692
+q067,Competitive Product Comparison Guide data region 2026,vector,0.2,1,1,102,0,
+q067,Competitive Product Comparison Guide data region 2026,hybrid,0.2,1,1,112,0,
+q067,Competitive Product Comparison Guide data region 2026,hybrid+rerank,0.2,1,1,112,344,4968
+q068,Feature Documentation - Security and Compliance compliance enterprise pack,vector,0.2,1,1,94,0,
+q068,Feature Documentation - Security and Compliance compliance enterprise pack,hybrid,0.2,1,1,94,0,
+q068,Feature Documentation - Security and Compliance compliance enterprise pack,hybrid+rerank,0.2,1,1,94,356,4736
+q069,Nexora Sales Cloud - Product Description cloud core nexora,vector,0.2,1,1,99,0,
+q069,Nexora Sales Cloud - Product Description cloud core nexora,hybrid,0.2,1,1,97,0,
+q069,Nexora Sales Cloud - Product Description cloud core nexora,hybrid+rerank,0.2,1,1,97,369,6054
+q070,Nexora Forecast Pro - Product Description forecast nexora product,vector,0.2,1,1,104,0,
+q070,Nexora Forecast Pro - Product Description forecast nexora product,hybrid,0.2,1,1,101,0,
+q070,Nexora Forecast Pro - Product Description forecast nexora product,hybrid+rerank,0.2,1,1,101,360,5478
+q071,Nexora CPQ Studio - Product Description quote nexora product,vector,0.2,1,1,90,0,
+q071,Nexora CPQ Studio - Product Description quote nexora product,hybrid,0.2,1,1,90,0,
+q071,Nexora CPQ Studio - Product Description quote nexora product,hybrid+rerank,0.2,1,1,90,359,5753
+q072,Nexora Customer Health Monitor - Product Description customer health product,vector,0.2,1,1,102,0,
+q072,Nexora Customer Health Monitor - Product Description customer health product,hybrid,0.2,1,1,107,0,
+q072,Nexora Customer Health Monitor - Product Description customer health product,hybrid+rerank,0.2,1,1,107,364,5186
+q073,Nexora Conversation Intelligence - Product Description conversation detection intelligence,vector,0.2,1,1,101,0,
+q073,Nexora Conversation Intelligence - Product Description conversation detection intelligence,hybrid,0.2,1,1,91,0,
+q073,Nexora Conversation Intelligence - Product Description conversation detection intelligence,hybrid+rerank,0.2,1,1,91,356,5716
+q074,Nexora Security & Compliance Pack - Product Description security compliance nexora,vector,0.2,1,1,101,0,
+q074,Nexora Security & Compliance Pack - Product Description security compliance nexora,hybrid,0.2,1,1,101,0,
+q074,Nexora Security & Compliance Pack - Product Description security compliance nexora,hybrid+rerank,0.2,1,1,101,345,5562
+q075,Nexora Mobile Field Sales - Product Description mobile field nexora,vector,0.2,1,1,92,0,
+q075,Nexora Mobile Field Sales - Product Description mobile field nexora,hybrid,0.2,1,1,96,0,
+q075,Nexora Mobile Field Sales - Product Description mobile field nexora,hybrid+rerank,0.2,1,1,96,361,5524
+q076,Nexora AI Revenue Copilot - Product Description revenue usage based,vector,0.2,1,1,104,0,
+q076,Nexora AI Revenue Copilot - Product Description revenue usage based,hybrid,0.2,1,1,148,0,
+q076,Nexora AI Revenue Copilot - Product Description revenue usage based,hybrid+rerank,0.2,1,1,148,370,5893
+q077,Nexora Platform Complete Product Handbook 2. Platform overview answer back companies,vector,1,1,2.9484591188793923,106,0,
+q077,Nexora Platform Complete Product Handbook 2. Platform overview answer back companies,hybrid,1,1,2.9484591188793923,102,0,
+q077,Nexora Platform Complete Product Handbook 2. Platform overview answer back companies,hybrid+rerank,0.8,1,2.5177825608059994,102,395,6518
+q078,Nexora Platform Complete Product Handbook 2.2 Module families sales analytics automation,vector,1,1,2.9484591188793923,90,0,
+q078,Nexora Platform Complete Product Handbook 2.2 Module families sales analytics automation,hybrid,1,1,2.9484591188793923,137,0,
+q078,Nexora Platform Complete Product Handbook 2.2 Module families sales analytics automation,hybrid+rerank,0.8,1,2.3175293653079345,137,371,6815
+q079,Nexora Platform Complete Product Handbook 4. The fifteen modules sales buyers cloud,vector,1,1,2.9484591188793923,97,0,
+q079,Nexora Platform Complete Product Handbook 4. The fifteen modules sales buyers cloud,hybrid,1,1,2.9484591188793923,96,0,
+q079,Nexora Platform Complete Product Handbook 4. The fifteen modules sales buyers cloud,hybrid+rerank,1,1,2.9484591188793923,96,380,6888
+q080,Nexora Platform Complete Product Handbook Nexora Forecast Pro forecast snapshots weekly,vector,0.8,1,2.3175293653079345,96,0,
+q080,Nexora Platform Complete Product Handbook Nexora Forecast Pro forecast snapshots weekly,hybrid,0.8,1,2.3175293653079345,103,0,
+q080,Nexora Platform Complete Product Handbook Nexora Forecast Pro forecast snapshots weekly,hybrid+rerank,0.6,1,2.0177825608059994,103,379,6370
+q081,Nexora Platform Complete Product Handbook Nexora CPQ Studio quote currency buyers,vector,0.8,1,2.3175293653079345,96,0,
+q081,Nexora Platform Complete Product Handbook Nexora CPQ Studio quote currency buyers,hybrid,0.8,1,2.3175293653079345,95,0,
+q081,Nexora Platform Complete Product Handbook Nexora CPQ Studio quote currency buyers,hybrid+rerank,0.6,1,1.8868528072345416,95,378,6452
+q082,Nexora Platform Complete Product Handbook Nexora Customer Health Monitor customer account health,vector,0.8,1,2.4484591188793923,90,0,
+q082,Nexora Platform Complete Product Handbook Nexora Customer Health Monitor customer account health,hybrid,0.8,1,2.4484591188793923,100,0,
+q082,Nexora Platform Complete Product Handbook Nexora Customer Health Monitor customer account health,hybrid+rerank,0.8,1,2.3175293653079345,100,352,5926
+q083,Nexora Platform Complete Product Handbook Nexora Conversation Intelligence buyers calls competitor,vector,0.6,1,2.1309297535714578,103,0,
+q083,Nexora Platform Complete Product Handbook Nexora Conversation Intelligence buyers calls competitor,hybrid,0.6,1,2.1309297535714578,105,0,
+q083,Nexora Platform Complete Product Handbook Nexora Conversation Intelligence buyers calls competitor,hybrid+rerank,0.6,1,1.8868528072345416,105,373,6422
+q084,Nexora Platform Complete Product Handbook Nexora Security & Compliance Pack security pack allow,vector,0.4,1,1.4306765580733931,102,0,
+q084,Nexora Platform Complete Product Handbook Nexora Security & Compliance Pack security pack allow,hybrid,0.4,1,1.4306765580733931,103,0,
+q084,Nexora Platform Complete Product Handbook Nexora Security & Compliance Pack security pack allow,hybrid+rerank,0.4,1,1.3868528072345416,103,378,6307
+q085,Nexora Platform Complete Product Handbook Nexora Mobile Field Sales offline read account,vector,0.8,1,2.3175293653079345,93,0,
+q085,Nexora Platform Complete Product Handbook Nexora Mobile Field Sales offline read account,hybrid,0.8,1,2.3175293653079345,95,0,
+q085,Nexora Platform Complete Product Handbook Nexora Mobile Field Sales offline read account,hybrid+rerank,0.8,1,2.3175293653079345,95,386,6282
+q086,Nexora Platform Complete Product Handbook Nexora AI Revenue Copilot usage data records,vector,0.8,1,2.3175293653079345,136,0,
+q086,Nexora Platform Complete Product Handbook Nexora AI Revenue Copilot usage data records,hybrid,0.8,1,2.3175293653079345,101,0,
+q086,Nexora Platform Complete Product Handbook Nexora AI Revenue Copilot usage data records,hybrid+rerank,0.6,1,1.9306765580733931,101,352,6308
+q087,Nexora Platform Complete Product Handbook 5.1 Typical bundles cloud sales aimed,vector,1,1,2.9484591188793923,103,0,
+q087,Nexora Platform Complete Product Handbook 5.1 Typical bundles cloud sales aimed,hybrid,1,1,2.9484591188793923,102,0,
+q087,Nexora Platform Complete Product Handbook 5.1 Typical bundles cloud sales aimed,hybrid+rerank,1,1,2.9484591188793923,102,364,6622
+q088,Nexora Platform Complete Product Handbook 6.2 What makes onboarding succeed account administrators adoption,vector,0.8,1,2.5616063116448506,102,0,
+q088,Nexora Platform Complete Product Handbook 6.2 What makes onboarding succeed account administrators adoption,hybrid,0.8,1,2.5616063116448506,180,0,
+q088,Nexora Platform Complete Product Handbook 6.2 What makes onboarding succeed account administrators adoption,hybrid+rerank,0.6,1,2.0177825608059994,180,370,6641
+q089,Nexora Platform Complete Product Handbook 7. Support tiers support customer business,vector,1,1,2.9484591188793923,104,0,
+q089,Nexora Platform Complete Product Handbook 7. Support tiers support customer business,hybrid,1,1,2.9484591188793923,99,0,
+q089,Nexora Platform Complete Product Handbook 7. Support tiers support customer business,hybrid+rerank,0.8,1,2.5616063116448506,99,379,6363
+q090,Nexora Platform Complete Product Handbook 9. Frequently asked questions data connect enterprise,vector,0.8,1,2.5616063116448506,104,0,
+q090,Nexora Platform Complete Product Handbook 9. Frequently asked questions data connect enterprise,hybrid,0.8,1,2.5616063116448506,102,0,
+q090,Nexora Platform Complete Product Handbook 9. Frequently asked questions data connect enterprise,hybrid+rerank,0.6,1,1.8175293653079347,102,355,6298
+q091,"Security, Compliance and Data Residency Whitepaper data answer most",vector,1,1,2.9484591188793923,93,0,
+q091,"Security, Compliance and Data Residency Whitepaper data answer most",hybrid,1,1,2.9484591188793923,101,0,
+q091,"Security, Compliance and Data Residency Whitepaper data answer most",hybrid+rerank,1,1,2.9484591188793923,101,338,4607
+q092,"Security, Compliance and Data Residency Whitepaper 3. Identity and access security access admin",vector,1,1,2.9484591188793923,103,0,
+q092,"Security, Compliance and Data Residency Whitepaper 3. Identity and access security access admin",hybrid,1,1,2.9484591188793923,102,0,
+q092,"Security, Compliance and Data Residency Whitepaper 3. Identity and access security access admin",hybrid+rerank,0.8,1,2.5177825608059994,102,334,4717
+q093,"Security, Compliance and Data Residency Whitepaper 3.4 Roles administrators roles administrator",vector,0.8,1,2.5177825608059994,104,0,
+q093,"Security, Compliance and Data Residency Whitepaper 3.4 Roles administrators roles administrator",hybrid,0.8,1,2.5177825608059994,106,0,
+q093,"Security, Compliance and Data Residency Whitepaper 3.4 Roles administrators roles administrator",hybrid+rerank,0.8,1,2.5616063116448506,106,338,4813
+q094,"Security, Compliance and Data Residency Whitepaper 4.3 Backups audit logs backups",vector,1,1,2.9484591188793923,95,0,
+q094,"Security, Compliance and Data Residency Whitepaper 4.3 Backups audit logs backups",hybrid,1,1,2.9484591188793923,99,0,
+q094,"Security, Compliance and Data Residency Whitepaper 4.3 Backups audit logs backups",hybrid+rerank,0.6,1,1.9306765580733931,99,324,4774
+q095,"Security, Compliance and Data Residency Whitepaper 7. Data residency available region 2026",vector,0.8,1,2.5177825608059994,106,0,
+q095,"Security, Compliance and Data Residency Whitepaper 7. Data residency available region 2026",hybrid,0.8,1,2.5177825608059994,108,0,
+q095,"Security, Compliance and Data Residency Whitepaper 7. Data residency available region 2026",hybrid+rerank,0.4,1,1.3868528072345416,108,323,4596
+q096,"Security, Compliance and Data Residency Whitepaper 7.4 Competitive context hosting nexora answer",vector,1,1,2.9484591188793923,103,0,
+q096,"Security, Compliance and Data Residency Whitepaper 7.4 Competitive context hosting nexora answer",hybrid,1,1,2.9484591188793923,103,0,
+q096,"Security, Compliance and Data Residency Whitepaper 7.4 Competitive context hosting nexora answer",hybrid+rerank,0.8,1,2.5177825608059994,103,344,5364
+q097,Sales Commission Policy FY2026 commission first attainment,vector,0.2,1,1,94,0,
+q097,Sales Commission Policy FY2026 commission first attainment,hybrid,0.2,1,1,97,0,
+q097,Sales Commission Policy FY2026 commission first attainment,hybrid+rerank,0.2,1,1,97,333,4489
+q098,Revenue Recognition Guidelines revenue annual billing,vector,0.2,1,1,107,0,
+q098,Revenue Recognition Guidelines revenue annual billing,hybrid,0.2,1,1,102,0,
+q098,Revenue Recognition Guidelines revenue annual billing,hybrid+rerank,0.2,1,1,102,322,4724
+q099,Sales Target Policy target bookings expansion,vector,0.2,1,1,81,0,
+q099,Sales Target Policy target bookings expansion,hybrid,0.2,1,1,94,0,
+q099,Sales Target Policy target bookings expansion,hybrid+rerank,0.2,1,1,94,318,4573
+q100,Lead Assignment Rules leads within business,vector,0.2,1,1,103,0,
+q100,Lead Assignment Rules leads within business,hybrid,0.2,1,1,102,0,
+q100,Lead Assignment Rules leads within business,hybrid+rerank,0.2,1,1,102,354,4580
+q101,Opportunity Stage Definitions proposal closed confirmed,vector,0.2,1,1,101,0,
+q101,Opportunity Stage Definitions proposal closed confirmed,hybrid,0.2,1,1,101,0,
+q101,Opportunity Stage Definitions proposal closed confirmed,hybrid+rerank,0.2,1,1,101,330,4167
+q102,Forecasting Methodology commit forecast date,vector,0.2,1,1,96,0,
+q102,Forecasting Methodology commit forecast date,hybrid,0.2,1,1,100,0,
+q102,Forecasting Methodology commit forecast date,hybrid+rerank,0.2,1,1,100,328,4844
+q103,Sales Escalation Procedures above customer days,vector,0.2,1,1,91,0,
+q103,Sales Escalation Procedures above customer days,hybrid,0.2,1,1,94,0,
+q103,Sales Escalation Procedures above customer days,hybrid+rerank,0.2,1,1,94,328,4521
+q104,Discount Approval Workflow discount approval above,vector,0.2,1,1,100,0,
+q104,Discount Approval Workflow discount approval above,hybrid,0.2,1,1,95,0,
+q104,Discount Approval Workflow discount approval above,hybrid+rerank,0.2,1,1,95,328,4497
+q105,Pipeline Hygiene Standards days activity capacity,vector,0.2,1,1,108,0,
+q105,Pipeline Hygiene Standards days activity capacity,hybrid,0.2,1,1,104,0,
+q105,Pipeline Hygiene Standards days activity capacity,hybrid+rerank,0.2,1,1,104,328,4383
+q106,Churn Risk and Health Score Guide risk score health,vector,0.2,1,1,143,0,
+q106,Churn Risk and Health Score Guide risk score health,hybrid,0.2,1,1,94,0,
+q106,Churn Risk and Health Score Guide risk score health,hybrid+rerank,0.2,1,1,94,331,4605
+q107,Monthly Revenue Review - October 2026 october cust september,vector,0.2,1,1,99,0,
+q107,Monthly Revenue Review - October 2026 october cust september,hybrid,0.2,1,1,104,0,
+q107,Monthly Revenue Review - October 2026 october cust september,hybrid+rerank,0.2,1,1,104,329,4453
+q108,Rep Performance Review - Q3 2026 (Sophie Olsen) target calls discovery,vector,0.2,1,1,105,0,
+q108,Rep Performance Review - Q3 2026 (Sophie Olsen) target calls discovery,hybrid,0.2,1,1,103,0,
+q108,Rep Performance Review - Q3 2026 (Sophie Olsen) target calls discovery,hybrid+rerank,0.2,1,1,103,339,4587
+q109,Pipeline Capacity Review - Marcus Carter capacity carter enterprise,vector,0.2,1,1,103,0,
+q109,Pipeline Capacity Review - Marcus Carter capacity carter enterprise,hybrid,0.2,1,1,100,0,
+q109,Pipeline Capacity Review - Marcus Carter capacity carter enterprise,hybrid+rerank,0.2,1,1,100,313,4130
+q110,Q3 2026 Forecast vs Actual Review closed 2026 actual,vector,0.2,1,1,96,0,
+q110,Q3 2026 Forecast vs Actual Review closed 2026 actual,hybrid,0.2,1,1,99,0,
+q110,Q3 2026 Forecast vs Actual Review closed 2026 actual,hybrid+rerank,0.2,1,1,99,317,4550
+q111,Sales Operations Policy Manual policy sales manual,vector,0.8,1,2.3175293653079345,103,0,
+q111,Sales Operations Policy Manual policy sales manual,hybrid,0.8,1,2.3175293653079345,100,0,
+q111,Sales Operations Policy Manual policy sales manual,hybrid+rerank,1,1,2.9484591188793923,100,325,4682
+q112,Sales Operations Policy Manual 2. Targets and attainment targets attainment bookings,vector,0.8,1,2.3175293653079345,105,0,
+q112,Sales Operations Policy Manual 2. Targets and attainment targets attainment bookings,hybrid,0.8,1,2.3175293653079345,101,0,
+q112,Sales Operations Policy Manual 2. Targets and attainment targets attainment bookings,hybrid+rerank,0.6,1,1.8868528072345416,101,347,5061
+q113,Sales Operations Policy Manual 2.3 Changes change performance territory,vector,0.8,1,2.4484591188793923,104,0,
+q113,Sales Operations Policy Manual 2.3 Changes change performance territory,hybrid,0.8,1,2.4484591188793923,102,0,
+q113,Sales Operations Policy Manual 2.3 Changes change performance territory,hybrid+rerank,0.8,1,2.3175293653079345,102,341,4928
+q114,Sales Operations Policy Manual 3. Commission percent commission first,vector,0.8,1,2.3175293653079345,104,0,
+q114,Sales Operations Policy Manual 3. Commission percent commission first,hybrid,0.8,1,2.3175293653079345,105,0,
+q114,Sales Operations Policy Manual 3. Commission percent commission first,hybrid+rerank,0.6,1,1.8868528072345416,105,341,4564
+q115,Sales Operations Policy Manual 4. Lead assignment assignment lead leads,vector,0.6,1,1.9306765580733931,92,0,
+q115,Sales Operations Policy Manual 4. Lead assignment assignment lead leads,hybrid,0.6,1,1.9306765580733931,99,0,
+q115,Sales Operations Policy Manual 4. Lead assignment assignment lead leads,hybrid+rerank,0.6,1,1.9306765580733931,99,350,4716
+q116,Sales Operations Policy Manual 4.2 Service levels leave within business,vector,0.8,1,2.5616063116448506,102,0,
+q116,Sales Operations Policy Manual 4.2 Service levels leave within business,hybrid,0.8,1,2.5616063116448506,103,0,
+q116,Sales Operations Policy Manual 4.2 Service levels leave within business,hybrid+rerank,0.6,1,1.8175293653079347,103,333,4637
+q117,Sales Operations Policy Manual 5. Stage definitions proposal closed confirmed,vector,0.6,1,2.0616063116448506,97,0,
+q117,Sales Operations Policy Manual 5. Stage definitions proposal closed confirmed,hybrid,0.6,1,2.0616063116448506,93,0,
+q117,Sales Operations Policy Manual 5. Stage definitions proposal closed confirmed,hybrid+rerank,0.4,1,1.3868528072345416,93,347,4707
+q118,Sales Operations Policy Manual 6. Forecasting methodology commit above activity,vector,0.6,1,1.9306765580733931,111,0,
+q118,Sales Operations Policy Manual 6. Forecasting methodology commit above activity,hybrid,0.6,1,1.9306765580733931,100,0,
+q118,Sales Operations Policy Manual 6. Forecasting methodology commit above activity,hybrid+rerank,0.8,1,2.3175293653079345,100,345,4891
+q119,Sales Operations Policy Manual 6.4 Known biases and haircuts deals close closed,vector,0.8,1,2.5616063116448506,99,0,
+q119,Sales Operations Policy Manual 6.4 Known biases and haircuts deals close closed,hybrid,0.8,1,2.5616063116448506,103,0,
+q119,Sales Operations Policy Manual 6.4 Known biases and haircuts deals close closed,hybrid+rerank,0.4,1,1.3868528072345416,103,342,5090
+q120,Sales Operations Policy Manual 7. Discount approval above approval approvals,vector,0.4,1,1.4306765580733931,93,0,
+q120,Sales Operations Policy Manual 7. Discount approval above approval approvals,hybrid,0.4,1,1.4306765580733931,103,0,
+q120,Sales Operations Policy Manual 7. Discount approval above approval approvals,hybrid+rerank,0.4,1,1.6309297535714575,103,1240,4670
+q121,Sales Operations Policy Manual 7.3 Deal desk above deal discount,vector,0.6,1,2.0616063116448506,103,0,
+q121,Sales Operations Policy Manual 7.3 Deal desk above deal discount,hybrid,0.6,1,2.0616063116448506,103,0,
+q121,Sales Operations Policy Manual 7.3 Deal desk above deal discount,hybrid+rerank,0.6,1,1.8175293653079347,103,331,4638
+q122,Sales Operations Policy Manual 9. Pipeline hygiene days activity capacity,vector,0.4,1,1.4306765580733931,97,0,
+q122,Sales Operations Policy Manual 9. Pipeline hygiene days activity capacity,hybrid,0.4,1,1.4306765580733931,98,0,
+q122,Sales Operations Policy Manual 9. Pipeline hygiene days activity capacity,hybrid+rerank,0.6,1,1.8868528072345416,98,337,4724
+q123,Sales Operations Policy Manual 10. Revenue recognition and billing revenue billing monthly,vector,0.8,1,2.3175293653079345,101,0,
+q123,Sales Operations Policy Manual 10. Revenue recognition and billing revenue billing monthly,hybrid,0.8,1,2.3175293653079345,96,0,
+q123,Sales Operations Policy Manual 10. Revenue recognition and billing revenue billing monthly,hybrid+rerank,0.8,1,2.3175293653079345,96,343,4931
+q124,Sales Operations Policy Manual 10.3 Discounts on invoices percent discounts invoice,vector,0.6,1,1.9306765580733931,104,0,
+q124,Sales Operations Policy Manual 10.3 Discounts on invoices percent discounts invoice,hybrid,0.6,1,1.9306765580733931,98,0,
+q124,Sales Operations Policy Manual 10.3 Discounts on invoices percent discounts invoice,hybrid+rerank,0.8,1,2.3175293653079345,98,345,5136
+q125,Sales Operations Policy Manual 10.6 Overdue renewal invoices billing churn contact,vector,0.4,1,1.4306765580733931,95,0,
+q125,Sales Operations Policy Manual 10.6 Overdue renewal invoices billing churn contact,hybrid,0.4,1,1.4306765580733931,94,0,
+q125,Sales Operations Policy Manual 10.6 Overdue renewal invoices billing churn contact,hybrid+rerank,0.2,1,1,94,383,4701
+q126,Sales Operations Policy Manual 11.3 Drivers score days escalation,vector,0.8,0.5,1.9484591188793923,173,0,
+q126,Sales Operations Policy Manual 11.3 Drivers score days escalation,hybrid,0.8,0.5,1.9484591188793923,96,0,
+q126,Sales Operations Policy Manual 11.3 Drivers score days escalation,hybrid+rerank,0.6,1,2.0177825608059994,96,317,4781
+q127,Sales Operations Policy Manual 11.5 Interpreting the score review deals finance,vector,1,1,2.9484591188793923,168,0,
+q127,Sales Operations Policy Manual 11.5 Interpreting the score review deals finance,hybrid,1,1,2.9484591188793923,104,0,
+q127,Sales Operations Policy Manual 11.5 Interpreting the score review deals finance,hybrid+rerank,0.4,1,1.6309297535714575,104,341,4887
+q128,Sales Operations Policy Manual 13. Reporting definitions closed billings bookings,vector,1,1,2.9484591188793923,100,0,
+q128,Sales Operations Policy Manual 13. Reporting definitions closed billings bookings,hybrid,1,1,2.9484591188793923,101,0,
+q128,Sales Operations Policy Manual 13. Reporting definitions closed billings bookings,hybrid+rerank,0.8,1,2.3175293653079345,101,336,4770
+q129,Lead Qualification Guidelines lead score qualification,vector,0.2,1,1,100,0,
+q129,Lead Qualification Guidelines lead score qualification,hybrid,0.2,1,1,100,0,
+q129,Lead Qualification Guidelines lead score qualification,hybrid+rerank,0.2,1,1,100,330,4408
+q130,Sales Discovery Framework call calls data,vector,0.2,1,1,99,0,
+q130,Sales Discovery Framework call calls data,hybrid,0.2,1,1,96,0,
+q130,Sales Discovery Framework call calls data,hybrid+rerank,0.2,1,1,96,1102,4487
+q131,Deal Closure Strategies buyer customer deal,vector,0.2,1,1,98,0,
+q131,Deal Closure Strategies buyer customer deal,hybrid,0.2,1,1,97,0,
+q131,Deal Closure Strategies buyer customer deal,hybrid+rerank,0.2,1,1,97,331,4250
+q132,Negotiation Guidelines for Enterprise Deals enterprise negotiation days,vector,0.2,1,1,94,0,
+q132,Negotiation Guidelines for Enterprise Deals enterprise negotiation days,hybrid,0.2,1,1,103,0,
+q132,Negotiation Guidelines for Enterprise Deals enterprise negotiation days,hybrid+rerank,0.2,1,1,103,335,4670
+q133,Discount Approval Policy discount sales approval,vector,0.2,1,1,90,0,
+q133,Discount Approval Policy discount sales approval,hybrid,0.2,1,1,98,0,
+q133,Discount Approval Policy discount sales approval,hybrid+rerank,0.2,1,1,98,320,4501
+q134,Competitor Objection Handling counter vantara competitor,vector,0.2,1,1,104,0,
+q134,Competitor Objection Handling counter vantara competitor,hybrid,0.2,1,1,105,0,
+q134,Competitor Objection Handling counter vantara competitor,hybrid+rerank,0.2,1,1,105,337,4850
+q135,Enterprise Sales Strategy enterprise deals 200k,vector,0.2,1,1,98,0,
+q135,Enterprise Sales Strategy enterprise deals 200k,hybrid,0.2,1,1,93,0,
+q135,Enterprise Sales Strategy enterprise deals 200k,hybrid+rerank,0.2,1,1,93,349,4662
+q136,Opportunity Prioritisation Framework close date days,vector,0.2,1,1,94,0,
+q136,Opportunity Prioritisation Framework close date days,hybrid,0.2,1,1,101,0,
+q136,Opportunity Prioritisation Framework close date days,hybrid+rerank,0.2,1,1,101,353,4275
+q137,Pricing Objection Handling pricing lock objection,vector,0.2,1,1,98,0,
+q137,Pricing Objection Handling pricing lock objection,hybrid,0.2,1,1,98,0,
+q137,Pricing Objection Handling pricing lock objection,hybrid+rerank,0.2,1,1,98,346,4706
+q138,Renewal and Expansion Playbook renewal expansion plan,vector,0.2,1,1,107,0,
+q138,Renewal and Expansion Playbook renewal expansion plan,hybrid,0.2,1,1,103,0,
+q138,Renewal and Expansion Playbook renewal expansion plan,hybrid+rerank,0.2,1,1,103,323,4391
+q139,Champion and Economic Buyer Engagement buyer champion economic,vector,0.2,1,1,93,0,
+q139,Champion and Economic Buyer Engagement buyer champion economic,hybrid,0.2,1,1,98,0,
+q139,Champion and Economic Buyer Engagement buyer champion economic,hybrid+rerank,0.2,1,1,98,327,4776
+q140,Re-engaging Stalled Opportunities stalled days decision,vector,0.2,1,1,92,0,
+q140,Re-engaging Stalled Opportunities stalled days decision,hybrid,0.2,1,1,95,0,
+q140,Re-engaging Stalled Opportunities stalled days decision,hybrid+rerank,0.2,1,1,95,326,4455
+q141,Upsell and Cross-sell Guide already customers forecast,vector,0.2,1,1,88,0,
+q141,Upsell and Cross-sell Guide already customers forecast,hybrid,0.2,1,1,105,0,
+q141,Upsell and Cross-sell Guide already customers forecast,hybrid+rerank,0.2,1,1,105,346,4657
+q142,Enterprise Sales Master Playbook sales first guidelines,vector,1,1,2.9484591188793923,89,0,
+q142,Enterprise Sales Master Playbook sales first guidelines,hybrid,1,1,2.9484591188793923,90,0,
+q142,Enterprise Sales Master Playbook sales first guidelines,hybrid+rerank,1,1,2.9484591188793923,90,344,4659
+q143,Enterprise Sales Master Playbook 2. The sales motion at a glance days proposal budget,vector,1,1,2.9484591188793923,109,0,
+q143,Enterprise Sales Master Playbook 2. The sales motion at a glance days proposal budget,hybrid,1,1,2.9484591188793923,94,0,
+q143,Enterprise Sales Master Playbook 2. The sales motion at a glance days proposal budget,hybrid+rerank,0.8,1,2.5616063116448506,94,335,4706
+q144,Enterprise Sales Master Playbook 3. Stage 1: Prospecting and lead qualification lead conversation decision,vector,1,1,2.9484591188793923,93,0,
+q144,Enterprise Sales Master Playbook 3. Stage 1: Prospecting and lead qualification lead conversation decision,hybrid,1,1,2.9484591188793923,91,0,
+q144,Enterprise Sales Master Playbook 3. Stage 1: Prospecting and lead qualification lead conversation decision,hybrid+rerank,0.8,1,2.3175293653079345,91,337,4831
+q145,Enterprise Sales Master Playbook 3.3 Speed rules touch days first,vector,1,1,2.9484591188793923,101,0,
+q145,Enterprise Sales Master Playbook 3.3 Speed rules touch days first,hybrid,1,1,2.9484591188793923,108,0,
+q145,Enterprise Sales Master Playbook 3.3 Speed rules touch days first,hybrid+rerank,0.6,1,1.8175293653079347,108,361,4741
+q146,Enterprise Sales Master Playbook 3.5 Common failures headquarters lead because,vector,0.8,1,2.4484591188793923,91,0,
+q146,Enterprise Sales Master Playbook 3.5 Common failures headquarters lead because,hybrid,0.8,1,2.4484591188793923,97,0,
+q146,Enterprise Sales Master Playbook 3.5 Common failures headquarters lead because,hybrid+rerank,0.8,1,2.3175293653079345,97,631,4515
+q147,Enterprise Sales Master Playbook 4.1 The three-call structure call accuracy agree,vector,1,1,2.9484591188793923,102,0,
+q147,Enterprise Sales Master Playbook 4.1 The three-call structure call accuracy agree,hybrid,1,1,2.9484591188793923,106,0,
+q147,Enterprise Sales Master Playbook 4.1 The three-call structure call accuracy agree,hybrid+rerank,0.8,1,2.3175293653079345,106,327,4784
+q148,Enterprise Sales Master Playbook 4.3 The residency and security rule buyer hosting needs,vector,0.6,1,1.9306765580733931,97,0,
+q148,Enterprise Sales Master Playbook 4.3 The residency and security rule buyer hosting needs,hybrid,0.6,1,1.9306765580733931,96,0,
+q148,Enterprise Sales Master Playbook 4.3 The residency and security rule buyer hosting needs,hybrid+rerank,0.2,1,1,96,318,4681
+q149,Enterprise Sales Master Playbook 4.4 Evidence to record proposal action address,vector,1,1,2.9484591188793923,109,0,
+q149,Enterprise Sales Master Playbook 4.4 Evidence to record proposal action address,hybrid,1,1,2.9484591188793923,105,0,
+q149,Enterprise Sales Master Playbook 4.4 Evidence to record proposal action address,hybrid+rerank,1,1,2.9484591188793923,105,347,4618
+q150,Enterprise Sales Master Playbook 5.2 Choose the right plan enterprise plan security,vector,0.8,1,2.5177825608059994,94,0,
+q150,Enterprise Sales Master Playbook 5.2 Choose the right plan enterprise plan security,hybrid,0.8,1,2.5177825608059994,97,0,
+q150,Enterprise Sales Master Playbook 5.2 Choose the right plan enterprise plan security,hybrid+rerank,0.6,1,2.1309297535714578,97,353,5368
+q151,Enterprise Sales Master Playbook 5.4 Confirm the economic buyer buyer economic stage,vector,0.8,1,2.3175293653079345,106,0,
+q151,Enterprise Sales Master Playbook 5.4 Confirm the economic buyer buyer economic stage,hybrid,0.8,1,2.3175293653079345,104,0,
+q151,Enterprise Sales Master Playbook 5.4 Confirm the economic buyer buyer economic stage,hybrid+rerank,0.6,1,1.8868528072345416,104,336,4785
+q152,Enterprise Sales Master Playbook 6.2 Concession order above discount sales,vector,0.4,1,1.4306765580733931,113,0,
+q152,Enterprise Sales Master Playbook 6.2 Concession order above discount sales,hybrid,0.4,1,1.4306765580733931,95,0,
+q152,Enterprise Sales Master Playbook 6.2 Concession order above discount sales,hybrid+rerank,0.4,1,1.3868528072345416,95,352,4695
+q153,Enterprise Sales Master Playbook 6.4 The 45-day rule legal remedy days,vector,1,1,2.9484591188793923,102,0,
+q153,Enterprise Sales Master Playbook 6.4 The 45-day rule legal remedy days,hybrid,1,1,2.9484591188793923,107,0,
+q153,Enterprise Sales Master Playbook 6.4 The 45-day rule legal remedy days,hybrid+rerank,0.8,1,2.3175293653079345,107,347,4745
+q154,Enterprise Sales Master Playbook 7. Competitive handling competitor loss market,vector,0.4,1,1.3868528072345416,96,0,
+q154,Enterprise Sales Master Playbook 7. Competitive handling competitor loss market,hybrid,0.4,1,1.3868528072345416,96,0,
+q154,Enterprise Sales Master Playbook 7. Competitive handling competitor loss market,hybrid+rerank,0.2,1,1,96,356,4649
+q155,Enterprise Sales Master Playbook 8. Objection handling lock anchor billing,vector,0.8,1,2.4484591188793923,105,0,
+q155,Enterprise Sales Master Playbook 8. Objection handling lock anchor billing,hybrid,0.8,1,2.4484591188793923,100,0,
+q155,Enterprise Sales Master Playbook 8. Objection handling lock anchor billing,hybrid+rerank,0.6,1,1.9306765580733931,100,331,4726
+q156,Enterprise Sales Master Playbook 8.2 Product objections data enterprise 2026,vector,1,1,2.9484591188793923,101,0,
+q156,Enterprise Sales Master Playbook 8.2 Product objections data enterprise 2026,hybrid,1,1,2.9484591188793923,103,0,
+q156,Enterprise Sales Master Playbook 8.2 Product objections data enterprise 2026,hybrid+rerank,0.8,1,2.5177825608059994,103,346,4830
+q157,Enterprise Sales Master Playbook 8.3 How to log objections contact objection activity,vector,1,1,2.9484591188793923,95,0,
+q157,Enterprise Sales Master Playbook 8.3 How to log objections contact objection activity,hybrid,1,1,2.9484591188793923,96,0,
+q157,Enterprise Sales Master Playbook 8.3 How to log objections contact objection activity,hybrid+rerank,0.6,1,1.9306765580733931,96,332,4709
+q158,Enterprise Sales Master Playbook 10. Closing buyer customer economic,vector,0.8,1,2.4484591188793923,101,0,
+q158,Enterprise Sales Master Playbook 10. Closing buyer customer economic,hybrid,0.8,1,2.4484591188793923,105,0,
+q158,Enterprise Sales Master Playbook 10. Closing buyer customer economic,hybrid+rerank,0.4,1,1.4306765580733931,105,331,4605
+q159,Enterprise Sales Master Playbook 11. Stalled deals stalled days deals,vector,0.8,1,2.3175293653079345,96,0,
+q159,Enterprise Sales Master Playbook 11. Stalled deals stalled days deals,hybrid,0.8,1,2.3175293653079345,96,0,
+q159,Enterprise Sales Master Playbook 11. Stalled deals stalled days deals,hybrid+rerank,0.6,1,1.8868528072345416,96,342,4915
+q160,Enterprise Sales Master Playbook 12. Prioritisation percent close date,vector,0.8,1,2.4484591188793923,92,0,
+q160,Enterprise Sales Master Playbook 12. Prioritisation percent close date,hybrid,0.8,1,2.4484591188793923,96,0,
+q160,Enterprise Sales Master Playbook 12. Prioritisation percent close date,hybrid+rerank,0.8,1,2.3175293653079345,96,319,4551
+q161,what do we know about OPP-0553,vector,0.2,1,1,201,0,
+q161,what do we know about OPP-0553,hybrid,0.2,1,1,214,0,
+q161,what do we know about OPP-0553,hybrid+rerank,0.2,1,1,214,321,3894
+q162,what do we know about OPP-0457,vector,0,0,0,171,0,
+q162,what do we know about OPP-0457,hybrid,0,0,0,177,0,
+q162,what do we know about OPP-0457,hybrid+rerank,0,0,0,177,335,4014
+q163,sales representative profile REP-11,vector,0,0,0,210,0,
+q163,sales representative profile REP-11,hybrid,0,0,0,192,0,
+q163,sales representative profile REP-11,hybrid+rerank,0,0,0,192,323,3946
+q164,what do we know about OPP-0476,vector,0.2,1,1,173,0,
+q164,what do we know about OPP-0476,hybrid,0.2,1,1,192,0,
+q164,what do we know about OPP-0476,hybrid+rerank,0.2,1,1,192,319,3991
+q165,account context for CUST-0188,vector,0.2,1,1,179,0,
+q165,account context for CUST-0188,hybrid,0.2,1,1,179,0,
+q165,account context for CUST-0188,hybrid+rerank,0.2,1,1,179,319,3889
+q166,account context for CUST-0235,vector,0.2,1,1,168,0,
+q166,account context for CUST-0235,hybrid,0.2,1,1,183,0,
+q166,account context for CUST-0235,hybrid+rerank,0.2,1,1,183,329,3879
+q167,what do we know about OPP-0610,vector,0,0,0,187,0,
+q167,what do we know about OPP-0610,hybrid,0,0,0,189,0,
+q167,what do we know about OPP-0610,hybrid+rerank,0,0,0,189,326,4009
+q168,what do we know about OPP-0167,vector,0,0,0,179,0,
+q168,what do we know about OPP-0167,hybrid,0,0,0,196,0,
+q168,what do we know about OPP-0167,hybrid+rerank,0,0,0,196,324,4091
+q169,account context for CUST-0004,vector,0.2,1,1,189,0,
+q169,account context for CUST-0004,hybrid,0.2,1,1,198,0,
+q169,account context for CUST-0004,hybrid+rerank,0.2,1,1,198,319,3899
+q170,account context for CUST-0001,vector,0.2,1,1,179,0,
+q170,account context for CUST-0001,hybrid,0.2,1,1,185,0,
+q170,account context for CUST-0001,hybrid+rerank,0.2,1,1,185,317,4147
+q171,lead information for LEAD-1480,vector,0.2,0.2,0.38685280723454163,199,0,
+q171,lead information for LEAD-1480,hybrid,0.2,0.2,0.38685280723454163,231,0,
+q171,lead information for LEAD-1480,hybrid+rerank,0,0,0,231,312,3929
+q172,what do we know about OPP-0514,vector,0.2,1,1,192,0,
+q172,what do we know about OPP-0514,hybrid,0.2,1,1,190,0,
+q172,what do we know about OPP-0514,hybrid+rerank,0.2,1,1,190,338,4030
+q173,account context for CUST-0103,vector,0.2,1,1,228,0,
+q173,account context for CUST-0103,hybrid,0.2,1,1,184,0,
+q173,account context for CUST-0103,hybrid+rerank,0.2,1,1,184,323,3892
+q174,what do we know about OPP-0536,vector,0,0,0,165,0,
+q174,what do we know about OPP-0536,hybrid,0,0,0,176,0,
+q174,what do we know about OPP-0536,hybrid+rerank,0,0,0,176,309,3865
+q175,lead information for LEAD-0878,vector,0.2,1,1,193,0,
+q175,lead information for LEAD-0878,hybrid,0.2,1,1,185,0,
+q175,lead information for LEAD-0878,hybrid+rerank,0.2,1,1,185,335,4005
+q176,what do we know about OPP-0784,vector,0,0,0,165,0,
+q176,what do we know about OPP-0784,hybrid,0,0,0,173,0,
+q176,what do we know about OPP-0784,hybrid+rerank,0,0,0,173,332,4225
+q177,account context for CUST-0027,vector,0.2,1,1,178,0,
+q177,account context for CUST-0027,hybrid,0.2,1,1,209,0,
+q177,account context for CUST-0027,hybrid+rerank,0.2,1,1,209,315,3895
+q178,lead information for LEAD-0894,vector,0,0,0,171,0,
+q178,lead information for LEAD-0894,hybrid,0,0,0,174,0,
+q178,lead information for LEAD-0894,hybrid+rerank,0,0,0,174,331,3898
+q179,account context for CUST-0022,vector,0.2,1,1,181,0,
+q179,account context for CUST-0022,hybrid,0.2,1,1,183,0,
+q179,account context for CUST-0022,hybrid+rerank,0.2,1,1,183,333,3925
+q180,account context for CUST-0093,vector,0.2,1,1,183,0,
+q180,account context for CUST-0093,hybrid,0.2,1,1,184,0,
+q180,account context for CUST-0093,hybrid+rerank,0.2,1,1,184,327,3903
+q181,lead information for LEAD-1206,vector,0.2,1,1,189,0,
+q181,lead information for LEAD-1206,hybrid,0.2,1,1,189,0,
+q181,lead information for LEAD-1206,hybrid+rerank,0.2,1,1,189,334,3893
+q182,lead information for LEAD-0067,vector,0.2,1,1,194,0,
+q182,lead information for LEAD-0067,hybrid,0.2,1,1,192,0,
+q182,lead information for LEAD-0067,hybrid+rerank,0.2,1,1,192,312,3959
+q183,what do we know about OPP-0666,vector,0,0,0,181,0,
+q183,what do we know about OPP-0666,hybrid,0,0,0,177,0,
+q183,what do we know about OPP-0666,hybrid+rerank,0,0,0,177,320,4020
+q184,what do we know about OPP-0525,vector,0.2,1,1,173,0,
+q184,what do we know about OPP-0525,hybrid,0.2,1,1,167,0,
+q184,what do we know about OPP-0525,hybrid+rerank,0.2,1,1,167,325,4184
+q185,lead information for LEAD-0732,vector,0,0,0,174,0,
+q185,lead information for LEAD-0732,hybrid,0,0,0,186,0,
+q185,lead information for LEAD-0732,hybrid+rerank,0,0,0,186,317,3912
+q186,sales representative profile REP-22,vector,0,0,0,177,0,
+q186,sales representative profile REP-22,hybrid,0,0,0,174,0,
+q186,sales representative profile REP-22,hybrid+rerank,0,0,0,174,333,3945
+q187,account context for CUST-0040,vector,0.2,1,1,164,0,
+q187,account context for CUST-0040,hybrid,0.2,1,1,175,0,
+q187,account context for CUST-0040,hybrid+rerank,0.2,1,1,175,319,3883
+q188,what do we know about OPP-0593,vector,0,0,0,173,0,
+q188,what do we know about OPP-0593,hybrid,0,0,0,192,0,
+q188,what do we know about OPP-0593,hybrid+rerank,0,0,0,192,324,3876
+q189,sales representative profile REP-30,vector,0,0,0,192,0,
+q189,sales representative profile REP-30,hybrid,0,0,0,204,0,
+q189,sales representative profile REP-30,hybrid+rerank,0,0,0,204,335,4065
+q190,account context for CUST-0218,vector,0.2,1,1,250,0,
+q190,account context for CUST-0218,hybrid,0.2,1,1,249,0,
+q190,account context for CUST-0218,hybrid+rerank,0.2,1,1,249,542,3876
+q191,account context for CUST-0007,vector,0.2,1,1,196,0,
+q191,account context for CUST-0007,hybrid,0.2,1,1,185,0,
+q191,account context for CUST-0007,hybrid+rerank,0.2,1,1,185,688,3877
+q192,lead information for LEAD-1230,vector,0,0,0,179,0,
+q192,lead information for LEAD-1230,hybrid,0,0,0,180,0,
+q192,lead information for LEAD-1230,hybrid+rerank,0,0,0,180,531,3966
+q193,sales representative profile REP-08,vector,0,0,0,180,0,
+q193,sales representative profile REP-08,hybrid,0,0,0,174,0,
+q193,sales representative profile REP-08,hybrid+rerank,0,0,0,174,1157,3860
+q194,sales representative profile REP-16,vector,0,0,0,178,0,
+q194,sales representative profile REP-16,hybrid,0,0,0,183,0,
+q194,sales representative profile REP-16,hybrid+rerank,0,0,0,183,329,4047
+q195,sales representative profile REP-24,vector,0,0,0,174,0,
+q195,sales representative profile REP-24,hybrid,0,0,0,182,0,
+q195,sales representative profile REP-24,hybrid+rerank,0,0,0,182,335,3946
+q196,what do we know about OPP-0433,vector,0.2,1,1,162,0,
+q196,what do we know about OPP-0433,hybrid,0.2,1,1,178,0,
+q196,what do we know about OPP-0433,hybrid+rerank,0.2,0.5,0.6309297535714575,178,321,3897
+q197,what do we know about OPP-0243,vector,0,0,0,196,0,
+q197,what do we know about OPP-0243,hybrid,0,0,0,200,0,
+q197,what do we know about OPP-0243,hybrid+rerank,0,0,0,200,328,4142
+q198,what do we know about OPP-0745,vector,0,0,0,167,0,
+q198,what do we know about OPP-0745,hybrid,0,0,0,186,0,
+q198,what do we know about OPP-0745,hybrid+rerank,0,0,0,186,320,3982
+q199,what do we know about OPP-0763,vector,0,0,0,181,0,
+q199,what do we know about OPP-0763,hybrid,0,0,0,177,0,
+q199,what do we know about OPP-0763,hybrid+rerank,0,0,0,177,307,3912
+q200,account context for CUST-0151,vector,0.2,1,1,192,0,
+q200,account context for CUST-0151,hybrid,0.2,1,1,190,0,
+q200,account context for CUST-0151,hybrid+rerank,0.2,1,1,190,317,3892
